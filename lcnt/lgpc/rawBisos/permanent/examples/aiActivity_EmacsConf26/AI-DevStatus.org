@@ -28,8 +28,10 @@ Fill in the sections below when asked to update, following the structure provide
 * Current State
   As of 2026-11-30. Stage 4 (WorkPlan 4.1, still TODO for Mohsen's review): a minimally functional
   narrated presentation, Reveal plus TTS, ready for review in =revealJsBase/presentationEnFa.html=
-  (not released). New title "Team-Oriented AI-Activity with Emacs: / Beyond the Chatbot" (subtitle
-  unchanged). 45 pages: the title page plus 44 frames, in an Introduction section and seven parts,
+  (not released). Title "Team-Oriented AI-Activity: / Beyond the Chatbot", subtitle "Org-Mode Based:
+  Richest in Emacs, Open to VS Code" (4.2: not Emacs-centric). 46 pages since 4.2 (the new slide 9,
+  "The Emerging World of AI Workflow Frameworks"); before it, 45: the title page plus 44 frames, in an
+  Introduction section and seven parts,
   each part opened by a =\tableofcontents= frame (=part_*=). TTS: 44 narrated frames, 17:15.
   Placeholders: the speaker's video (=greetings=), two screencasts (=emacsVscodeScreencast=,
   =vscodeClaudeScreencast=) and the guided tour (=guidedTour=, Mohsen to record a walk through
@@ -63,8 +65,10 @@ Fill in the sections below when asked to update, following the structure provide
     =beamerDerivedFullBuild=; =revealJsBase/= links =disposition.gened= and =audio= from here. Build
     outputs are in =.gitignore=; =Release/= is kept, as in EmacsConf25.
   - =audio/=: =audioProc.spcs= (seed =lcntAudio-seed.cs=, bisos.lcnt), =ttsLexicon= (still empty),
-    =.gitignore=. =tts-<label>.*= by =ttsGenerate=, =rec-<label>.*= for recordings, and
-    =<label>.mp3= / =.length= links to one of them, which Reveal plays.
+    =.gitignore=. The frames are those of =disposition.gened=, the narration their =\pnote=.
+    =rec-<label>.mp3= (the original recording; none yet) and =tts-<label>.*=; =<label>.mp3= / =.length=
+    (a file parameter) link to one of them, which Reveal plays; =<label>.narr= and =narrations.txt= for a
+    tele-prompter. =beamerDerivedFullBuild= runs =audioBuild= (WorkPlan 4.3).
 
 * What Works
   - The full build (=beamerDerivedFullBuild=): 45 pages, 45 frame images, 45 Reveal sections, each with
@@ -73,15 +77,19 @@ Fill in the sections below when asked to update, following the structure provide
   - The dblock pass through Blee changes only org lines of Claude's generated frames, part and
     section dblocks, the insert pair included.
   - TTS for all frames (=ttsClean= then =ttsGenerate= at the start of Stage 4; changed frames since).
+  - Since 4.3 (2026-11-30) the build makes the audio too: =audioBuild: ok frames=45 rec=0 tts=44 none=1=;
+    Mohsen has listened to the TTS on a box with sound.
 
 * What Is Untested
-  - Nobody has listened to the audio, or played the Reveal deck with it (no sound device here).
+  - No real recording yet; recordings, staleness and =recImport= tested with synthetic files only.
   - presArtEnFa.ttytex and the presArt builds since Stage 3.
-  - A release still does not carry the audio (the release step copies =revealJsBase/audio= as a link).
+  - A full release: it now copies what plays into the released =audio/= (tested alone, not in a
+    release); its =disposition.gened= and =figures= are still links that do not resolve from =Release/=.
   - Open: the templates URL (=bxexamples= in the abstract, =bxObjects= in the slides); the date
     placeholder "December 2026"; the observations content; the illegible figures (startupWorkflow,
     usageWorkflow, ecosystemSkills); the Warsaw headline clutter and the red-on-blue footer; the
-    part slides' placeholder narrations; the schedule still has the old title (tell the organizers).
+    part slides' placeholder narrations; the schedule still has the old title (tell the organizers: now "Team-Oriented AI-Activity:
+    Beyond the Chatbot" / "Org-Mode Based: Richest in Emacs, Open to VS Code", WorkPlan 4.2).
 
 * Key Design Decisions
   - Mohsen: 20 to 35 minutes (his speech is slower than the TTS, and more material is coming);
@@ -95,8 +103,9 @@ Fill in the sections below when asked to update, following the structure provide
     components of =twoParts=, or adopting BISOS + Blee (BISOS Genesis, a work in progress).
   - The full narration is the =\pnote= of each frame. TTS (Piper, a public-domain voice) is the
     scaffold; Mohsen's recordings replace it frame by frame by relinking, without a rebuild.
-  - =disposition.gened/= and the audio media are not in git: both are regenerated (=fullClean ForGit=
-    deletes =disposition.gened/=; rerun =beamerDerivedFullBuild= after it, and after editing frames).
+  - =disposition.gened/= is not in git (=fullClean ForGit= deletes it; rerun =beamerDerivedFullBuild=
+    after it, and after editing frames). Audio (4.3): git keeps =rec-<label>.mp3=, =rec-<label>.textHash=
+    and the =<label>.mp3= links; the tts, lengths and =.narr= are made again by =audioBuild=.
 
   Pointer outside the import chain: the figure-title fixes ("Homogeneous", "Heterogeneous",
   "aiTemplates-workFlow") are in =bisos-pip/aiActivity/py3/images/LibreOffice/=; this document's

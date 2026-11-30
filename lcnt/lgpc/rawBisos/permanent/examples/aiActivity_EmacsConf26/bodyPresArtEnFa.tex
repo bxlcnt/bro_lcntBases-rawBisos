@@ -11,7 +11,7 @@
 \begin{whenOrg}
 * [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:lcnt:latex:inputed-title)][dbf]]
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   /*PLPC-180072 -- LCNT Panel -- lcntProc.sh, presProc.sh and Mailings*/
-*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Team-Oriented AI-Activity with Emacs: Beyond the Chatbot*
+*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Team-Oriented AI-Activity: Beyond the Chatbot*
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   http://www.by-star.net/PLPC/180072
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   [[elisp:(find-file "presentationEnFa.ttytex")][Visit ./presentationEnFa.ttytex]] || [[elisp:(find-file "articleEnFa.ttytex")][Visit ./articleEnFa.ttytex]] || [[elisp:(find-file "presArtEnFa.ttytex")][Visit ./presArtEnFa.ttytex]] || 
 
@@ -96,14 +96,15 @@
 \begin{itemize}
   \item For 40 years we have absorbed anything and everything into Emacs
   \item Then came AI --- we are going to absorb that too
-  \item This talk: \textbf{a way of doing that}
-  \item In these early days, none of us has it figured out
+  \item This talk: \textbf{a way of doing that} --- \textit{but not Emacs-centric}
     \begin{itemize}
-    \item But we can share ideas and shape collaborative directions
+    \item Its foundation: \textbf{org-mode + Git + Linux}; Emacs is its richest home
+    \item Also usable from VS Code alone
     \end{itemize}
+  \item In these early days, none of us has it figured out ---\\
+    but we can share ideas and shape collaborative directions
   \item \textbf{AI disclosure}: much of the software, these slides, the images\\
     and some of the narration were created through AI
-  \item The human as the conductor; AI as the musicians of an orchestra
   \end{itemize}
 
   \vspace{0.15in}
@@ -117,14 +118,77 @@ Greetings. Salaam. This is Mohsen Banan.
 Over the past 40 years we have absorbed anything and everything into Emacs.
 Then came AI. We are going to absorb that too.
 This presentation is about a way of doing that.
+But it is not Emacs-centric. Its foundation is org-mode, Git and Linux.
+Emacs is where it is richest, and VS Code users, even without Emacs, can use it too.
 
 In these early days of AI, none of us can say that we have it figured out.
 But we can share ideas and shape collaborative directions in Emacs' context.
 
-An AI disclosure: much of what is in here --- the software, this presentation, the images,
-and even the voice of some of the narration --- has been created through AI.
+}
 
-I like to think of myself as a conductor, and of AI as the musicians of an orchestra.
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI Disclosure" :subtitle "This Talk Is Itself an AI-Activity" :label "aiDisclosure" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=aiDisclosure AI Disclosure body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=aiDisclosure]
+    \frameaudio{"audio/aiDisclosure.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/aiDisclosure/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=aiDisclosure]
+    \frameaudio{"audio/aiDisclosure.mp3"}
+    \frametitle{AI Disclosure}
+    \framesubtitle{This Talk Is Itself an AI-Activity}
+%%BxPy: impressiveFrameParSet('aiDisclosure', 'always', 'True')
+%%BxPy: impressiveFrameParSet('aiDisclosure', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+{\small
+\begin{itemize}
+  \item Much of the software was created through AI: Claude, through VS Code Claude
+  \item So were these slides, the figures, and some of the narration ---\\
+    a few slides are narrated by a synthetic voice, announced when it happens
+  \item Made as an AI-Activity: this talk has its own Work-Plan, status and skills, in Git
+    \begin{itemize}
+    \item {\footnotesize \href{https://github.com/bxlcnt/bro_lcntBases-rawBisos/blob/main/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/AI-WorkPlan.org}{github.com/bxlcnt/bro\_lcntBases-rawBisos --- aiActivity\_EmacsConf26/AI-WorkPlan.org}}
+    \end{itemize}
+  \item The human as the conductor; AI as the musicians of an orchestra
+    \begin{itemize}
+    \item Every decision is mine, and every word is reviewed
+    \end{itemize}
+  \end{itemize}
+}
+
+\pnote{
+
+An AI disclosure. Much of the software behind this talk was created through AI:
+Claude, through VS Code Claude. So were these slides, the figures, and some of the narration;
+a few slides are narrated by a synthetic voice, and I will say so when that happens.
+
+And this talk was itself made as an AI-Activity. It has its own Work-Plan, its own status file
+and its skills, all in Git, the very model I am about to present. The link is on the slide.
+
+I think of myself as the conductor, and of AI as the musicians of an orchestra.
+The decisions are mine, and I have reviewed every word.
 
 }
 
@@ -502,7 +566,9 @@ all consistently. Those who think only in terms of VS Code don't know what they 
     \hline
     2. MCPs & Emacs' editing capabilities to AIs; AIs into the Lisp engine & claude-code-ide.el, monet & MCP \\
     \hline
-    \textcolor{violet}{3. Workflows} & \textcolor{violet}{Transferable, team-oriented long contexts} & \textcolor{violet}{bisos.aiActivity} & \textcolor{violet}{VS Code Claude} \\
+    3.1 Workflow\newline Frameworks & Org-mode backlog and design\newline docs for agents & dev-agent-backlog & Claude Code\newline plugin \\
+    \hline
+    \textcolor{violet}{3.2 Workflow\newline Frameworks} & \textcolor{violet}{Team-oriented, transferable\newline AI-Activities in org-mode} & \textcolor{violet}{bisos.aiActivity} & \textcolor{violet}{VS Code Claude} \\
     \hline
   \end{tabular}
   }
@@ -519,8 +585,96 @@ The second is MCPs: ones that expose Emacs' editing capabilities to the AI,
 and ones that give the AI access to the Lisp engine, such as claude-code-ide.el, which does both,
 and monet.
 
-The third is AI workflows, which is where bisos.aiActivity sits. Its interface is
-VS Code Claude, and the workflow is layered so that it is also available outside of Emacs.
+The third is AI workflow frameworks, and in Emacs both are org-mode based.
+dev-agent-backlog keeps an org-mode backlog and design documents for agents, as a Claude Code plugin.
+bisos.aiActivity is where this talk sits: team-oriented, transferable AI-Activities in org-mode.
+Its interface is VS Code Claude, and the workflow is layered so that it is also available outside of Emacs.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "AI Workflow Frameworks"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /AI Workflow Frameworks/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{AI Workflow Frameworks}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The Emerging World of AI Workflow Frameworks" :subtitle "Prior and Similar Art (as of November 2026)" :label "aiWorkflowFrameworks" :comment "body=table" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=aiWorkflowFrameworks The Emerging World of AI Workflow Frameworks body=table
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=aiWorkflowFrameworks]
+    \frameaudio{"audio/aiWorkflowFrameworks.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/aiWorkflowFrameworks/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=aiWorkflowFrameworks]
+    \frameaudio{"audio/aiWorkflowFrameworks.mp3"}
+    \frametitle{The Emerging World of AI Workflow Frameworks}
+    \framesubtitle{Prior and Similar Art (as of November 2026)}
+%%BxPy: impressiveFrameParSet('aiWorkflowFrameworks', 'always', 'True')
+%%BxPy: impressiveFrameParSet('aiWorkflowFrameworks', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+{\footnotesize \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{|p{1.35in}|p{2.35in}|p{1.25in}|}
+    \hline
+    \textbf{Kind} & \textbf{Examples} & \textbf{Shared by a team?} \\
+    \hline
+    Claude Code distribution & plugins, marketplaces, rules & per user or project \\
+    \hline
+    Memory banks & Cline, Roo Code & often individual \\
+    \hline
+    Spec-driven development & GitHub Spec Kit, AWS Kiro, BMAD & if committed \\
+    \hline
+    Org-mode agent backlogs & dev-agent-backlog (Emacs, org-mode), Claude Code Tasks & per project \\
+    \hline
+    Rules sync, starter kits & AGENTS.md, Ruler, claude-code-templates & if committed \\
+    \hline
+    \textcolor{violet}{bisos.aiActivity} & \textcolor{violet}{AI-Activities: templates, Work-Plans, skills, org-mode} & \textcolor{violet}{by design} \\
+    \hline
+  \end{tabular}
+  }
+
+  \vspace{0.1in}
+  {\scriptsize Survey: \href{https://github.com/bisos-pip/aiActivity/blob/main/PriorAndSimilarArt.org}{github.com/bisos-pip/aiActivity --- PriorAndSimilarArt.org}}
+
+\pnote{
+
+The third dimension is not unique to Emacs. A whole world of AI workflow frameworks is
+emerging, and it is worth knowing where it stands, as of November 2026.
+
+Claude Code distributes skills and commands through plugins and marketplaces.
+Memory banks, in Cline and Roo Code, keep a project's state in files the agent reads.
+Spec-driven development, with GitHub Spec Kit, AWS Kiro and BMAD, goes from a specification
+to a plan and tasks. dev-agent-backlog keeps an org-mode backlog for agents; it is the one
+closest to Emacs. Claude Code's own Tasks can be shared between sessions.
+And rules are synced across agents, with AGENTS.md as the common file.
+
+Look at the last column. Most of these are individual, or shared only if someone commits them.
+bisos.aiActivity is team-oriented by design. The full survey, with its sources,
+is in the bisos.aiActivity repository.
 
 }
 
@@ -577,7 +731,7 @@ VS Code Claude, and the workflow is layered so that it is also available outside
   \item The chatbot paradigm is simplistic and individualistic ---\\
     and can lead to deskilling and homogenization of knowledge\\
     {\footnotesize (Ghosh et al., \textit{What if AI systems weren't chatbots?})}
-  \item How do we build on org-mode, git and Emacs for AI-Workflows that are
+  \item How do we build on org-mode, git and Emacs AI workflow frameworks that are
     \textbf{team-oriented} and \textbf{transferable}?
   \item How do we create collections of \textbf{shareable skills} for our Work-Plans?
   \item What \textbf{models and terminology} do Emacs-centered AI-Activities need?
@@ -599,7 +753,7 @@ The convivial Emacs environment has plenty of potential to go beyond the chatbot
 but we need to shape those models properly.
 
 How do we go about building on our existing org-mode, git and Emacs user interfaces to
-create AI-Workflows that are team-oriented and transferable?
+create AI workflow frameworks that are team-oriented and transferable?
 How do we go about creating collections of sharable skills for our Work-Plans?
 What are the models and terminology that we need to establish for Emacs centered AI-Activities?
 These are the topics that this talk deals with.
@@ -1124,21 +1278,21 @@ and its model and terminology.
 \section{Principles}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "bisos.aiActivity Principles: Convivial, Collaborative, Cumulative" :subtitle "" :label "threeCs" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "bisos.aiActivity Principles" :subtitle "Convivial, Collaborative, Cumulative, Continual" :label "fourCs" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=threeCs bisos.aiActivity Principles: Convivial, Collaborative, Cumulative body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=fourCs bisos.aiActivity Principles body=itemize
 
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=threeCs]
-    \frameaudio{"audio/threeCs.mp3"}
+\begin{frame}[fragile,plain,label=fourCs]
+    \frameaudio{"audio/fourCs.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/threeCs/slide-1.png" height="500">
+<img src="./disposition.gened/fourCs/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -1146,12 +1300,12 @@ and its model and terminology.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=threeCs]
-    \frameaudio{"audio/threeCs.mp3"}
-    \frametitle{bisos.aiActivity Principles: Convivial, Collaborative, Cumulative}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('threeCs', 'always', 'True')
-%%BxPy: impressiveFrameParSet('threeCs', 'transition', 'UnSpecified')
+\begin{frame}[fragile,plain,label=fourCs]
+    \frameaudio{"audio/fourCs.mp3"}
+    \frametitle{bisos.aiActivity Principles}
+    \framesubtitle{Convivial, Collaborative, Cumulative, Continual}
+%%BxPy: impressiveFrameParSet('fourCs', 'always', 'True')
+%%BxPy: impressiveFrameParSet('fourCs', 'transition', 'UnSpecified')
 %%%#+END:
 
 
@@ -1159,6 +1313,8 @@ and its model and terminology.
   \item \textbf{Convivial} --- shaped by its user, not the reverse (Illich)
   \item \textbf{Collaborative} --- many sessions and many colleagues toward shared goals
   \item \textbf{Cumulative} --- each participant profits from the others' AI interactions
+  \item \textbf{Continual} --- never finished: every session improves the activity itself ---\\
+    its skills, templates and Work-Plan
   \end{itemize}
 
   \vspace{0.15in}
@@ -1169,7 +1325,10 @@ and its model and terminology.
 
 The move beyond the chatbot is toward AI that is convivial, shaped by its user and
 not the reverse; collaborative, many sessions and many colleagues toward shared goals;
-and cumulative, each participant profiting from the others' AI interactions.
+cumulative, each participant profiting from the others' AI interactions;
+and continual: an AI-Activity is never finished. Every session improves the activity itself,
+its skills, its templates and its Work-Plan. A chat ends, and what it learned goes with it;
+an AI-Activity keeps getting better.
 
 That needs a foundation that supports it: Linux, Git and org-mode first,
 and then AI usage shaped within it.
@@ -1594,6 +1753,9 @@ Homogeneous ones share the same digital ecosystem templates; heterogeneous ones 
 
 In fact, this presentation is worked on from a session rooted in a Python package,
 reaching it as a foreign AI-Activity.
+
+The next few slides are the mechanics. I'll hand their narration to the synthetic voice
+I mentioned, and take it back when we get to Emacs and VS Code.
 
 }
 
@@ -2157,7 +2319,7 @@ Every lesson learned in one project becomes a line in a skill, for the next proj
 
 \pnote{
 
-Next, the interface between Emacs and VS Code Claude.
+I'm back. Next, the interface between Emacs and VS Code Claude.
 
 }
 \end{frame}

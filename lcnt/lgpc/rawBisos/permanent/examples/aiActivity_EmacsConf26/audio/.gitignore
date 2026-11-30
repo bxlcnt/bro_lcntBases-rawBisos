@@ -1,8 +1,11 @@
-# Audio is regenerated (tts-) or kept elsewhere (rec-); the links say what plays.
-*.mp3
-*.wav
+# Kept in git: rec-<label>.mp3 and rec-<label>.textHash (the recordings) and the <label>.mp3 links
+# (what plays). Made again by audioProc.spcs -i audioBuild: the tts, the lengths, the narration text.
+tts-*
 *.length
-*.textHash
+*.narr
+narrations.txt
+*.wav
 .*.tmp*
+.*.lnk
 .tts-*
 __pycache__/

@@ -30,7 +30,7 @@
 \begin{whenOrg}
 * [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:lcnt:latex:inputed-title)][dbf]]
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   /*PLPC-180072 -- LCNT Panel -- lcntProc.sh, presProc.sh and Mailings*/
-*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Team-Oriented AI-Activity with Emacs: Beyond the Chatbot*
+*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Team-Oriented AI-Activity: Beyond the Chatbot*
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   http://www.by-star.net/PLPC/180072
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   [[elisp:(find-file "presentationEnFa.ttytex")][Visit ./presentationEnFa.ttytex]] || [[elisp:(find-file "articleEnFa.ttytex")][Visit ./articleEnFa.ttytex]] || [[elisp:(find-file "presArtEnFa.ttytex")][Visit ./presArtEnFa.ttytex]] || 
 
@@ -175,10 +175,10 @@
 }
 
 \title[Team-Oriented AI-Activity: Beyond the Chatbot]
-{Team-Oriented AI-Activity with Emacs:\\ Beyond the Chatbot}
+{Team-Oriented AI-Activity:\\ Beyond the Chatbot}
 
-\subtitle[Durable, Transferable AI Context with bisos.aiActivity]
-{Durable, Transferable AI Context with the Org-Based bisos.aiActivity}
+\subtitle[Org-Mode Based: Richest in Emacs, Open to VS Code]
+{Org-Mode Based: Richest in Emacs, Open to VS Code}
 
 \author[Mohsen Banan --- \fa{محسن بنان}]
 {\textit{Emacs Conference 2026}\\
