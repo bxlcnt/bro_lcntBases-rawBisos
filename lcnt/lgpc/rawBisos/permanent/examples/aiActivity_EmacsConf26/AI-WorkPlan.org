@@ -12,25 +12,28 @@
 
 ####+BEGIN: b:ai:workflow/driver
 *  [[elisp:(revert-buffer)][revert-buffer]] | [[elisp:(toggle-read-only)][read/wr]] | [[elisp:(show-all)][Show-All]]  [[elisp:(org-shifttab)][Overview]]  [[elisp:(progn (org-shifttab) (org-content))][Content]] | [[elisp:(delete-other-windows)][(1)]] | [[elisp:(progn (save-buffer) (kill-buffer))][S&Q]] [[elisp:(save-buffer)][Save]] [[elisp:(kill-buffer)][Quit]] [[elisp:(bury-buffer)][Bury]] [[elisp:(magit)][Magit]]
-*  [[elisp:(org-cycle)][AI Workflow Driver :: /bx- commands]]    *After |S|: submitted*
-  newStart :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bisos-pip/bisos.aiActivity/newStart/_nodeBase_")][Panel]] | [[bashRun:vscodeClaude-assemble.cs -i fullCheck][setup-check]] | [[bashRun:vscodeClaude-assemble.cs -i fullUpdate][setup]] | [[elisp:(b:vscode/init)][partner-init]] | [[elisp:(b:vscode/partnerShow)][partner-show]] | [[aiActivity:session-start][session-start]]
-  VS Code  :: [[elisp:(b:vscode/fileOpen)][Visit]] | [[elisp:(b:vscode/rootOpen)][root-window]] | [[elisp:(b:vscode:claude/dispatch)][Transient]]
-  Session  :: [[elisp:(b:vscode:claude/sessionSelect)][select-session]] | [[aiActivity:session-start][session-start]] | [[aiActivity:session-report][session-report]]  *|S|*  [[aiActivity:S=session-start][session-start]]
-  Activity :: [[aiActivity:activity-reach][activity-reach]] | [[aiActivity:activity-report][activity-report]]  *|S|*  [[aiActivity:S=activity-reach][activity-reach]]
-  Read     :: [[aiActivity:status-read][status-read]] | [[aiActivity:archive-read][archive-read]] | [[aiActivity:ai-outputs][ai-outputs]]  *|S|*  [[aiActivity:S=status-read][status-read]] | [[aiActivity:S=archive-read][archive-read]] | [[aiActivity:S=ai-outputs][ai-outputs]]
-  Work     :: [[aiActivity:todo-do][todo-do]] | [[aiActivity:todo-done][todo-done]]  *|S|*  [[aiActivity:S=todo-do][todo-do]] | [[aiActivity:S=todo-done][todo-done]]
-  Record   :: [[aiActivity:status-update][status-update]] | [[aiActivity:archive-update][archive-update]]  *|S|*  [[aiActivity:S=status-update][status-update]] | [[aiActivity:S=archive-update][archive-update]]
-  Git      :: [[aiActivity:git-commit-msg][git-commit-msg]] | [[aiActivity:git-commit-walk][git-commit-walk]]  *|S|*  [[aiActivity:S=git-commit-msg][git-commit-msg]]
-  Close    :: [[aiActivity:git-uncommitted-list][git-uncommitted-list]] | [[aiActivity:session-verify][session-verify]]  *|S|*  [[aiActivity:S=git-uncommitted-list][git-uncommitted-list]] | [[aiActivity:S=session-verify][session-verify]]
+*  [[elisp:(org-cycle)][AI Workflow Driver]]  --  *$Emacs*  *^Bash*  /@VS Code/  #prompt-claude  _!submit-claude_
+  State     :: (Refresh, on the Info line, shows the session)
+  Info      :: *[[elisp:(b:ai:workflow/driver/refresh)][$Refresh]]* | *[[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bisos-pip/bisos.aiActivity/newStart/_nodeBase_")][$Panel]]* | *[[elisp:(b:vscode:claude/dispatch)][$Transient]]* | *[[elisp:(b:vscode/partnerShow)][$partner]]* | *[[file:/bisos/git/bxRepos/blee/vscode-claude/README.org][$vscode-claude-README]]* | *[[file:/bisos/git/bxRepos/bisos-pip/aiActivity/README.org][$aiActivity-README]]*
+  newStart  :: *[[bashRun:vscodeClaude-assemble.cs -i fullCheck][$setup-check]]* | *[[bashRun:vscodeClaude-assemble.cs -i fullUpdate][$setup]]* | *[[elisp:(b:vscode/init)][$partner-init]]* | [[aiActivity:session-start][#session-start]] | _[[aiActivity:S=session-start][!session-start]]_
+  VS Code   :: *[[bashRunHere:vscode.cs][^vscode.cs]]* | *[[bashRunHere:vscodeClaude.cs][^vscodeClaude.cs]]* | /[[elisp:(b:vscode/fileOpen)][@Visit]]/ | /[[elisp:(b:vscode/rootOpen)][@root-window]]/   <- Ctrl+K Ctrl+E
+  Session   :: *[[elisp:(b:vscode:claude/sessionSelect)][$select-session]]* | [[aiActivity:session-start][#session-start]] | [[aiActivity:session-report][#session-report]] | [[aiActivity:session-summary][#session-summary]] | _[[aiActivity:S=session-start][!session-start]]_
+  Activity  :: *[[bashRunHere:aiActivity.cs][^aiActivity.cs]]* | [[aiActivity:activity-reach][#activity-reach]] | [[aiActivity:activity-report][#activity-report]] | _[[aiActivity:S=activity-reach][!activity-reach]]_
+  Read      :: [[aiActivity:status-read][#status-read]] | [[aiActivity:archive-read][#archive-read]] | [[aiActivity:ai-outputs][#ai-outputs]] | _[[aiActivity:S=status-read][!status-read]]_ | _[[aiActivity:S=archive-read][!archive-read]]_ | _[[aiActivity:S=ai-outputs][!ai-outputs]]_
+  Work      :: [[aiActivity:todo-do][#todo-do]] | [[aiActivity:todo-done][#todo-done]] | _[[aiActivity:S=todo-do][!todo-do]]_ | _[[aiActivity:S=todo-done][!todo-done]]_ | *[[elisp:(b:ai:workflow/driver/aiOutputsVisit)][$Visit-AiOutputs]]*
+  Record    :: [[aiActivity:status-update][#status-update]] | [[aiActivity:archive-update][#archive-update]] | [[aiActivity:context-trim][#context-trim]] | _[[aiActivity:S=status-update][!status-update]]_ | _[[aiActivity:S=archive-update][!archive-update]]_
+  Git       :: [[aiActivity:git-uncommitted-list][#git-uncommitted-list]] | [[aiActivity:git-commit-msg][#git-commit-msg]] | _[[aiActivity:S=git-uncommitted-list][!git-uncommitted-list]]_ | _[[aiActivity:S=git-commit-msg][!git-commit-msg]]_
+  Close     :: [[aiActivity:session-verify][#session-verify]] | [[aiActivity:skills-improve][#skills-improve]] | _[[aiActivity:S=git-commit-walk][!git-commit-walk]]_ | _[[aiActivity:S=git-pull-list-add][!git-pull-list-add]]_
+  newResume :: *[[bashRun:git -C /bxRepos/blee-binders/evolution pull --rebase][$outputs-pull]]* | *[[elisp:(b:ai:workflow/driver/pullListVisit)][$pull-list]]* | *[[bashRun:pipPkgsStatus.cs -i pkgsStatus][$pipPkgsStatus]]* | [[aiActivity:newResume-confirm][#newResume-confirm]] | _[[aiActivity:S=newResume-confirm][!newResume-confirm]]_
 
 ####+END:
 
 ####+BEGIN: b:ai:file/particulars
 * AI Working Context
-  Working Directory: /bxRepos/bxlcnt/bro_lcntBases-rawBisos/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26
+  Working Directory: /de/sys/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26
   File: /bisos/git/auth/bxRepos/bxlcnt/bro_lcntBases-rawBisos/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/AI-WorkPlan.org
   Activity: lcnt
-  Companion Docs: AI-DevStatus.org
+  Companion Docs: AI-WORKFLOW.org, AI-Activity.org, AI-DevStatus.org
 
 ####+END:
 
@@ -140,8 +143,8 @@ We dont need to get it al right in Stage 3, we will iterate.
 
 * Stage 3 TODOs  -- In Progress
 ** +
-** LOOP [#A] <<3.1>> Based on [[Stage 3]] create an initial set of slides   :aiAndMe:
-SCHEDULED: <2026-11-17 Tue 18:17>
+** DONE [#A] <<3.1>> Based on [[Stage 3]] create an initial set of slides :aiAndMe:
+CLOSED: [2026-11-29 Sun 20:46] SCHEDULED: <2026-11-17 Tue 18:17>
 :PROPERTIES:
 :ORIGIN: Mohsen
 :IMPORTANCE: Medium
@@ -205,7 +208,8 @@ Not done / open:
 - The observations part is a stub, to be developed with Mohsen.
 - The slides were written by a generator (scratch, not kept); further edits go to the body file.
 
-** TODO [#A] <<3.2>> Narration to audio: =audio/<label>.mp3= per frame by text-to-speech :aiAndMe:
+** DONE [#A] <<3.2>> Narration to audio: =audio/<label>.mp3= per frame by text-to-speech :aiAndMe:
+CLOSED: [2026-11-29 Sun 20:46]
 :PROPERTIES:
 :ORIGIN: Mohsen
 :IMPORTANCE: Medium
@@ -256,6 +260,356 @@ written straight to =<label>.mp3=; both changed):
 
 ** -
 
+* Stage 4: Move towards the real presentation 
+
+<<Stage 4>>
+
+Goal: Implement the following outline
+
+<<Slide 1>>:  Team-Oriented AI-Activity with Emacs and VS Code Claude:
+          Beyond the Chatbot:
+          DUrable, Transferable AI Context with the Org Based bisos.aiActivity
+
+<<Slide 2>>: My Video
+         - Over the past 40 years we have abosrbed anything and everything into emacs
+         - The Came AI.
+         - We are going to absrobe that too.
+         - This presentation is about a way of doing that.
+         - In these early days of AI, none of us can say that we have it figured out.
+           But we can share ideas and shape collaborative directions in Emacs' context
+         - AI Disclosure: Much of what is in here (the software, this presentation, the images, and even voice of some of the naration) has been created through AI.
+         - I like to think of myslef as a conductor and think of AI as the musicians of an orchestra.
+
+<<Slide 3>>: AI and Emacs, A Match Made In Heaven
+         Natural Language Inteligence Souroundiung the Unified Omni-Moded Emacs
+
+         (text from Emacs Is Omni-Moded comes here)
+
+<<Slide 4>>: Three Dimensions of Emacs (exisiting slide)
+         Make it be 4 Columns instead of 3
+         4th column is "Interface".
+         Interface is one of 1) API, 2) Terminal 3) VS-Code-Claude
+         "1. Packages" will be broken to two parts
+            1.1 gptel, aidermacs  -> API
+            1.2 claude-code.el and claude-code-ide.el -> Terminal
+         "3. Workflow" will have vscode as interface
+
+<<Slide 5>>: Scope and Context of bisos.AI-Activity
+
+        After having created the needed macinaries to interact with LLM-AIs
+        and after having created the needed MCP for giving AI access to Emacs,
+        we need to address the right model for conducting AI Activities through
+        our exisiting rich Emacs and Linux paradigms.
+
+        The exisiting common chat bot paradigm is simplistic and individualistic.
+        In xxx paper, they mention how it is potentially harmful and can lead to deskilling, etc.
+
+        The convivial Emacs environment has plenty of potentials go beyond the chatbot,
+        but we need to shape those models properly.
+        
+        How do we go about building on our exisiting org-mode, git and Emacs user interfaces to
+        create AI-Workflows that are team-oriented, that are transferable?
+
+        How do we go about creating collections of sharables skills for our Work-Plans?
+
+        What are the models and terminology that we need to establish for Emacs centered AI-Activities?
+
+        These are the topics that this talk deals with.
+
+        In this very fast moving environment AI environment, instead of
+        recreating the foundations that already exisit, I have chosen to bring
+        them in full as opposed to as components.
+
+New Part --  Absorbing VS-Code-Claude Into Emacs
+        
+<<Slide 6>>: First, Absorbing VS-Code Into Emacs
+
+         Like it or not, Visual Studio Code (VS-Code) has become the most widely used
+         code editor, known for its large extension marketplace and
+         cross-platform support. In Team-Oriented settings, we have to deal with VS-Code.
+
+         Unlike the likes of Lex Friedman who switched from Emacs to VS-Code, we are going to absorbe
+         VS-Code into Emacs. Even in VS-Code your musel memory remains intact and there are
+         even org-mode extentions for VS-Code. 
+
+<<Slide 7>>: An Example Screencast for Using Emacs and VS-Code Together
+
+         Screen recording showing emacs-to-vscode and vscode-to-emacs connectivity.
+         and what VS-Code plugins are used.
+
+<<Slide 8>>: Our Layered Approach
+
+         The missing figure.
+         Stage-3-Slide-24 is not as good as the libreoffice version. 
+
+<<Slide 9>>: Using AI-Activity In VS-Code Without Emacs
+
+         The primary foundation of bisos.AI-Activity is org-mode, not Emacs.
+
+         A limited version of Org-mode is available in VS-Code and AI is fully aware of org-mode
+         so eventhough not as rich as the Emacs experience, bisos.AI-Activity is immediatly applicable
+         to pure VS-Code users.
+         
+<<Slide 10>>: Second, Absorbing VS-Code-Claude into Emacs
+
+        The general design of bisos.AI-Activity is AI Provider neutral.
+        But the current implementation is directly tied to Claude.
+
+        Antropic provides a first class plugin for Claude in VS-Code.
+        So, we use that. So, at that layer we can just absorb VS-Code-Claude into Emacs
+
+<<Slide 11>>: An Example Screencast for Using Emacs and VS-Code-Claude Together
+
+        - How a session is selected.
+        - How you can send a prompt from emacs directly to claude inside of vs-code.
+        - How Claude can invoke anything inside of your emacs through emacsclient.
+
+New Part bisos.AI-Activity Overview
+        
+<<Slide 12>>: bisos.AI-Activity Principles: Convivial, Collaborative, Cumulative
+         Stage-3--Slide-11
+
+<<Slide 13>>: What is an AI-Activity?
+         Stage-3-Slide-12
+
+         But different Approach. A table like this:
+
+         1) CLAUDE.md
+         2) AI-WORKFLOW.org
+         3) AI-Activity.org
+         4) AI-DevStatus.org
+         5) AI-WorPlan.org
+
+<<Slide 14>>: Org-Mode
+         Stage-3-Slide-13
+
+<<Slide 15>>: Two Parts:
+         Stage-3-Slide-14
+         subTitle: And Emacs Interface
+         
+         Under Templates:
+         2.1 aiActivityWorkFlow
+         2.2 aiTemplates-DE
+
+         3) Emacs Interface
+            3.1 bisos-pip/vscodeClaude
+            3.2 blee/claude (find the right name)
+
+        Narration: DIY: You can reproduce all of what you are seeing
+        from these components. But these are all integrated in BISOS and Blee
+        and that is a better way. Instruction for the BISOS+Blee approach
+        is provided later.
+
+<<Slide 16>>: Structure at a Glance
+         Stage-3-Slide-15
+
+<<Slide 17>>: Model and Terminology
+
+         - Session Root
+         - WorkFlow commands
+         - Digital Ecosystem Templates and Skills
+         - /bx-reach
+         - Native, Foreign  (within session root, or outside it)
+         - Hierarchical, Lateral (within same repo or outside it)
+         - Homogenous, Heterogenous (Same Digital Ecosystem)
+
+           Stage3-Slide-18 has relevant information
+         
+<<Slide 18>>: Stage-3-Slide-16
+
+<<Slide 19>>: Stage-3-Slide-17
+
+<<Slide 20>>: Stage-3-Slide-19
+
+<<Slide 21>>: Stage-3-Slide-20
+
+<<Slide 22>>: Stage-3-Slide-21
+
+<<Slide 23>>: Stage-3-Slide-26
+
+<<Slide 24>>: Stage-3-Slide-27
+
+
+New Part --- Emacs to VS-Code-Claude Interface
+
+<<Slide 25>>: Stage-3-Slide-22
+
+<<Slide 26>>: Stage-3-Slide-23
+
+<<Slide 27>>: Driving Magit Through Claude
+
+          Closing A Session:
+          - /bx-session-verify
+          - /bx-skills-improve
+          - /bx-git-commit-walk
+          - /bx-git-pull-list-add
+
+          Work Cycle:
+          - /bx-todo
+          - /bx-commit-msg
+          - /bx-ai-outputs
+
+New Part  --- Getting bisos.AI-Activity as an Integral Part of ByStar, BISOS and Blee
+
+<<Slide 28>>: The ByStar Big Picture
+
+         Exisiting  Nature of Polyexistentails Book 2 Volumes Slide
+
+<<Slide 29>>: Obtaining the Book
+
+          Exisiting slide
+
+<<Slide 30>>: BISOS genesis
+
+          Exisiting slide
+          
+New Part --- Making it Your Own
+
+<<Slide 31>>: Stage-3-Slide-28
+
+<<Slide 32>>: Stage-3-Slide-30
+
+<<Slide 33>>: All Large FLOSS DEs need Something Like bisos.AI-Activity
+
+         What exists is particularly relevant to the Emacs Community
+
+<< Slide 34>>: Thanks -- Stage-3-Slide-32
+          
+
+        
+
+* Stage 4 TODOs  -- In Progress
+** +
+** TODO [#A] <<4.1>> Based on [[Stage 4]] build an initial cut which will evolve :aiAndMe:
+SCHEDULED: <2026-11-30 Mon 02:04>
+I have done a cp bodyPresArtEnFa.tex  stage3-bodyPresArtEnFa.tex
+We can now re-use bodyPresArtEnFa.tex for stage-4.
+Create a stage-4 as a starting point.
+----- Results: ------
+2026-11-30 (Claude; first cut). Done as agreed: a minimally functional narrated presentation,
+Reveal plus TTS, ready for review in =revealJsBase/presentationEnFa.html= (not released).
+
+Decisions by Mohsen (2026-11-30): 20 to 35 minutes; the new title is Slide 1's; an early "AI and
+the Software Engineering Profession" part, dense; where a slide in the outline is narration-shaped,
+his text is the =\pnote= and the slide gets condensed text; Slide 8 is the LibreOffice figure;
+Slides 18--24 are identical replacements; Slide 32 brings both =observations= and =tryIt=;
+Slides 28--30 use the slides behind EmacsConf25's videos, not the videos; all TTS recreated.
+
+Structure: 36 frames plus the title page, in eight parts (Introduction as a section, then
+the parts in the order of [[Stage 4]], with the new profession part after Slides 1--2):
+- Introduction: =greetings= (Slide 2, with a placeholder box for the speaker's video).
+- AI and the Software Engineering Profession: =profession= (natural-language compiler plus the
+  individual/team table), =continuityProblem= (continuity, plus the not-chatbot ownership points).
+- AI and Emacs: =matchMadeInHeaven= (Slide 3, the omni-moded text), =threeDimensions= (Slide 4,
+  four columns; packages split 1.1 API / 1.2 Terminal; claude-code-ide.el in both 1.2 and MCP; the
+  NOTYET note in the frame is now done and removed), =scopeOfAiActivity= (Slide 5, citing Ghosh et
+  al., "What if AI systems weren't chatbots?", =/bisos/panels/relevant-info/AI/3805689.3812232.pdf=).
+- Absorbing VS Code Claude Into Emacs: =absorbingVscode=, =emacsVscodeScreencast= (placeholder),
+  =layeredApproach= (=figures/blee-aiActivity-layers= from =blee/vscode-claude/images/LibreOffice/=,
+  pdf cropped), =vscodeWithoutEmacs=, =absorbingVscodeClaude=, =vscodeClaudeScreencast= (placeholder).
+- bisos.aiActivity Overview: =threeCs= (retitled "Principles"), =whatIsAiActivity= (the five-file
+  table), =orgNotMarkdown=, =twoParts= (subtitle "And the Emacs Interface"; 2.1 aiTemplates-workFlow,
+  2.2 aiTemplates-DE, 3.1 bisos-pip/vscodeClaude, 3.2 blee/vscode-claude, with the DIY narration),
+  =structureAtGlance=, =modelTerminology= (Slide 17, absorbing =sessionActivities=), then Stage 3's
+  homogeneous, heterogeneous, startupWorkflow, usageWorkflow, bxCommands, assembleTemplates,
+  ecosystemSkills unchanged.
+- Emacs to VS Code Claude Interface: =emacsVscodePairing=, =emacsVscodeChannels=,
+  =magitThroughClaude= (current command names: =/bx-todo-do=, =/bx-git-commit-msg=).
+- Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee: =twoVolumesConcepts=
+  (retitled "The ByStar Big Picture"), =obtainingPolyBook= (as an image, with the narration of
+  EmacsConf25's video insert), =rawBleeBootstrap= (retitled "BISOS Genesis").
+- Making It Your Own: =yourOwnTemplates=, =observations=, =allFlossDes= (Slide 33), =tryIt=, =thanks=.
+Dropped from Stage 3: =scopeOfTalk=, =naturalLanguageCompiler=, =individualVsTeam=, =noLayeringYet=,
+=notChatbot=, =emacsOmniModed=, =vscodeClaudeLayers=, =agentNeutral=, =exampleSession= (their
+content is folded in where noted; all remain in =stage3-bodyPresArtEnFa.tex=).
+
+Title: =LCNT-INFO/mainTitle=, =subTitle=, =shortTitle= and the hand-edited =\title= of
+=presentationEnFa.ttytex= ("Team-Oriented AI-Activity / with Emacs and VS Code Claude: / Beyond the
+Chatbot", subtitle unchanged, footer "Team-Oriented AI-Activity: Beyond the Chatbot").
+
+How it was built: the body was generated (a scratch script, not kept) from the Stage 3 body, the
+EmacsConf25 body and new frames; the dblock pass ran in Mohsen's Blee through
+=bx-dblock -p emacsSocket== (it changed only org lines); then =lcntProc.sh -i beamerDerivedFullBuild=
+with =G_emacsServerPid= exported, so the build's own bx-dblock calls reach that Blee. Further edits go
+to the body file.
+
+Tested: 37 pages, 37 =disposition.gened/*/slide-1.png=; every page looked at. The Reveal HTML has 37
+sections, each with its image and =audio/<label>.mp3=; every referenced file exists except
+=audio/titlePage.mp3= (the title page has an empty =\pnote=, as in Stage 3). TTS: =ttsClean= then
+=ttsGenerate=, 36 frames, 17:53. The only build errors are BibTeX's missing =plpcUrl.bib= (as before).
+
+Not done / open:
+- Nobody has listened, or played the Reveal deck (no sound device here).
+- Placeholders: the speaker's video (=greetings=) and the two screencasts.
+- =presArtEnFa.ttytex= (its title-page dblock) and the presArt builds were not regenerated or checked.
+- =rawBleeBootstrap='s narration still says Debian 12, from EmacsConf25.
+- =obtainingPolyBook= alone is 2:14 of narration; =scopeOfAiActivity= 1:20.
+- The templates URL question from 3.1 (bxexamples vs bxObjects) is still open; slides use bxObjects.
+
+2026-11-30, part-opening frames. "New Part" in [[Stage 4]] meant, besides the =\part= dblock, a
+part-opening frame as in EmacsConf25 (=part_polyexistentialsBook=): a non-plain frame
+(=:beamer ""=) whose body is =\tableofcontents=, the sections of that part. Added after each of the
+seven =\part= dblocks: =part_profession=, =part_aiAndEmacs=, =part_absorbingVscodeClaude=,
+=part_aiActivityOverview=, =part_emacsVscodeClaudeInterface=, =part_bystarBisosBlee=,
+=part_makingItYourOwn=, each with a one- or two-line =\pnote= (Claude's wording, to be replaced).
+The dblock pass changed only org lines. Rebuilt: 44 pages, 44 frame images, 44 Reveal sections with
+audio; TTS for the seven new frames; 43 narrated frames, 18:36. The Overview part lists nine
+sections, the most of any part; its TOC still fits.
+
+2026-11-30, revision (Mohsen's decisions, same day):
+- "Absorbing VS Code Claude Into Emacs" now opens with =layeredApproach=, then sections matching the
+  figure's columns in the order B, A: "B --- Blee + VS Code Claude" (=absorbingVscode=, its
+  screencast, =absorbingVscodeClaude=, its screencast) and "A --- VS Code Only" (=vscodeWithoutEmacs=).
+  No bridge frame for C. Each slide refers back to the figure by a text line (and a sentence in its
+  narration): column B, layer 3 or 4; column A; and column C on =emacsVscodePairing=,
+  =emacsVscodeChannels=, =magitThroughClaude=. No highlighted variants of the =.odg=.
+- =twoParts= carries the five URLs: bisos-pip/aiActivity, bxObjects/aiTemplates-workFlow,
+  bxObjects/aiTemplates-DE, bisos-pip/vscodeClaude, bx-blee/vscode-claude.
+- =tryIt= removed; =yourOwnTemplates=, retitled "Get It, Then Make It Your Own", has the two ways
+  to get it (DIY from the five components; adopting BISOS + Blee, BISOS Genesis), then making it
+  your own, and "let me know what breaks".
+- =allFlossDes= now comes before =observations=.
+- Title: "Team-Oriented AI-Activity with Emacs: / Beyond the Chatbot" (subtitle unchanged), in
+  =presentationEnFa.ttytex= and =LCNT-INFO/mainTitle=, =shortTitle=.
+Done by a scratch script reordering whole blocks; the dblock pass changed only org lines. Rebuilt:
+43 pages, 43 frame images, 43 Reveal sections with audio; TTS regenerated for the changed frames,
+tryIt's removed; 42 narrated frames, 19:28. The changed pages were looked at.
+
+2026-11-30, review items 1--6 (Claude's review of the deck; Mohsen chose these six):
+1. Narration: =obtainingPolyBook= cut from 2:11 to about 0:26; =rawBleeBootstrap= rewritten for this
+   talk (the second way to get bisos.aiActivity; no Debian version named, since bxGenesis/start's
+   README still says 12 while its work since 2026-11-26 is on 13).
+2. Thanks stands alone: its section dblock removed, so it is no longer in the last part's TOC.
+3. Work in progress: the BISOS Genesis alert now reads "A Work in Progress --- Enough is functional
+   to start. Try it first on a disposable VM." (after the README's "a perpetual work in progress.
+   Enough is functional ..."); =yourOwnTemplates= marks BISOS + Blee as a work in progress.
+4. =layeredApproach= full frame: no frame title (the figure has its own); the figure is sized by the
+   paper, =\makebox= of =0.97\paperwidth= by =0.9\paperheight=.
+5. =twoParts= is an image-then-HTML pair, as EmacsConf25's =obtainingSources=: =twoPartsInsert=
+   (=insertDerivedImage=, the Beamer image, the main narration), then =twoParts= (=frame:begin/plain=,
+   the same content as native HTML, "And here are the same links as a native Reveal slide."). The
+   five links are clickable in Reveal. As in EmacsConf25, the insert frame leaves a placeholder page
+   ("Reveal Image Insertion Of ...") in the PDF; Reveal and the video do not show it.
+6. Figure titles: "Homegenous" and "Heterogenous" fixed to "Homogeneous" and "Heterogeneous" in
+   =bisos-pip/aiActivity/py3/images/LibreOffice/aiActivity{Homogenous,Heterogenous}.odg= (in place,
+   =content.xml= only; file names unchanged). Then "aiTemplates-workPlan" (three boxes in the two
+   figures) fixed to "aiTemplates-workFlow", the repo's name. Once Mohsen installed LibreOffice,
+   =figProc.sh -i odgConvert= regenerated png, pdf and ps (at first it had failed silently: no
+   =libreoffice= on PATH, and =opDo= returned 0). Copied into =figures/= (pdf cropped as in Stage 3;
+   the odg and ps copies refreshed too) and rebuilt; both slides looked at.
+The dblock pass changed only org lines. Rebuilt: 44 pages, 44 frame images, 44 Reveal sections with
+audio; TTS regenerated for the five changed frames; 43 narrated frames, 17:03. Pages looked at.
+
+2026-11-30, two more (Mohsen):
+- =homogeneousActivity= retitled "Homogeneous AI-Activities", to pair with "Heterogeneous AI-Activities".
+- New placeholder =guidedTour=, "A Guided Tour of an AI-Activity, in Emacs and VS Code" (Mohsen's
+  "An AI-Activity Guided Tour Through Emacs and VS Code", reworded), in a new section "A Guided Tour"
+  closing the "Emacs to VS Code Claude Interface" part (column C), after =magitThroughClaude=. Mohsen
+  is to record a walk through =bisos-pip/aiActivity/AI-WorkPlan.org=; the frame then becomes a
+  =derivedVideo= (as EmacsConf25's =rawBleeBootstrap=) or keeps its image with the recording beside it.
+Rebuilt: 45 pages, 45 frame images, 45 Reveal sections with audio; 44 narrated frames, 17:15.
+
+** -
 
 
 # Local Variables:

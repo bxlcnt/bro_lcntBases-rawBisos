@@ -2,7 +2,8 @@
 
 %%%#+BEGIN: bx:dblock:global:this-file :disabledP "false" :mode "auto"
 \begin{whenOrg}
-*  #This File: /lcnt/lgpc/bystar/permanent/engineering/aiActivity_EmacsConf26/bodyPresArtEnFa.tex
+*  #This File: /de/sys/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/bodyPresArtEnFa.tex
+
 \end{whenOrg}
 %%%#+END:
 
@@ -10,11 +11,12 @@
 \begin{whenOrg}
 * [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:lcnt:latex:inputed-title)][dbf]]
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   /*PLPC-180072 -- LCNT Panel -- lcntProc.sh, presProc.sh and Mailings*/
-*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Beyond the Chatbot: Team-Oriented AI in Emacs*
+*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   *Team-Oriented AI-Activity with Emacs: Beyond the Chatbot*
 *  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   http://www.by-star.net/PLPC/180072
-*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   [[elisp:(find-file "presentationEnFa.ttytex")][Visit ./presentationEnFa.ttytex]] || [[elisp:(find-file "articleEnFa.ttytex")][Visit ./articleEnFa.ttytex]] || [[elisp:(find-file "presArtEnFa.ttytex")][Visit ./presArtEnFa.ttytex]] ||
+*  [[elisp:(beginning-of-buffer)][Top]] ################  [[elisp:(delete-other-windows)][(1)]]   [[elisp:(find-file "presentationEnFa.ttytex")][Visit ./presentationEnFa.ttytex]] || [[elisp:(find-file "articleEnFa.ttytex")][Visit ./articleEnFa.ttytex]] || [[elisp:(find-file "presArtEnFa.ttytex")][Visit ./presArtEnFa.ttytex]] || 
 
 * [[elisp:(org-shifttab)][<)]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:lcnt:latex:inputed-title)][dbFunc)]]  E|
+
 \end{whenOrg}
 %%%#+END:
 
@@ -25,6 +27,7 @@
 *  /Maintain/ ::  [[elisp:(call-interactively (quote cvs-update))][cvs-update]] | [[elisp:(bx:org:agenda:this-file-otherWin)][Agenda-This]] [[elisp:(bx:org:todo:this-file-otherWin)][ToDo-This]] | [[elisp:(bx:org:agenda:these-files-otherWin)][Agenda-These]] [[elisp:(bx:org:todo:these-files-otherWin)][ToDo-These]]
 
 * [[elisp:(org-shifttab)][<)]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:global:org-controls)][dbFunc)]]  E|
+
 \end{whenOrg}
 %%%#+END:
 
@@ -38,6 +41,7 @@
 *      Build & Preview   ::  [[elisp:(bx:iimBash:cmndLineExec :wrapper "" :name "lcntProc.sh" :iif "buildPdfPreview" :iifArgs "bodyPresArtEnFa.tex")][lcntProc.sh -i buildPdfPreview bodyPresArtEnFa.tex]] || [[elisp:(bx:iimBash:cmndLineExec :wrapper "" :name "lcntProc.sh" :iif "buildHtmlPreview" :iifArgs "bodyPresArtEnFa.tex")][lcntProc.sh -i buildHtmlPreview bodyPresArtEnFa.tex]]
 
 * [[elisp:(org-shifttab)][<)]] [[elisp:(describe-function 'org-dblock-write:bx:dblock:lcnt:latex:commands)][dbFunc)]]  E|
+
 \end{whenOrg}
 %%%#+END:
 
@@ -58,9 +62,10 @@
 \section{Introduction}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Beyond the Chatbot" :subtitle "" :label "greetings" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Absorbing AI Into Emacs, Too" :subtitle "" :label "greetings" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=greetings Beyond the Chatbot body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=greetings Absorbing AI Into Emacs, Too body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -81,92 +86,45 @@
 
 \begin{frame}[fragile,plain,label=greetings]
     \frameaudio{"audio/greetings.mp3"}
-    \frametitle{Beyond the Chatbot}
+    \frametitle{Absorbing AI Into Emacs, Too}
     \framesubtitle{}
 %%BxPy: impressiveFrameParSet('greetings', 'always', 'True')
 %%BxPy: impressiveFrameParSet('greetings', 'transition', 'UnSpecified')
 %%%#+END:
 
+
 \begin{itemize}
-  \item Last year: Blee-LCNT --- content production with Emacs
-  \item This year: \textbf{AI inside Emacs} --- and beyond the chatbot
-  \item The case for \textbf{team-oriented, durable, transferable} AI context
-  \item \textbf{bisos.aiActivity}: an org-mode based set of tools for that
+  \item For 40 years we have absorbed anything and everything into Emacs
+  \item Then came AI --- we are going to absorb that too
+  \item This talk: \textbf{a way of doing that}
+  \item In these early days, none of us has it figured out
     \begin{itemize}
-    \item \texttt{pipx install bisos.aiActivity}
-    \item Templates meant to be forked and adapted
+    \item But we can share ideas and shape collaborative directions
     \end{itemize}
+  \item \textbf{AI disclosure}: much of the software, these slides, the images\\
+    and some of the narration were created through AI
+  \item The human as the conductor; AI as the musicians of an orchestra
   \end{itemize}
 
+  \vspace{0.15in}
+  \begin{center}
+    \fbox{\parbox{4.2in}{\centering \textcolor{gray}{\textit{Video of the speaker --- to be recorded}}}}
+  \end{center}
 \pnote{
 
 Greetings. Salaam. This is Mohsen Banan.
 
-Last year I presented Blee-LCNT, content production with Emacs.
-This presentation was produced with it.
+Over the past 40 years we have absorbed anything and everything into Emacs.
+Then came AI. We are going to absorb that too.
+This presentation is about a way of doing that.
 
-This year my topic is AI inside of Emacs, and moving beyond the chatbot:
-AI context that is durable, transferable and team oriented,
-and an org-mode based set of tools for it, called bisos.aiActivity.
+In these early days of AI, none of us can say that we have it figured out.
+But we can share ideas and shape collaborative directions in Emacs' context.
 
-}
+An AI disclosure: much of what is in here --- the software, this presentation, the images,
+and even the voice of some of the narration --- has been created through AI.
 
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Scope of This Talk" :subtitle "" :label "scopeOfTalk" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=scopeOfTalk Scope of This Talk body=itemize
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=scopeOfTalk]
-    \frameaudio{"audio/scopeOfTalk.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/scopeOfTalk/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=scopeOfTalk]
-    \frameaudio{"audio/scopeOfTalk.mp3"}
-    \frametitle{Scope of This Talk}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('scopeOfTalk', 'always', 'True')
-%%BxPy: impressiveFrameParSet('scopeOfTalk', 'transition', 'UnSpecified')
-%%%#+END:
-
-Integration of AI into Emacs has three dimensions:
-
-  \begin{enumerate}
-  \item \color{black} Emacs packages and interfaces for talking to LLM-AIs
-  \item MCPs exposing Emacs to AIs, and AIs to the Lisp engine
-  \item \color{violet} \textbf{AI-Workflows: transferable, team-oriented long contexts}
-  \end{enumerate}
-
-  \vspace{0.1in}
-  \color{black}
-  \begin{itemize}
-  \item A brief survey of (1) and (2)
-  \item \color{violet} \textbf{The emphasis is on (3)}
-  \end{itemize}
-
-\pnote{
-
-I organize the integration of AI into Emacs into three dimensions.
-Packages that talk to LLMs. MCPs that expose Emacs to the AI.
-And AI workflows that establish long, transferable, team-oriented contexts.
-
-I briefly survey the first two. The emphasis is on the third, in violet ink.
+I like to think of myself as a conductor, and of AI as the musicians of an orchestra.
 
 }
 
@@ -179,36 +137,28 @@ I briefly survey the first two. The emphasis is on the third, in violet ink.
 %%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
 \begin{whenOrg}
 *      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _AI and the Software Engineering Profession_ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _AI and the Software Engineering Profession_ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
 \newpage
 \part{AI and the Software Engineering Profession}
 %%%#+END:
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "AI as a Natural-Language Compiler"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI and the Software Engineering Profession" :subtitle "" :label "part_profession" :comment "body=TOC" :reveal "plain" :beamer ""
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /AI as a Natural-Language Compiler/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_profession AI and the Software Engineering Profession body=TOC
 
-\section{AI as a Natural-Language Compiler}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI as a Natural-Language Compiler" :subtitle "" :label "naturalLanguageCompiler" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=naturalLanguageCompiler AI as a Natural-Language Compiler body=itemize
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=naturalLanguageCompiler]
-    \frameaudio{"audio/naturalLanguageCompiler.mp3"}
+\begin{frame}[fragile,plain,label=part_profession]
+    \frameaudio{"audio/part_profession.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/naturalLanguageCompiler/slide-1.png" height="500">
+<img src="./disposition.gened/part_profession/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -216,66 +166,48 @@ I briefly survey the first two. The emphasis is on the third, in violet ink.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=naturalLanguageCompiler]
-    \frameaudio{"audio/naturalLanguageCompiler.mp3"}
-    \frametitle{AI as a Natural-Language Compiler}
+\begin{frame}[fragile,label=part_profession]
+    \frameaudio{"audio/part_profession.mp3"}
+    \frametitle{AI and the Software Engineering Profession}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('naturalLanguageCompiler', 'always', 'True')
-%%BxPy: impressiveFrameParSet('naturalLanguageCompiler', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('part_profession', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_profession', 'transition', 'UnSpecified')
 %%%#+END:
 
-\begin{itemize}
-  \item Machine code $\rightarrow$ assembler $\rightarrow$ high-level languages
-    $\rightarrow$ \textbf{natural language}
-  \item We now state intent; the AI produces the code
-  \item What deserves version control shifts:
-    \begin{itemize}
-    \item Conventions --- how this kind of work is done
-    \item Plans --- what this effort is to do
-    \item Status --- where it stands now
-    \end{itemize}
-  \item The \textbf{context} becomes the source
-  \end{itemize}
+    \tableofcontents
 
 \pnote{
 
-One way to look at AI in software engineering is as a natural-language compiler.
-We went from machine code to assembler to high-level languages; now we state intent
-in natural language and the AI produces the code.
-
-When that happens, what deserves to be kept under version control shifts.
-Conventions, plans and status --- the context --- become the source.
+First, a step back: what AI is doing to the software engineering profession.
 
 }
-
 \end{frame}
 \end{verblatex}
 
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Individual Versus Team Orientation"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Natural-Language Compiler, Used Individually"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Individual Versus Team Orientation/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Natural-Language Compiler, Used Individually/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Individual Versus Team Orientation}
+\section{A Natural-Language Compiler, Used Individually}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Individualization Versus Team Orientation" :subtitle "" :label "individualVsTeam" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI and the Software Engineering Profession" :subtitle "" :label "profession" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=individualVsTeam Individualization Versus Team Orientation body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=profession AI and the Software Engineering Profession body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=individualVsTeam]
-    \frameaudio{"audio/individualVsTeam.mp3"}
+\begin{frame}[fragile,plain,label=profession]
+    \frameaudio{"audio/profession.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/individualVsTeam/slide-1.png" height="500">
+<img src="./disposition.gened/profession/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -283,16 +215,26 @@ Conventions, plans and status --- the context --- become the source.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=individualVsTeam]
-    \frameaudio{"audio/individualVsTeam.mp3"}
-    \frametitle{Individualization Versus Team Orientation}
+\begin{frame}[fragile,plain,label=profession]
+    \frameaudio{"audio/profession.mp3"}
+    \frametitle{AI and the Software Engineering Profession}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('individualVsTeam', 'always', 'True')
-%%BxPy: impressiveFrameParSet('individualVsTeam', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('profession', 'always', 'True')
+%%BxPy: impressiveFrameParSet('profession', 'transition', 'UnSpecified')
 %%%#+END:
 
-{\renewcommand{\arraystretch}{1.3}
-  \begin{tabular}{p{2.6in}p{2.6in}}
+
+\begin{itemize}
+  \item AI as a \textbf{natural-language compiler}:\\
+    machine code $\rightarrow$ assembler $\rightarrow$ high-level languages
+    $\rightarrow$ natural language
+  \item We state intent; the AI produces the code --- the \textbf{context} becomes the source:\\
+    conventions, plans, status
+  \end{itemize}
+
+  \vspace{0.1in}
+{\small \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{p{2.5in}p{2.5in}}
     \textbf{Today: Individual} & \textbf{Needed: Team} \\
     $\bullet$ One person, one chat & $\bullet$ Shared conventions \\
     $\bullet$ Context lives in the session & $\bullet$ Plan and status in the repo \\
@@ -300,15 +242,17 @@ Conventions, plans and status --- the context --- become the source.
     $\bullet$ Lost when the session ends & $\bullet$ Sessions and colleagues continue each other's work \\
   \end{tabular}
   }
-
 \pnote{
+
+One way to look at AI in software engineering is as a natural-language compiler.
+We went from machine code to assembler to high-level languages; now we state intent
+in natural language and the AI produces the code. What deserves version control shifts:
+conventions, plans and status --- the context --- become the source.
 
 The common workflows today are individualistic. One person, one chat;
 the context lives in the session, perhaps preserved in a personal CLAUDE.md.
-
 Engineering is a team activity. We need shared conventions, plans and status in the
-repository, and findings shared across projects, so that sessions and colleagues
-continue each other's work.
+repository, so that sessions and colleagues continue each other's work.
 
 }
 
@@ -328,7 +272,8 @@ continue each other's work.
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The Real Problem: Continuity Across a Discontinuity" :subtitle "" :label "continuityProblem" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=continuityProblem The Real Problem: Continuity Across a Discontinuity body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=continuityProblem The Real Problem: Continuity Across a Discontinuity body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -355,23 +300,31 @@ continue each other's work.
 %%BxPy: impressiveFrameParSet('continuityProblem', 'transition', 'UnSpecified')
 %%%#+END:
 
+
 \begin{itemize}
   \item Claude does not remember yesterday
-  \item A colleague can read your code ---\\
+  \item A colleague can read your code ---
     but not how you collaborated with your AI to produce it
   \item \textbf{Human-to-AI} and \textbf{human-to-human} handoffs are the same problem
-  \item State, conventions and open TODOs must live in files\\
+  \item The chatbot: the session is the unit of work; every session starts fresh
+  \item What is needed: state, conventions and open TODOs in files\\
     that a fresh reader --- human or AI --- can pick up cold
+    \begin{itemize}
+    \item In \textbf{your} org files, in \textbf{your} git repository
+    \item Owned by the human, not by the vendor
+    \end{itemize}
   \end{itemize}
-
 \pnote{
 
 The real problem is continuity across a discontinuity.
 Claude does not remember yesterday. A colleague can read your code,
 but not how you collaborated with your AI to produce it.
+These are the same problem.
 
-These are the same problem. The state, the conventions and the open TODOs
-must live in files that a fresh reader, human or AI, can pick up cold.
+With the chatbot, the session is the unit of work, and every session starts fresh.
+What is needed is the state, the conventions and the open TODOs in files that a fresh reader,
+human or AI, can pick up cold: in your org files, in your git repository,
+owned by you and not by the vendor.
 
 }
 
@@ -380,40 +333,32 @@ must live in files that a fresh reader, human or AI, can pick up cold.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "AI Absorbed Into Emacs"
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "AI and Emacs"
 %%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
 \begin{whenOrg}
 *      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _AI Absorbed Into Emacs_ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _AI and Emacs_ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
 \newpage
-\part{AI Absorbed Into Emacs}
+\part{AI and Emacs}
 %%%#+END:
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Emacs Is Omni-Moded"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI and Emacs" :subtitle "" :label "part_aiAndEmacs" :comment "body=TOC" :reveal "plain" :beamer ""
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Emacs Is Omni-Moded/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_aiAndEmacs AI and Emacs body=TOC
 
-\section{Emacs Is Omni-Moded}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Emacs Is Omni-Moded" :subtitle "" :label "emacsOmniModed" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=emacsOmniModed Emacs Is Omni-Moded body=itemize
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=emacsOmniModed]
-    \frameaudio{"audio/emacsOmniModed.mp3"}
+\begin{frame}[fragile,plain,label=part_aiAndEmacs]
+    \frameaudio{"audio/part_aiAndEmacs.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/emacsOmniModed/slide-1.png" height="500">
+<img src="./disposition.gened/part_aiAndEmacs/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -421,13 +366,63 @@ must live in files that a fresh reader, human or AI, can pick up cold.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=emacsOmniModed]
-    \frameaudio{"audio/emacsOmniModed.mp3"}
-    \frametitle{Emacs Is Omni-Moded}
+\begin{frame}[fragile,label=part_aiAndEmacs]
+    \frameaudio{"audio/part_aiAndEmacs.mp3"}
+    \frametitle{AI and Emacs}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('emacsOmniModed', 'always', 'True')
-%%BxPy: impressiveFrameParSet('emacsOmniModed', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('part_aiAndEmacs', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_aiAndEmacs', 'transition', 'UnSpecified')
 %%%#+END:
+
+    \tableofcontents
+
+\pnote{
+
+Next, AI and Emacs: where the Emacs AI landscape stands, and the scope of bisos.aiActivity.
+
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Match Made in Heaven"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Match Made in Heaven/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{A Match Made in Heaven}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI and Emacs, A Match Made in Heaven" :subtitle "Natural-Language Intelligence Surrounding the Unified Omni-Moded Emacs" :label "matchMadeInHeaven" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=matchMadeInHeaven AI and Emacs, A Match Made in Heaven body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=matchMadeInHeaven]
+    \frameaudio{"audio/matchMadeInHeaven.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/matchMadeInHeaven/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=matchMadeInHeaven]
+    \frameaudio{"audio/matchMadeInHeaven.mp3"}
+    \frametitle{AI and Emacs, A Match Made in Heaven}
+    \framesubtitle{Natural-Language Intelligence Surrounding the Unified Omni-Moded Emacs}
+%%BxPy: impressiveFrameParSet('matchMadeInHeaven', 'always', 'True')
+%%BxPy: impressiveFrameParSet('matchMadeInHeaven', 'transition', 'UnSpecified')
+%%%#+END:
+
 
 \begin{itemize}
   \item 40+ years of a mode for anything and everything
@@ -456,18 +451,19 @@ all consistently. Those who think only in terms of VS Code don't know what they 
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Three Dimensions of AI in Emacs"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Dimensions of AI in Emacs"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Three Dimensions of AI in Emacs/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Dimensions of AI in Emacs/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Three Dimensions of AI in Emacs}
+\section{Dimensions of AI in Emacs}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Three Dimensions of AI in Emacs" :subtitle "" :label "threeDimensions" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=threeDimensions Three Dimensions of AI in Emacs body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=threeDimensions Three Dimensions of AI in Emacs body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -494,29 +490,37 @@ all consistently. Those who think only in terms of VS Code don't know what they 
 %%BxPy: impressiveFrameParSet('threeDimensions', 'transition', 'UnSpecified')
 %%%#+END:
 
+
 {\footnotesize \renewcommand{\arraystretch}{1.35}
-  \begin{tabular}{|p{0.85in}|p{2.2in}|p{2.2in}|}
+  \begin{tabular}{|p{0.9in}|p{1.75in}|p{1.55in}|p{0.95in}|}
     \hline
-    \textbf{Dimension} & \textbf{What} & \textbf{Examples} \\
+    \textbf{Dimension} & \textbf{What} & \textbf{Examples} & \textbf{Interface} \\
     \hline
-    1. Packages & Talking to existing LLM-AIs & gptel, aidermacs, claude-code.el, and many more \\
+    1.1 Packages & Talking to existing LLM-AIs & gptel, aidermacs, and many more & API \\
     \hline
-    2. MCPs & Emacs' editing capabilities to AIs; AIs into the Lisp engine & claude-code-ide.el, monet \\
+    1.2 Packages & Driving an AI's own client & claude-code.el, claude-code-ide.el & Terminal \\
     \hline
-    \textcolor{violet}{3. Workflows} & \textcolor{violet}{Transferable, team-oriented long contexts} & \textcolor{violet}{bisos.aiActivity} \\
+    2. MCPs & Emacs' editing capabilities to AIs; AIs into the Lisp engine & claude-code-ide.el, monet & MCP \\
+    \hline
+    \textcolor{violet}{3. Workflows} & \textcolor{violet}{Transferable, team-oriented long contexts} & \textcolor{violet}{bisos.aiActivity} & \textcolor{violet}{VS Code Claude} \\
     \hline
   \end{tabular}
   }
-
 \pnote{
 
-The first dimension is packages and interfaces for talking to existing LLMs:
-gptel, aidermacs, claude-code.el and many more.
+I organize the integration of AI into Emacs in three dimensions, and add a fourth column:
+the interface through which Emacs reaches the AI.
+
+The first dimension is packages. Some talk to existing LLMs through their API:
+gptel, aidermacs and many more. Others drive an AI's own client in a terminal:
+claude-code.el and claude-code-ide.el.
 
 The second is MCPs: ones that expose Emacs' editing capabilities to the AI,
-and ones that give the AI access to the Lisp engine, such as claude-code-ide.el and monet.
+and ones that give the AI access to the Lisp engine, such as claude-code-ide.el, which does both,
+and monet.
 
-The third is AI workflows, which is where bisos.aiActivity sits.
+The third is AI workflows, which is where bisos.aiActivity sits. Its interface is
+VS Code Claude, and the workflow is layered so that it is also available outside of Emacs.
 
 }
 
@@ -525,29 +529,30 @@ The third is AI workflows, which is where bisos.aiActivity sits.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "No Layering Framework Yet"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Scope and Context of bisos.aiActivity"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /No Layering Framework Yet/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Scope and Context of bisos.aiActivity/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{No Layering Framework Yet}
+\section{Scope and Context of bisos.aiActivity}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "No Framework Yet for Layering These Efforts" :subtitle "" :label "noLayeringYet" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Scope and Context of bisos.aiActivity" :subtitle "" :label "scopeOfAiActivity" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=noLayeringYet No Framework Yet for Layering These Efforts body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=scopeOfAiActivity Scope and Context of bisos.aiActivity body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=noLayeringYet]
-    \frameaudio{"audio/noLayeringYet.mp3"}
+\begin{frame}[fragile,plain,label=scopeOfAiActivity]
+    \frameaudio{"audio/scopeOfAiActivity.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/noLayeringYet/slide-1.png" height="500">
+<img src="./disposition.gened/scopeOfAiActivity/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -555,36 +560,52 @@ The third is AI workflows, which is where bisos.aiActivity sits.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=noLayeringYet]
-    \frameaudio{"audio/noLayeringYet.mp3"}
-    \frametitle{No Framework Yet for Layering These Efforts}
+\begin{frame}[fragile,plain,label=scopeOfAiActivity]
+    \frameaudio{"audio/scopeOfAiActivity.mp3"}
+    \frametitle{Scope and Context of bisos.aiActivity}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('noLayeringYet', 'always', 'True')
-%%BxPy: impressiveFrameParSet('noLayeringYet', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('scopeOfAiActivity', 'always', 'True')
+%%BxPy: impressiveFrameParSet('scopeOfAiActivity', 'transition', 'UnSpecified')
 %%%#+END:
 
-\begin{itemize}
-  \item A fast-moving landscape
-  \item Much duplicated and disjoint work in progress
-    \begin{itemize}
-    \item Each package brings its own transport, interface and context handling
-    \end{itemize}
-  \item At this stage, not necessarily a bad thing
-  \item What is mostly missing: \textbf{dimension 3}
-    \begin{itemize}
-    \item Context that outlives sessions, machines,\\
-      and even a change of AI-Assistant
-    \end{itemize}
-  \end{itemize}
 
+{\small
+\begin{itemize}
+  \item We have the machinery to talk to LLM-AIs, and MCPs that give AI access to Emacs
+  \item Next: the right \textbf{model} for conducting AI-Activities\\
+    through our existing Emacs and Linux paradigms
+  \item The chatbot paradigm is simplistic and individualistic ---\\
+    and can lead to deskilling and homogenization of knowledge\\
+    {\footnotesize (Ghosh et al., \textit{What if AI systems weren't chatbots?})}
+  \item How do we build on org-mode, git and Emacs for AI-Workflows that are
+    \textbf{team-oriented} and \textbf{transferable}?
+  \item How do we create collections of \textbf{shareable skills} for our Work-Plans?
+  \item What \textbf{models and terminology} do Emacs-centered AI-Activities need?
+  \item Existing foundations are brought in in full, not re-created as components
+  \end{itemize}
+}
 \pnote{
 
-This landscape is moving fast, and we do not yet have a framework for layering and
-modularizing these efforts. There is a great deal of duplicated and disjoint work.
-At this stage that is not necessarily bad.
+After having created the needed machinery to interact with LLM-AIs,
+and after having created the needed MCPs for giving AI access to Emacs,
+we need to address the right model for conducting AI Activities through
+our existing rich Emacs and Linux paradigms.
 
-What is mostly missing is the third dimension: context that outlives sessions,
-machines, and even a change of AI assistant.
+The existing common chatbot paradigm is simplistic and individualistic.
+In their paper "What if AI systems weren't chatbots?", Ghosh and colleagues show how it is
+potentially harmful, and can lead to deskilling and homogenization of knowledge.
+
+The convivial Emacs environment has plenty of potential to go beyond the chatbot,
+but we need to shape those models properly.
+
+How do we go about building on our existing org-mode, git and Emacs user interfaces to
+create AI-Workflows that are team-oriented and transferable?
+How do we go about creating collections of sharable skills for our Work-Plans?
+What are the models and terminology that we need to establish for Emacs centered AI-Activities?
+These are the topics that this talk deals with.
+
+In this very fast moving AI environment, instead of recreating the foundations that
+already exist, I have chosen to bring them in in full, as opposed to as components.
 
 }
 
@@ -593,40 +614,32 @@ machines, and even a change of AI assistant.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "The aiActivity Model"
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "Absorbing VS Code Claude Into Emacs"
 %%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
 \begin{whenOrg}
 *      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _The aiActivity Model_ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _Absorbing VS Code Claude Into Emacs_ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
 \newpage
-\part{The aiActivity Model}
+\part{Absorbing VS Code Claude Into Emacs}
 %%%#+END:
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Why AI-Activity, Not Chatbot"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Absorbing VS Code Claude Into Emacs" :subtitle "" :label "part_absorbingVscodeClaude" :comment "body=TOC" :reveal "plain" :beamer ""
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Why AI-Activity, Not Chatbot/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_absorbingVscodeClaude Absorbing VS Code Claude Into Emacs body=TOC
 
-\section{Why AI-Activity, Not Chatbot}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Why AI-Activity, Not Chatbot?" :subtitle "" :label "notChatbot" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=notChatbot Why AI-Activity, Not Chatbot? body=itemize
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=notChatbot]
-    \frameaudio{"audio/notChatbot.mp3"}
+\begin{frame}[fragile,plain,label=part_absorbingVscodeClaude]
+    \frameaudio{"audio/part_absorbingVscodeClaude.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/notChatbot/slide-1.png" height="500">
+<img src="./disposition.gened/part_absorbingVscodeClaude/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -634,37 +647,101 @@ machines, and even a change of AI assistant.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=notChatbot]
-    \frameaudio{"audio/notChatbot.mp3"}
-    \frametitle{Why AI-Activity, Not Chatbot?}
+\begin{frame}[fragile,label=part_absorbingVscodeClaude]
+    \frameaudio{"audio/part_absorbingVscodeClaude.mp3"}
+    \frametitle{Absorbing VS Code Claude Into Emacs}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('notChatbot', 'always', 'True')
-%%BxPy: impressiveFrameParSet('notChatbot', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('part_absorbingVscodeClaude', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_absorbingVscodeClaude', 'transition', 'UnSpecified')
 %%%#+END:
 
-\begin{itemize}
-  \item The chatbot: the session is the unit of work; every session starts fresh
-  \item Improvements stay chatbots
-    \begin{itemize}
-    \item Persistent notebooks: on the vendor's platform, in the vendor's structure
-    \item Plan mode: the plan is the AI's, and the session ends with nothing durable
-    \end{itemize}
-  \item The AI-Activity transfers ownership of the workflow to the human:
-    \begin{itemize}
-    \item The plan lives in \textbf{your} \texttt{AI-WorkPlan.org}
-    \item The conventions live in \textbf{your} \texttt{AI-Activity.org}
-    \item Everything is in \textbf{your} git repository
-    \end{itemize}
-  \end{itemize}
+    \tableofcontents
 
 \pnote{
 
-The chatbot has become the default interface for AI. The session is the unit of work,
-and every session starts fresh. Persistent notebooks and plan modes are better chatbots,
-but the structure remains the vendor's.
+Now, absorbing VS Code, and then VS Code Claude, into Emacs.
 
-The AI-Activity transfers ownership of the workflow to the human. The plan lives in your
-AI-WorkPlan.org, the conventions in your AI-Activity.org, and everything is in your git repository.
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Our Layered Approach"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Our Layered Approach/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Our Layered Approach}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "" :subtitle "" :label "layeredApproach" :comment "body=figure" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=layeredApproach  body=figure
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=layeredApproach]
+    \frameaudio{"audio/layeredApproach.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/layeredApproach/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=layeredApproach]
+    \frameaudio{"audio/layeredApproach.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('layeredApproach', 'always', 'True')
+%%BxPy: impressiveFrameParSet('layeredApproach', 'transition', 'UnSpecified')
+%%%#+END:
+
+\begin{presentationMode}
+\begin{latexonly}
+  \vspace*{-0.1in}
+  \begin{center}
+    \makebox[\textwidth][c]{\includegraphics[width=0.97\paperwidth,height=0.9\paperheight,keepaspectratio]{./figures/blee-aiActivity-layers}}
+  \end{center}
+\end{latexonly}
+\begin{htmlonly}
+  \begin{rawhtml}
+<div class="center">
+<img src="./figures/blee-aiActivity-layers.png" height="450">
+</div>
+  \end{rawhtml}
+\end{htmlonly}
+\end{presentationMode}
+
+\begin{articleMode}
+  \begin{figure}[H]
+    \begin{center}
+      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/blee-aiActivity-layers}
+      \caption{AI-Activity, VS Code and Emacs: The Layers and Their Uses}
+      \label{fig:blee-aiActivity-layers}
+    \end{center}
+  \end{figure}
+\end{articleMode}
+
+\pnote{
+
+This is our layered approach. At the bottom, layer zero, are the templates:
+the workflow and the digital ecosystem templates, assembled into one templates base.
+Layer one is bisos.aiActivity, the engine that installs them in a project.
+Layer two is VS Code with its Claude Code extension.
+Layers three and four pair Emacs with VS Code, and with VS Code Claude.
+Layer five adds the AI-Activity on top.
+
+The three columns are three ways of using it. We take column B first, Blee with VS Code Claude;
+then column A, VS Code alone; column C, Blee with VS Code Claude and AI-Activity,
+is the subject of the rest of this talk.
 
 }
 
@@ -673,18 +750,384 @@ AI-WorkPlan.org, the conventions in your AI-Activity.org, and everything is in y
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Convivial, Collaborative, Cumulative"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "B --- Blee + VS Code Claude"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Convivial, Collaborative, Cumulative/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /B --- Blee + VS Code Claude/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Convivial, Collaborative, Cumulative}
+\section{B --- Blee + VS Code Claude}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Convivial, Collaborative, Cumulative" :subtitle "" :label "threeCs" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "First, Absorbing VS Code Into Emacs" :subtitle "" :label "absorbingVscode" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=threeCs Convivial, Collaborative, Cumulative body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=absorbingVscode First, Absorbing VS Code Into Emacs body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=absorbingVscode]
+    \frameaudio{"audio/absorbingVscode.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/absorbingVscode/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=absorbingVscode]
+    \frameaudio{"audio/absorbingVscode.mp3"}
+    \frametitle{First, Absorbing VS Code Into Emacs}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('absorbingVscode', 'always', 'True')
+%%BxPy: impressiveFrameParSet('absorbingVscode', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column B of the layers --- Layer 3: Emacs $\leftrightarrow$ VS Code}}
+
+
+\begin{itemize}
+  \item VS Code: the most widely used code editor
+    \begin{itemize}
+    \item A large extension marketplace, cross-platform
+    \end{itemize}
+  \item In team-oriented settings, we have to deal with VS Code
+  \item Not switching from Emacs to VS Code ---
+    \textbf{absorbing VS Code into Emacs}
+  \item Even in VS Code, your muscle memory remains intact
+    \begin{itemize}
+    \item Emacs key bindings, and org-mode extensions for VS Code
+    \end{itemize}
+  \end{itemize}
+\pnote{
+
+In column B of our layers, this is layer three: Emacs and VS Code.
+
+Like it or not, Visual Studio Code has become the most widely used code editor,
+known for its large extension marketplace and cross-platform support.
+In team-oriented settings, we have to deal with VS Code.
+
+Unlike the likes of Lex Fridman, who switched from Emacs to VS Code, we are going to absorb
+VS Code into Emacs. Even in VS Code your muscle memory remains intact,
+and there are even org-mode extensions for VS Code.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "An Example Screencast: Emacs and VS Code Together" :subtitle "" :label "emacsVscodeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=emacsVscodeScreencast An Example Screencast: Emacs and VS Code Together body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=emacsVscodeScreencast]
+    \frameaudio{"audio/emacsVscodeScreencast.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/emacsVscodeScreencast/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=emacsVscodeScreencast]
+    \frameaudio{"audio/emacsVscodeScreencast.mp3"}
+    \frametitle{An Example Screencast: Emacs and VS Code Together}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('emacsVscodeScreencast', 'always', 'True')
+%%BxPy: impressiveFrameParSet('emacsVscodeScreencast', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column B of the layers --- Layer 3: Emacs $\leftrightarrow$ VS Code}}
+
+
+\begin{itemize}
+  \item From Emacs to VS Code --- the same file, at the same line
+  \item From VS Code back to Emacs
+  \item The VS Code extensions that are used
+  \end{itemize}
+
+  \vspace{0.15in}
+  \begin{center}
+    \fbox{\parbox{4.2in}{\centering \textcolor{gray}{\textit{Screencast --- to be recorded}}}}
+  \end{center}
+\pnote{
+
+Still column B, layer three.
+
+This screencast shows Emacs and VS Code used together:
+going from Emacs to VS Code, and from VS Code back to Emacs,
+and which VS Code extensions are used for it.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Second, Absorbing VS Code Claude Into Emacs" :subtitle "" :label "absorbingVscodeClaude" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=absorbingVscodeClaude Second, Absorbing VS Code Claude Into Emacs body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=absorbingVscodeClaude]
+    \frameaudio{"audio/absorbingVscodeClaude.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/absorbingVscodeClaude/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=absorbingVscodeClaude]
+    \frameaudio{"audio/absorbingVscodeClaude.mp3"}
+    \frametitle{Second, Absorbing VS Code Claude Into Emacs}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('absorbingVscodeClaude', 'always', 'True')
+%%BxPy: impressiveFrameParSet('absorbingVscodeClaude', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column B of the layers --- Layer 4: Emacs $\leftrightarrow$ VS Code Claude}}
+
+
+\begin{itemize}
+  \item The general design of bisos.aiActivity is \textbf{AI-provider neutral}
+  \item The current implementation is tied to Claude
+  \item Anthropic provides a first-class Claude plugin for VS Code
+  \item So we use it --- and at that layer,\\
+    we absorb \textbf{VS Code Claude} into Emacs
+  \end{itemize}
+\pnote{
+
+In column B, this is layer four: Emacs and VS Code Claude.
+
+The general design of bisos.aiActivity is AI provider neutral.
+But the current implementation is directly tied to Claude.
+
+Anthropic provides a first class plugin for Claude in VS Code. So, we use that.
+And at that layer, we just absorb VS Code Claude into Emacs.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "An Example Screencast: Emacs and VS Code Claude Together" :subtitle "" :label "vscodeClaudeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=vscodeClaudeScreencast An Example Screencast: Emacs and VS Code Claude Together body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=vscodeClaudeScreencast]
+    \frameaudio{"audio/vscodeClaudeScreencast.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/vscodeClaudeScreencast/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=vscodeClaudeScreencast]
+    \frameaudio{"audio/vscodeClaudeScreencast.mp3"}
+    \frametitle{An Example Screencast: Emacs and VS Code Claude Together}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('vscodeClaudeScreencast', 'always', 'True')
+%%BxPy: impressiveFrameParSet('vscodeClaudeScreencast', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column B of the layers --- Layer 4: Emacs $\leftrightarrow$ VS Code Claude}}
+
+
+\begin{itemize}
+  \item How a session is selected
+  \item Sending a prompt from Emacs directly to Claude inside of VS Code
+  \item Claude invoking anything inside of your Emacs, through \texttt{emacsclient}
+  \end{itemize}
+
+  \vspace{0.15in}
+  \begin{center}
+    \fbox{\parbox{4.2in}{\centering \textcolor{gray}{\textit{Screencast --- to be recorded}}}}
+  \end{center}
+\pnote{
+
+Still column B, layer four.
+
+This screencast shows Emacs and VS Code Claude used together:
+how a session is selected; how you can send a prompt from Emacs directly to Claude
+inside of VS Code; and how Claude can invoke anything inside of your Emacs through emacsclient.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A --- VS Code Only"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A --- VS Code Only/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{A --- VS Code Only}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Using AI-Activity in VS Code Without Emacs" :subtitle "" :label "vscodeWithoutEmacs" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=vscodeWithoutEmacs Using AI-Activity in VS Code Without Emacs body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=vscodeWithoutEmacs]
+    \frameaudio{"audio/vscodeWithoutEmacs.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/vscodeWithoutEmacs/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=vscodeWithoutEmacs]
+    \frameaudio{"audio/vscodeWithoutEmacs.mp3"}
+    \frametitle{Using AI-Activity in VS Code Without Emacs}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('vscodeWithoutEmacs', 'always', 'True')
+%%BxPy: impressiveFrameParSet('vscodeWithoutEmacs', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+\begin{itemize}
+  \item The primary foundation of bisos.aiActivity is \textbf{org-mode}, not Emacs
+  \item A limited org-mode is available in VS Code
+  \item The AI is fully aware of org-mode
+  \item Not as rich as the Emacs experience ---\\
+    but immediately applicable to pure VS Code users
+    \begin{itemize}
+    \item Column A of the layers: VS Code only
+    \end{itemize}
+  \end{itemize}
+\pnote{
+
+Column A of our layers is VS Code only.
+The primary foundation of bisos.aiActivity is org-mode, not Emacs.
+
+A limited version of org-mode is available in VS Code, and AI is fully aware of org-mode.
+So even though it is not as rich as the Emacs experience, bisos.aiActivity is immediately
+applicable to pure VS Code users.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "bisos.aiActivity Overview"
+%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
+\begin{whenOrg}
+*      ================
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _bisos.aiActivity Overview_ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\newpage
+\part{bisos.aiActivity Overview}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "bisos.aiActivity Overview" :subtitle "" :label "part_aiActivityOverview" :comment "body=TOC" :reveal "plain" :beamer ""
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_aiActivityOverview bisos.aiActivity Overview body=TOC
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=part_aiActivityOverview]
+    \frameaudio{"audio/part_aiActivityOverview.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/part_aiActivityOverview/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,label=part_aiActivityOverview]
+    \frameaudio{"audio/part_aiActivityOverview.mp3"}
+    \frametitle{bisos.aiActivity Overview}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('part_aiActivityOverview', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_aiActivityOverview', 'transition', 'UnSpecified')
+%%%#+END:
+
+    \tableofcontents
+
+\pnote{
+
+Now, an overview of bisos.aiActivity: its principles, its files, its parts,
+and its model and terminology.
+
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Principles"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Principles/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Principles}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "bisos.aiActivity Principles: Convivial, Collaborative, Cumulative" :subtitle "" :label "threeCs" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=threeCs bisos.aiActivity Principles: Convivial, Collaborative, Cumulative body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -705,11 +1148,12 @@ AI-WorkPlan.org, the conventions in your AI-Activity.org, and everything is in y
 
 \begin{frame}[fragile,plain,label=threeCs]
     \frameaudio{"audio/threeCs.mp3"}
-    \frametitle{Convivial, Collaborative, Cumulative}
+    \frametitle{bisos.aiActivity Principles: Convivial, Collaborative, Cumulative}
     \framesubtitle{}
 %%BxPy: impressiveFrameParSet('threeCs', 'always', 'True')
 %%BxPy: impressiveFrameParSet('threeCs', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{itemize}
   \item \textbf{Convivial} --- shaped by its user, not the reverse (Illich)
@@ -746,9 +1190,10 @@ and then AI usage shaped within it.
 \section{What Is an AI-Activity}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "What Is an AI-Activity?" :subtitle "" :label "whatIsAiActivity" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "What Is an AI-Activity?" :subtitle "" :label "whatIsAiActivity" :comment "body=table" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=whatIsAiActivity What Is an AI-Activity? body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=whatIsAiActivity What Is an AI-Activity? body=table
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -775,29 +1220,43 @@ and then AI usage shaped within it.
 %%BxPy: impressiveFrameParSet('whatIsAiActivity', 'transition', 'UnSpecified')
 %%%#+END:
 
+
 A kind of work that a human and an AI do together, \textbf{written down}.
 
-  \begin{enumerate}
-  \item \textbf{Orientation} --- \texttt{AI-Activity.org}: this kind of work, its conventions
-  \item \textbf{Skills} --- procedures loaded on demand
-  \item \textbf{The shared workflow} --- \texttt{AI-WORKFLOW.org}, the \texttt{/bx-} commands,
-    \begin{itemize}
-    \item \texttt{AI-WorkPlan.org} --- this effort, in Stages and TODOs
-    \item \texttt{AI-DevStatus.org} --- the handoff to the next session or colleague
-    \end{itemize}
-  \end{enumerate}
+  \vspace{0.1in}
+{\footnotesize \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{|p{1.35in}|p{2.6in}|p{1.2in}|}
+    \hline
+    \textbf{File} & \textbf{Holds} & \textbf{Shared or own} \\
+    \hline
+    1. \texttt{CLAUDE.md} & The entry point: imports the files below & Own \\
+    \hline
+    2. \texttt{AI-WORKFLOW.org} & The workflow, the same for every AI-Activity & Shared (symlink) \\
+    \hline
+    3. \texttt{AI-Activity.org} & This kind of work and its conventions & Shared (symlink) \\
+    \hline
+    4. \texttt{AI-DevStatus.org} & Where it stands: the handoff to the next session or colleague & Own \\
+    \hline
+    5. \texttt{AI-WorkPlan.org} & This effort, in Stages and TODOs & Own \\
+    \hline
+  \end{tabular}
+  }
 
-  Kinds: bisos-pip, blee-pkg, lcnt, astro-site, ...\\
-  A refinement of a kind reaches every project of that kind
-
+  \vspace{0.1in}
+  Plus \textbf{skills}, loaded on demand, and the \texttt{/bx-} commands.\\
+  Kinds: bisos-pip, blee-pkg, lcnt, astro-site, ...
 \pnote{
 
 An AI-Activity is a kind of work that a human and an AI do together, written down,
 so that every session starts already knowing how that work is done.
 
-It is defined by its orientation, AI-Activity.org; by its skills; and by the workflow
-it shares with every other activity: the slash commands, the work plan, and the
-development status that serves as the handoff.
+CLAUDE.md is the entry point, and imports the rest.
+AI-WORKFLOW.org is the workflow, the same for every AI-Activity.
+AI-Activity.org describes this kind of work and its conventions.
+Those two are shared, symlinked from the templates.
+AI-DevStatus.org says where the work stands: the handoff to the next session or colleague.
+AI-WorkPlan.org holds this effort, in Stages and TODOs.
+Those are the project's own.
 
 Refine a kind once, and every project of that kind sees it at its next session.
 
@@ -819,7 +1278,8 @@ Refine a kind once, and every project of that kind sees it at its next session.
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Org-Mode, Deliberately, Not Markdown" :subtitle "" :label "orgNotMarkdown" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=orgNotMarkdown Org-Mode, Deliberately, Not Markdown body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=orgNotMarkdown Org-Mode, Deliberately, Not Markdown body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -845,6 +1305,7 @@ Refine a kind once, and every project of that kind sees it at its next session.
 %%BxPy: impressiveFrameParSet('orgNotMarkdown', 'always', 'True')
 %%BxPy: impressiveFrameParSet('orgNotMarkdown', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{itemize}
   \item Real TODO state machines --- TODO, DONE, LOOP, WAITING
@@ -875,70 +1336,106 @@ but for those of us in Emacs, we can build directly on it.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Two Parts: Engine and Templates"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Two Parts and the Emacs Interface"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Two Parts: Engine and Templates/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Two Parts and the Emacs Interface/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Two Parts: Engine and Templates}
+\section{Two Parts and the Emacs Interface}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Two Parts: A Thin Engine and the Templates" :subtitle "" :label "twoParts" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/insertDerivedImage :reveal "plain" :beamer "plain" :mode "auto" :title "Two Parts: A Thin Engine and the Templates" :subtitle "" :label "twoPartsInsert" :derivedLabel "twoParts"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=twoParts Two Parts: A Thin Engine and the Templates body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  insertDerivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=twoPartsInsert Two Parts: A Thin Engine and the Templates 
+
 \end{whenOrg}
 
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=twoParts]
-    \frameaudio{"audio/twoParts.mp3"}
+\begin{frame}[fragile,plain,label=twoPartsInsert]
+    \frameaudio{"audio/twoPartsInsert.mp3"}
     \frametitle{}
     \framesubtitle{}
+
+
+\begin{htmlonly} %% Must be at begining of line
     \begin{rawhtml}
 <div class="center">
 <img src="./disposition.gened/twoParts/slide-1.png" height="500">
 </div>
     \end{rawhtml}
-\end{frame}
 \end{htmlonly}
 
-\begin{verblatex}
+\begin{latexonly}
 
-\begin{frame}[fragile,plain,label=twoParts]
-    \frameaudio{"audio/twoParts.mp3"}
-    \frametitle{Two Parts: A Thin Engine and the Templates}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('twoParts', 'always', 'True')
-%%BxPy: impressiveFrameParSet('twoParts', 'transition', 'UnSpecified')
+Reveal Image Insertion Of src="./disposition.gened/twoParts/slide-1.png"
+
+\end{latexonly}
+
 %%%#+END:
-
-\begin{enumerate}
-  \item \textbf{bisos.aiActivity} --- the thin execution engine (PyPI)
-    \begin{itemize}
-    \item \texttt{pipx install bisos.aiActivity}
-    \item \href{https://github.com/bisos-pip/aiActivity}{https://github.com/bisos-pip/aiActivity}
-    \end{itemize}
-  \item \textbf{The templates} --- where the compounding value lives
-    \begin{itemize}
-    \item \href{https://github.com/bxObjects/aiActivityTemplates}{https://github.com/bxObjects/aiActivityTemplates}
-    \item Shared files are symlinked: a refinement propagates to every project
-    \item Plan and status are copied: each effort owns its own state
-    \end{itemize}
-  \end{enumerate}
 
 \pnote{
 
-aiActivity has two parts. A thin execution engine, a PyPI package you install with pipx.
-And a set of templates, which is where the compounding value lives.
+aiActivity has two parts, and an Emacs interface.
+A thin execution engine, a PyPI package you install with pipx.
+And a set of templates, which is where the compounding value lives:
+the workflow templates and the digital ecosystem templates, assembled into one templates base.
+The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, blee vscode-claude.
 
-Shared files are symlinked from the templates, so a refinement propagates to every project.
-The plan and the status are copied, so each effort owns its own state.
+Do it yourself: you can reproduce all of what you are seeing from these components.
+But these are all integrated in BISOS and Blee, and that is a better way.
+Instructions for the BISOS and Blee approach are provided later.
 
 }
 
 \end{frame}
-\end{verblatex}
+
+
+%%%#+BEGIN: b:lcnt:pres:frame:begin/plain  :reveal "plain" :beamer "plain" :mode "auto" :title "Two Parts: A Thin Engine and the Templates" :subtitle "And the Emacs Interface" :label "twoParts"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  /Frame:begin-plain/ [[elisp:(outline-show-subtree+toggle)][||]] *Label=twoParts* Two Parts: A Thin Engine and the Templates -- 
+
+\end{whenOrg}
+
+\begin{frame}[fragile,plain,label=twoParts]
+    \frameaudio{"audio/twoParts.mp3"}
+    \frametitle{Two Parts: A Thin Engine and the Templates}
+    \framesubtitle{And the Emacs Interface}
+%%BxPy: impressiveFrameParSet('twoParts', 'always', 'True')
+%%BxPy: impressiveFrameParSet('twoParts', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\small
+\begin{enumerate}
+  \item \textbf{bisos.aiActivity} --- the thin execution engine (PyPI),
+    \texttt{pipx install bisos.aiActivity}
+    \begin{itemize}
+    \item \href{https://github.com/bisos-pip/aiActivity}{github.com/bisos-pip/aiActivity}
+    \end{itemize}
+  \item \textbf{The templates} --- where the compounding value lives
+    \begin{itemize}
+    \item[2.1] The workflow: \texttt{/bx-} commands, \texttt{AI-WORKFLOW.org} ---
+      \href{https://github.com/bxObjects/aiTemplates-workFlow}{github.com/bxObjects/aiTemplates-workFlow}
+    \item[2.2] A digital ecosystem's activities and skills ---
+      \href{https://github.com/bxObjects/aiTemplates-DE}{github.com/bxObjects/aiTemplates-DE}
+    \end{itemize}
+  \item \textbf{The Emacs interface}
+    \begin{itemize}
+    \item[3.1] \texttt{vscode.cs}, \texttt{vscodeClaude.cs} ---
+      \href{https://github.com/bisos-pip/vscodeClaude}{github.com/bisos-pip/vscodeClaude}
+    \item[3.2] The Blee side ---
+      \href{https://github.com/bx-blee/vscode-claude}{github.com/bx-blee/vscode-claude}
+    \end{itemize}
+  \end{enumerate}
+}
+
+
+\pnote{
+
+And here are the same links as a native Reveal slide.
+
+}
+
+\end{frame}
 
 
 
@@ -953,7 +1450,8 @@ The plan and the status are copied, so each effort owns its own state.
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Structure at a Glance" :subtitle "" :label "structureAtGlance" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=structureAtGlance Structure at a Glance body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=structureAtGlance Structure at a Glance body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -979,6 +1477,7 @@ The plan and the status are copied, so each effort owns its own state.
 %%BxPy: impressiveFrameParSet('structureAtGlance', 'always', 'True')
 %%BxPy: impressiveFrameParSet('structureAtGlance', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1019,18 +1518,103 @@ Yellow nodes are symlinks to the templates; pink nodes are per-project copies.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Hierarchical and Lateral AI-Activities"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Model and Terminology"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Hierarchical and Lateral AI-Activities/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Model and Terminology/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Hierarchical and Lateral AI-Activities}
+\section{Model and Terminology}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Hierarchical and Lateral AI-Activities" :subtitle "" :label "homogeneousActivity" :comment "body=figure" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Model and Terminology" :subtitle "" :label "modelTerminology" :comment "body=table" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=homogeneousActivity Hierarchical and Lateral AI-Activities body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=modelTerminology Model and Terminology body=table
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=modelTerminology]
+    \frameaudio{"audio/modelTerminology.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/modelTerminology/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=modelTerminology]
+    \frameaudio{"audio/modelTerminology.mp3"}
+    \frametitle{Model and Terminology}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('modelTerminology', 'always', 'True')
+%%BxPy: impressiveFrameParSet('modelTerminology', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+{\footnotesize \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{|p{1.65in}|p{3.6in}|}
+    \hline
+    \textbf{Session-Root} & The working directory of a session: it decides the tooling \\
+    \hline
+    \textbf{Workflow commands} & The \texttt{/bx-} slash commands, the same everywhere \\
+    \hline
+    \textbf{Digital Ecosystem templates and skills} & What an ecosystem (BISOS, yours) brings: activities and skills \\
+    \hline
+    \texttt{/bx-activity-reach} & Make another AI-Activity the active context of the session \\
+    \hline
+    \textbf{Native / Foreign} & Within the Session-Root, or outside it \\
+    \hline
+    \textbf{Hierarchical / Lateral} & Nested within the same repo, or across independent repos \\
+    \hline
+    \textbf{Homogeneous / Heterogeneous} & The same digital ecosystem's templates, or different ones \\
+    \hline
+  \end{tabular}
+  }
+
+  \vspace{0.1in}
+  This presentation is reached as a \textbf{foreign} AI-Activity\\
+  from a session rooted in a Python package.
+\pnote{
+
+A few terms. A session is anchored at its Session-Root, which decides the tooling:
+the workflow commands, and the digital ecosystem's templates and skills.
+The AI-Activity decides the content.
+
+A session may reach other AI-Activities with slash bx activity reach.
+Native ones are within the Session-Root; foreign ones are outside it.
+Hierarchical ones are nested within the same repo; lateral ones span independent repos.
+Homogeneous ones share the same digital ecosystem templates; heterogeneous ones do not.
+
+In fact, this presentation is worked on from a session rooted in a Python package,
+reaching it as a foreign AI-Activity.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "AI-Activity Topology"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /AI-Activity Topology/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{AI-Activity Topology}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Homogeneous AI-Activities" :subtitle "" :label "homogeneousActivity" :comment "body=figure" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=homogeneousActivity Homogeneous AI-Activities body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1051,11 +1635,12 @@ Yellow nodes are symlinks to the templates; pink nodes are per-project copies.
 
 \begin{frame}[fragile,plain,label=homogeneousActivity]
     \frameaudio{"audio/homogeneousActivity.mp3"}
-    \frametitle{Hierarchical and Lateral AI-Activities}
+    \frametitle{Homogeneous AI-Activities}
     \framesubtitle{}
 %%BxPy: impressiveFrameParSet('homogeneousActivity', 'always', 'True')
 %%BxPy: impressiveFrameParSet('homogeneousActivity', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1098,7 +1683,8 @@ A base repo and its subprojects each carry their own plan, while inheriting shar
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Heterogeneous AI-Activities" :subtitle "" :label "heterogeneousActivity" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=heterogeneousActivity Heterogeneous AI-Activities body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=heterogeneousActivity Heterogeneous AI-Activities body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1124,6 +1710,7 @@ A base repo and its subprojects each carry their own plan, while inheriting shar
 %%BxPy: impressiveFrameParSet('heterogeneousActivity', 'always', 'True')
 %%BxPy: impressiveFrameParSet('heterogeneousActivity', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1164,98 +1751,19 @@ The sub then brings all of its tree's skills.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Session's AI-Activities"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Setting Up and Using an AI-Activity"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Session's AI-Activities/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Setting Up and Using an AI-Activity/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{A Session's AI-Activities}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "A Session's AI-Activities: Session-Root, Native, Foreign" :subtitle "" :label "sessionActivities" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=sessionActivities A Session's AI-Activities: Session-Root, Native, Foreign body=itemize
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=sessionActivities]
-    \frameaudio{"audio/sessionActivities.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/sessionActivities/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=sessionActivities]
-    \frameaudio{"audio/sessionActivities.mp3"}
-    \frametitle{A Session's AI-Activities: Session-Root, Native, Foreign}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('sessionActivities', 'always', 'True')
-%%BxPy: impressiveFrameParSet('sessionActivities', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{itemize}
-  \item A session is anchored at its \textbf{Session-Root} --- an AI-Activity Root
-    \begin{itemize}
-    \item The Session-Root decides the tooling: commands, skills, settings
-    \item The AI-Activity decides the content: the \texttt{CLAUDE.md} chain
-    \end{itemize}
-  \item It may \textbf{reach} other AI-Activities --- \texttt{/bx-activity-reach}
-    \begin{itemize}
-    \item \textbf{Native}: under the Session-Root
-    \item \textbf{Foreign}: under another root
-    \end{itemize}
-  \item This presentation: reached as a foreign AI-Activity\\
-    from a session rooted in a Python package
-  \end{itemize}
-
-\pnote{
-
-A session is anchored at its Session-Root, which decides the tooling.
-The AI-Activity decides the content.
-
-A session may reach other AI-Activities, native ones under its root and foreign ones
-under other roots. In fact, this presentation was started from a session rooted in
-a Python package, reaching this presentation as a foreign AI-Activity.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "A Walk Through the Design and Implementation"
-%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
-\begin{whenOrg}
-*      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _A Walk Through the Design and Implementation_ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\newpage
-\part{A Walk Through the Design and Implementation}
-%%%#+END:
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Setting Up an AI-Activity"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Setting Up an AI-Activity/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{Setting Up an AI-Activity}
+\section{Setting Up and Using an AI-Activity}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Setting Up an AI-Activity" :subtitle "" :label "startupWorkflow" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=startupWorkflow Setting Up an AI-Activity body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=startupWorkflow Setting Up an AI-Activity body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1281,6 +1789,7 @@ a Python package, reaching this presentation as a foreign AI-Activity.
 %%BxPy: impressiveFrameParSet('startupWorkflow', 'always', 'True')
 %%BxPy: impressiveFrameParSet('startupWorkflow', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1321,18 +1830,10 @@ use it, and maintain it.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Session, Command by Command"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Session, Command by Command/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{A Session, Command by Command}
-%%%#+END:
-
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "A Session, Command by Command" :subtitle "" :label "usageWorkflow" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=usageWorkflow A Session, Command by Command body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=usageWorkflow A Session, Command by Command body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1358,6 +1859,7 @@ use it, and maintain it.
 %%BxPy: impressiveFrameParSet('usageWorkflow', 'always', 'True')
 %%BxPy: impressiveFrameParSet('usageWorkflow', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1399,7 +1901,8 @@ and housekeeping at the end. The colors show what each command reads and writes.
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The /bx- Commands Are the Workflow" :subtitle "" :label "bxCommands" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=bxCommands The /bx- Commands Are the Workflow body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=bxCommands The /bx- Commands Are the Workflow body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1425,6 +1928,7 @@ and housekeeping at the end. The colors show what each command reads and writes.
 %%BxPy: impressiveFrameParSet('bxCommands', 'always', 'True')
 %%BxPy: impressiveFrameParSet('bxCommands', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 {\footnotesize \renewcommand{\arraystretch}{1.3}
   \begin{tabular}{|p{0.8in}|p{3.3in}|}
@@ -1460,303 +1964,19 @@ The human does all commits; the AI writes the message.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Pairing Emacs and VS Code"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Templates and Skills"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Pairing Emacs and VS Code/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Templates and Skills/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Pairing Emacs and VS Code}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Pairing Emacs and VS Code" :subtitle "" :label "emacsVscodePairing" :comment "body=figure" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=emacsVscodePairing Pairing Emacs and VS Code body=figure
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=emacsVscodePairing]
-    \frameaudio{"audio/emacsVscodePairing.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/emacsVscodePairing/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=emacsVscodePairing]
-    \frameaudio{"audio/emacsVscodePairing.mp3"}
-    \frametitle{Pairing Emacs and VS Code}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('emacsVscodePairing', 'always', 'True')
-%%BxPy: impressiveFrameParSet('emacsVscodePairing', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{presentationMode}
-\begin{latexonly}
-  \vspace*{-0.25in}
-  \begin{center}
-    \includegraphics[width=\textwidth,height=0.95\textheight,keepaspectratio]{./figures/vscodeClaudeHierarchy}
-  \end{center}
-\end{latexonly}
-\begin{htmlonly}
-  \begin{rawhtml}
-<div class="center">
-<img src="./figures/vscodeClaudeHierarchy.png" height="450">
-</div>
-  \end{rawhtml}
-\end{htmlonly}
-\end{presentationMode}
-
-\begin{articleMode}
-  \begin{figure}[H]
-    \begin{center}
-      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/vscodeClaudeHierarchy}
-      \caption{Emacs, VS Code, Claude Sessions and AI-Activities}
-      \label{fig:vscodeClaudeHierarchy}
-    \end{center}
-  \end{figure}
-\end{articleMode}
-
-\pnote{
-
-In my own use, one Emacs partners with one VS Code instance.
-A VS Code window's folder is the root of its Claude sessions, and each session
-holds a hierarchy of AI-Activities. The Emacs side is optional.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The Channels Between Blee and VS Code Claude" :subtitle "" :label "emacsVscodeChannels" :comment "body=figure" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=emacsVscodeChannels The Channels Between Blee and VS Code Claude body=figure
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=emacsVscodeChannels]
-    \frameaudio{"audio/emacsVscodeChannels.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/emacsVscodeChannels/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=emacsVscodeChannels]
-    \frameaudio{"audio/emacsVscodeChannels.mp3"}
-    \frametitle{The Channels Between Blee and VS Code Claude}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('emacsVscodeChannels', 'always', 'True')
-%%BxPy: impressiveFrameParSet('emacsVscodeChannels', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{presentationMode}
-\begin{latexonly}
-  \vspace*{-0.25in}
-  \begin{center}
-    \includegraphics[width=\textwidth,height=0.95\textheight,keepaspectratio]{./figures/vscodeClaudeChannels}
-  \end{center}
-\end{latexonly}
-\begin{htmlonly}
-  \begin{rawhtml}
-<div class="center">
-<img src="./figures/vscodeClaudeChannels.png" height="450">
-</div>
-  \end{rawhtml}
-\end{htmlonly}
-\end{presentationMode}
-
-\begin{articleMode}
-  \begin{figure}[H]
-    \begin{center}
-      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/vscodeClaudeChannels}
-      \caption{The Channels Between Blee and VS Code Claude}
-      \label{fig:vscodeClaudeChannels}
-    \end{center}
-  \end{figure}
-\end{articleMode}
-
-\pnote{
-
-Emacs sends prompts into a session; results come back by file,
-or by a call into that Emacs when the prompt names it.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Layers: Emacs Is Optional" :subtitle "" :label "vscodeClaudeLayers" :comment "body=figure" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=vscodeClaudeLayers Layers: Emacs Is Optional body=figure
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=vscodeClaudeLayers]
-    \frameaudio{"audio/vscodeClaudeLayers.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/vscodeClaudeLayers/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=vscodeClaudeLayers]
-    \frameaudio{"audio/vscodeClaudeLayers.mp3"}
-    \frametitle{Layers: Emacs Is Optional}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('vscodeClaudeLayers', 'always', 'True')
-%%BxPy: impressiveFrameParSet('vscodeClaudeLayers', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{presentationMode}
-\begin{latexonly}
-  \vspace*{-0.25in}
-  \begin{center}
-    \includegraphics[width=\textwidth,height=0.95\textheight,keepaspectratio]{./figures/vscodeClaudeLayers}
-  \end{center}
-\end{latexonly}
-\begin{htmlonly}
-  \begin{rawhtml}
-<div class="center">
-<img src="./figures/vscodeClaudeLayers.png" height="450">
-</div>
-  \end{rawhtml}
-\end{htmlonly}
-\end{presentationMode}
-
-\begin{articleMode}
-  \begin{figure}[H]
-    \begin{center}
-      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/vscodeClaudeLayers}
-      \caption{The Six Layers of vscode-claude}
-      \label{fig:vscodeClaudeLayers}
-    \end{center}
-  \end{figure}
-\end{articleMode}
-
-\pnote{
-
-These are layered so that each layer is usable with only the layers below it:
-the templates, their executables, VS Code, and then Emacs. A pure VS Code user loses nothing.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Agent-Neutral Content"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Agent-Neutral Content/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{Agent-Neutral Content}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Agent-Neutral Content, a Thin Claude Binding" :subtitle "" :label "agentNeutral" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=agentNeutral Agent-Neutral Content, a Thin Claude Binding body=itemize
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=agentNeutral]
-    \frameaudio{"audio/agentNeutral.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/agentNeutral/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=agentNeutral]
-    \frameaudio{"audio/agentNeutral.mp3"}
-    \frametitle{Agent-Neutral Content, a Thin Claude Binding}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('agentNeutral', 'always', 'True')
-%%BxPy: impressiveFrameParSet('agentNeutral', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{itemize}
-  \item Only the file names Claude Code looks for are Claude's:
-    \begin{itemize}
-    \item \texttt{CLAUDE.md} and \texttt{.claude/}
-    \end{itemize}
-  \item Everything else is plain org-mode, owned by you
-    \begin{itemize}
-    \item Activities, plans, status, skills
-    \end{itemize}
-  \item The context survives a change of AI-Assistant
-  \end{itemize}
-
-\pnote{
-
-Only the file names that Claude Code looks for are specific to Claude.
-Everything else is plain org-mode that you own, so the context survives
-a change of AI assistant.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "ByStar, BISOS and Blee as Digital Ecosystem Skills"
-%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
-\begin{whenOrg}
-*      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _ByStar, BISOS and Blee as Digital Ecosystem Skills_ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\newpage
-\part{ByStar, BISOS and Blee as Digital Ecosystem Skills}
-%%%#+END:
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Workflow Plus Ecosystem"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Workflow Plus Ecosystem/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{Workflow Plus Ecosystem}
+\section{Templates and Skills}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Templates: The Workflow Plus an Ecosystem" :subtitle "" :label "assembleTemplates" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=assembleTemplates Templates: The Workflow Plus an Ecosystem body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=assembleTemplates Templates: The Workflow Plus an Ecosystem body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1782,6 +2002,7 @@ a change of AI assistant.
 %%BxPy: impressiveFrameParSet('assembleTemplates', 'always', 'True')
 %%BxPy: impressiveFrameParSet('assembleTemplates', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1821,18 +2042,10 @@ And an ecosystem's own skills and activities. Ours are those of ByStar, BISOS an
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "BISOS Digital Ecosystem Skills"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /BISOS Digital Ecosystem Skills/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{BISOS Digital Ecosystem Skills}
-%%%#+END:
-
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "BISOS Digital Ecosystem Skills" :subtitle "" :label "ecosystemSkills" :comment "body=figure" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=ecosystemSkills BISOS Digital Ecosystem Skills body=figure
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=ecosystemSkills BISOS Digital Ecosystem Skills body=figure
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1858,6 +2071,7 @@ And an ecosystem's own skills and activities. Ours are those of ByStar, BISOS an
 %%BxPy: impressiveFrameParSet('ecosystemSkills', 'always', 'True')
 %%BxPy: impressiveFrameParSet('ecosystemSkills', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{presentationMode}
 \begin{latexonly}
@@ -1898,18 +2112,768 @@ Every lesson learned in one project becomes a line in a skill, for the next proj
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Your Own Templates"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "Emacs to VS Code Claude Interface"
+%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Your Own Templates/ ::  [[elisp:(org-cycle)][| ]]
+*      ================
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _Emacs to VS Code Claude Interface_ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Your Own Templates}
+\newpage
+\part{Emacs to VS Code Claude Interface}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Your Own Templates: Keep the Workflow, Replace the Skills" :subtitle "" :label "yourOwnTemplates" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Emacs to VS Code Claude Interface" :subtitle "" :label "part_emacsVscodeClaudeInterface" :comment "body=TOC" :reveal "plain" :beamer ""
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=yourOwnTemplates Your Own Templates: Keep the Workflow, Replace the Skills body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_emacsVscodeClaudeInterface Emacs to VS Code Claude Interface body=TOC
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=part_emacsVscodeClaudeInterface]
+    \frameaudio{"audio/part_emacsVscodeClaudeInterface.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/part_emacsVscodeClaudeInterface/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,label=part_emacsVscodeClaudeInterface]
+    \frameaudio{"audio/part_emacsVscodeClaudeInterface.mp3"}
+    \frametitle{Emacs to VS Code Claude Interface}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('part_emacsVscodeClaudeInterface', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_emacsVscodeClaudeInterface', 'transition', 'UnSpecified')
+%%%#+END:
+
+    \tableofcontents
+
+\pnote{
+
+Next, the interface between Emacs and VS Code Claude.
+
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Pairing Emacs and VS Code"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Pairing Emacs and VS Code/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Pairing Emacs and VS Code}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Pairing Emacs and VS Code" :subtitle "" :label "emacsVscodePairing" :comment "body=figure" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=emacsVscodePairing Pairing Emacs and VS Code body=figure
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=emacsVscodePairing]
+    \frameaudio{"audio/emacsVscodePairing.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/emacsVscodePairing/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=emacsVscodePairing]
+    \frameaudio{"audio/emacsVscodePairing.mp3"}
+    \frametitle{Pairing Emacs and VS Code}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('emacsVscodePairing', 'always', 'True')
+%%BxPy: impressiveFrameParSet('emacsVscodePairing', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+\begin{presentationMode}
+\begin{latexonly}
+  \vspace*{-0.3in}
+  {\footnotesize \textcolor{gray}{Column C of the layers --- Blee + VS Code Claude + AI-Activity}}
+  \begin{center}
+    \includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{./figures/vscodeClaudeHierarchy}
+  \end{center}
+\end{latexonly}
+\begin{htmlonly}
+  \begin{rawhtml}
+<div class="center">
+<img src="./figures/vscodeClaudeHierarchy.png" height="450">
+</div>
+  \end{rawhtml}
+\end{htmlonly}
+\end{presentationMode}
+
+\begin{articleMode}
+  \begin{figure}[H]
+    \begin{center}
+      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/vscodeClaudeHierarchy}
+      \caption{Emacs, VS Code, Claude Sessions and AI-Activities}
+      \label{fig:vscodeClaudeHierarchy}
+    \end{center}
+  \end{figure}
+\end{articleMode}
+
+\pnote{
+
+We now return to column C of our layers: Blee with VS Code Claude and AI-Activity.
+
+In my own use, one Emacs partners with one VS Code instance.
+A VS Code window's folder is the root of its Claude sessions, and each session
+holds a hierarchy of AI-Activities. The Emacs side is optional.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The Channels Between Blee and VS Code Claude" :subtitle "" :label "emacsVscodeChannels" :comment "body=figure" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=emacsVscodeChannels The Channels Between Blee and VS Code Claude body=figure
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=emacsVscodeChannels]
+    \frameaudio{"audio/emacsVscodeChannels.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/emacsVscodeChannels/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=emacsVscodeChannels]
+    \frameaudio{"audio/emacsVscodeChannels.mp3"}
+    \frametitle{The Channels Between Blee and VS Code Claude}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('emacsVscodeChannels', 'always', 'True')
+%%BxPy: impressiveFrameParSet('emacsVscodeChannels', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+\begin{presentationMode}
+\begin{latexonly}
+  \vspace*{-0.3in}
+  {\footnotesize \textcolor{gray}{Column C of the layers --- Blee + VS Code Claude + AI-Activity}}
+  \begin{center}
+    \includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{./figures/vscodeClaudeChannels}
+  \end{center}
+\end{latexonly}
+\begin{htmlonly}
+  \begin{rawhtml}
+<div class="center">
+<img src="./figures/vscodeClaudeChannels.png" height="450">
+</div>
+  \end{rawhtml}
+\end{htmlonly}
+\end{presentationMode}
+
+\begin{articleMode}
+  \begin{figure}[H]
+    \begin{center}
+      \includegraphics[width=\textwidth,height=0.8\textheight,keepaspectratio]{./figures/vscodeClaudeChannels}
+      \caption{The Channels Between Blee and VS Code Claude}
+      \label{fig:vscodeClaudeChannels}
+    \end{center}
+  \end{figure}
+\end{articleMode}
+
+\pnote{
+
+Still column C.
+
+Emacs sends prompts into a session; results come back by file,
+or by a call into that Emacs when the prompt names it.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Driving Magit Through Claude"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Driving Magit Through Claude/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Driving Magit Through Claude}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Driving Magit Through Claude" :subtitle "" :label "magitThroughClaude" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=magitThroughClaude Driving Magit Through Claude body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=magitThroughClaude]
+    \frameaudio{"audio/magitThroughClaude.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/magitThroughClaude/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=magitThroughClaude]
+    \frameaudio{"audio/magitThroughClaude.mp3"}
+    \frametitle{Driving Magit Through Claude}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('magitThroughClaude', 'always', 'True')
+%%BxPy: impressiveFrameParSet('magitThroughClaude', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column C of the layers --- Blee + VS Code Claude + AI-Activity}}
+
+
+\begin{columns}[T]
+  \begin{column}{0.48\textwidth}
+    \textbf{Work cycle}
+    \begin{itemize}
+    \item \texttt{/bx-todo-do}
+    \item \texttt{/bx-git-commit-msg}
+    \item \texttt{/bx-ai-outputs}
+    \end{itemize}
+  \end{column}
+  \begin{column}{0.48\textwidth}
+    \textbf{Closing a session}
+    \begin{itemize}
+    \item \texttt{/bx-session-verify}
+    \item \texttt{/bx-skills-improve}
+    \item \texttt{/bx-git-commit-walk}
+    \item \texttt{/bx-git-pull-list-add}
+    \end{itemize}
+  \end{column}
+\end{columns}
+
+  \vspace{0.2in}
+  Claude writes each repo's commit message; you commit, in magit.\\
+  \texttt{/bx-git-commit-walk} opens each repo's magit status in turn.
+\pnote{
+
+This too is column C of our layers.
+
+Here is how Claude and magit work together.
+
+In the work cycle, slash bx todo do works on a TODO of the work plan;
+slash bx git commit msg writes the commit message of what is staged;
+and slash bx ai outputs records findings that matter beyond this project.
+
+Closing a session, slash bx session verify checks that everything is recorded;
+slash bx skills improve proposes improvements to the skills from what was learned;
+slash bx git commit walk opens each repo's magit status in turn, with its message ready;
+and slash bx git pull list add records what other machines need to pull.
+
+Claude writes the messages. You commit, in magit.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Guided Tour"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Guided Tour/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{A Guided Tour}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "A Guided Tour of an AI-Activity, in Emacs and VS Code" :subtitle "" :label "guidedTour" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=guidedTour A Guided Tour of an AI-Activity, in Emacs and VS Code body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=guidedTour]
+    \frameaudio{"audio/guidedTour.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/guidedTour/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=guidedTour]
+    \frameaudio{"audio/guidedTour.mp3"}
+    \frametitle{A Guided Tour of an AI-Activity, in Emacs and VS Code}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('guidedTour', 'always', 'True')
+%%BxPy: impressiveFrameParSet('guidedTour', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\footnotesize \textcolor{gray}{Column C of the layers --- Blee + VS Code Claude + AI-Activity}}
+
+\begin{itemize}
+  \item A walk through \texttt{bisos-pip/aiActivity/AI-WorkPlan.org} ---\\
+    the AI-Activity of bisos.aiActivity itself
+  \item In Emacs and in VS Code Claude, side by side
+  \end{itemize}
+
+  \vspace{0.15in}
+  \begin{center}
+    \fbox{\parbox{4.2in}{\centering \textcolor{gray}{\textit{Screen recording --- to be recorded}}}}
+  \end{center}
+
+\pnote{
+
+Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code:
+a walk through the work plan of bisos.aiActivity itself.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee"
+%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
+\begin{whenOrg}
+*      ================
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee_ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\newpage
+\part{Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee" :subtitle "" :label "part_bystarBisosBlee" :comment "body=TOC" :reveal "plain" :beamer ""
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_bystarBisosBlee Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee body=TOC
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=part_bystarBisosBlee]
+    \frameaudio{"audio/part_bystarBisosBlee.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/part_bystarBisosBlee/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,label=part_bystarBisosBlee]
+    \frameaudio{"audio/part_bystarBisosBlee.mp3"}
+    \frametitle{Getting bisos.aiActivity as an Integral Part of ByStar, BISOS and Blee}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('part_bystarBisosBlee', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_bystarBisosBlee', 'transition', 'UnSpecified')
+%%%#+END:
+
+    \tableofcontents
+
+\pnote{
+
+bisos.aiActivity is an integral part of ByStar, BISOS and Blee.
+Here is the bigger picture, and how to get it that way.
+
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "The ByStar Big Picture"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /The ByStar Big Picture/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{The ByStar Big Picture}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The ByStar Big Picture" :subtitle "Nature of Polyexistentials, Volumes I and II" :label "twoVolumesConcepts" :comment "body=enumerate" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=twoVolumesConcepts The ByStar Big Picture body=enumerate
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=twoVolumesConcepts]
+    \frameaudio{"audio/twoVolumesConcepts.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/twoVolumesConcepts/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=twoVolumesConcepts]
+    \frameaudio{"audio/twoVolumesConcepts.mp3"}
+    \frametitle{The ByStar Big Picture}
+    \framesubtitle{Nature of Polyexistentials, Volumes I and II}
+%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'always', 'True')
+%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+
+    \begin{columns}
+
+      \begin{column}{0.45\textwidth}
+
+        \begin{center}
+          \colorbox{blue!30}{\color{black} \textbf{Volume I:}}
+          \colorbox{blue!30}{\color{black} \textbf{Rejection of the IPR Regime}}
+        \end{center}
+      \end{column}
+
+      \begin{column}{0.55\textwidth}
+
+        \begin{center}
+          \colorbox{blue!60}{\color{white} \textbf{Volume II:}}
+          \colorbox{blue!60}{\color{white} \textbf{Libre-Halaal ByStar Digital Ecosystem}}
+        \end{center}
+      \end{column}
+
+    \end{columns}
+
+    \bigskip
+
+    \begin{columns}
+
+      \begin{column}{0.5\textwidth}
+
+        \begin{itemize}
+          \item Polyexistentials
+          \item Western IPR and Americanism
+          \item Abolishment of IPR Regime
+          \item Libre-Halaal Governance of Polyexistentials
+          % \item Polyexistential Capitalism
+          \item Inside of IPR: Unique Software Public License: Affero GPL
+          \item Outside of IPR: Eastern Strategies
+        \end{itemize}
+      \end{column}
+
+      \begin{column}{0.5\textwidth}
+
+        \begin{itemize}
+          \item Libre-Halaal ByStar DE
+                \begin{itemize}
+                  \item Service Portability, Service Possession Assertion, Autonomy, Privacy
+                \end{itemize}
+          \item BISOS - By* Internet Services OS
+                \begin{itemize}
+                  \item PyCS, By* Portable Objects (BPOs), PALS
+                \end{itemize}
+          \item Blee - By* Libre Emacs Env
+                \begin{itemize}
+                  \item COMEEGA, Blee Panels, PyCS Player
+                \end{itemize}
+        \end{itemize}
+      \end{column}
+
+    \end{columns}
+
+
+
+\pnote{
+
+  You can think of this book as being in two volumes.
+
+  Our focus are Blee and BISOS in Volume II.
+
+  Volume I deals with the general concept of polyexistence and invalidity of IPR
+  and our terminoloy of Libre-Halaal --- instead of the common but ill directed
+  vocabulary of Free Software and Open-Source and FOSS.
+
+  In Chapter 11, I introduce the very sensitive and potent vocabulary of Halaal and
+  Libre-Halaal.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Obtaining the Book"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Obtaining the Book/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Obtaining the Book}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Obtaining the Nature of Polyexistentials Book" :subtitle "" :label "obtainingPolyBook" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=obtainingPolyBook Obtaining the Nature of Polyexistentials Book body=itemize
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=obtainingPolyBook]
+    \frameaudio{"audio/obtainingPolyBook.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/obtainingPolyBook/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=obtainingPolyBook]
+    \frameaudio{"audio/obtainingPolyBook.mp3"}
+    \frametitle{Obtaining the Nature of Polyexistentials Book}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('obtainingPolyBook', 'always', 'True')
+%%BxPy: impressiveFrameParSet('obtainingPolyBook', 'transition', 'UnSpecified')
+%%%#+END:
+
+{\small
+\begin{latexonly}
+    \begin{center}
+          \colorbox{blue!30}{\color{black} \textbf{Online:}}
+    \end{center}
+\end{latexonly}
+
+    \settowidth{\leftmargini}{\usebeamertemplate{itemize item}}
+    \addtolength{\leftmargini}{\labelsep}
+
+    \begin{itemize}
+      \item At Github: (Pdf, EPUB, Html) \\
+      US Edition:   \url{https://github.com/bxplpc/120033} - \href{https://github.com/bxplpc/120033/blob/main/pdf/c-120033-1_05-book-a4-col-emb-pub.pdf}{pdf-A4} -
+      \href{https://github.com/bxplpc/120033/blob/main/pdf/c-120033-1_05-book-8.5x11-col-emb-pub.pdf}{pdf-US}\\
+      International: \url{https://github.com/bxplpc/120074} - \href{https://github.com/bxplpc/120074/blob/main/pdf/c-120074-1_05-book-a4-col-emb-pub.pdf}{pdf-A4} -   \href{https://github.com/bxplpc/120074/blob/main/pdf/c-120074-1_05-book-8.5x11-col-emb-pub.pdf}{pdf-US}\\
+      \item DOI at Zenodo: (Pdf)\\
+      US Edition:   \href{https://zenodo.org/records/11100505}{zenodo.org/records/11100505}  -   \href{https://zenodo.org/records/11100527}{pdf-A4}\\
+      International: \href{https://zenodo.org/records/11100543}{zenodo.org/records/11100543}  -   \href{https://zenodo.org/records/11100551}{pdf-8.5x11}\\
+    \end{itemize}
+
+    \begin{center}
+      \colorbox{blue!60}{\color{white} \textbf{In Print:}}
+    \end{center}
+
+    \begin{itemize}
+      \item At Amazon, Wallmart, etc: (ISBNs 978-1-960957-01-6  978-1-960957-11-5)\\
+      US Edition:   \url{https://www.amazon.com/dp/1960957015}\\
+      International Edition: \url{https://www.amazon.com/dp/1960957112}\\
+      \item In Iran at Jangal Publishers (International) -- ISBN 978-622-238-588-0:\\
+      \href{https://jangal.com/fa/product/252689/nature-of-polyexistentials}{jangal.com/fa/product/252689/nature-of-polyexistentials}
+    \end{itemize}
+}
+
+\pnote{
+
+The Nature of Polyexistentials book belongs to all of humanity; verbatim copying of it is unrestricted.
+
+It is available online, in PDF and EPUB on GitHub and with a DOI at Zenodo,
+and in print, on Amazon and, in Iran, through Jangal Publishers.
+There is a US edition and an International edition; I consider the International edition
+the authoritative one.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "BISOS Genesis"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /BISOS Genesis/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{BISOS Genesis}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "BISOS Genesis:\\\\ From Fresh Debian to Raw-BISOS and Raw-Blee" :subtitle "" :label "rawBleeBootstrap" :comment "body=text" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=rawBleeBootstrap BISOS Genesis:\\ From Fresh Debian to Raw-BISOS and Raw-Blee body=text
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=rawBleeBootstrap]
+    \frameaudio{"audio/rawBleeBootstrap.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/rawBleeBootstrap/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=rawBleeBootstrap]
+    \frameaudio{"audio/rawBleeBootstrap.mp3"}
+    \frametitle{BISOS Genesis:\\ From Fresh Debian to Raw-BISOS and Raw-Blee}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('rawBleeBootstrap', 'always', 'True')
+%%BxPy: impressiveFrameParSet('rawBleeBootstrap', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+
+    \begin{center}
+      \begin{large}
+        \textbf{Bootstrapping BISOS and Blee}
+      \end{large}
+  \end{center}
+
+  \begin{center}
+    \url{https://github.com/bxGenesis/start}
+  \end{center}
+
+\begin{center}
+\vspace{0.2in}
+\qrcode[height=0.5in]{https://github.com/bxGenesis/start}
+\end{center}
+
+\begin{latexonly}
+  \begin{alertblock}{A Work in Progress}
+    Enough is functional to start. Try it first on a disposable VM.
+  \end{alertblock}
+\end{latexonly}
+
+\pnote{
+
+The second way to get bisos.aiActivity is as an integral part of BISOS and Blee.
+
+BISOS Genesis starts from a fresh Debian. At github.com/bxGenesis/start, one script,
+raw-bisos.sh, bootstraps Raw-BISOS and Raw-Blee: it installs pipx, then bisos.provision from PyPI,
+which sets up the accounts, the directory hierarchies, and the Debian and Python packages.
+
+It does a lot as root, so try it first on a disposable virtual machine.
+BISOS is a work in progress, but enough is functional to start.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "Making It Your Own"
+%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
+\begin{whenOrg}
+*      ================
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  PART       [[elisp:(outline-show-subtree+toggle)][||]]   _Making It Your Own_ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\newpage
+\part{Making It Your Own}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Making It Your Own" :subtitle "" :label "part_makingItYourOwn" :comment "body=TOC" :reveal "plain" :beamer ""
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=part_makingItYourOwn Making It Your Own body=TOC
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=part_makingItYourOwn]
+    \frameaudio{"audio/part_makingItYourOwn.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/part_makingItYourOwn/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,label=part_makingItYourOwn]
+    \frameaudio{"audio/part_makingItYourOwn.mp3"}
+    \frametitle{Making It Your Own}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('part_makingItYourOwn', 'always', 'True')
+%%BxPy: impressiveFrameParSet('part_makingItYourOwn', 'transition', 'UnSpecified')
+%%%#+END:
+
+    \tableofcontents
+
+\pnote{
+
+Finally, making it your own.
+
+}
+\end{frame}
+\end{verblatex}
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Get It, Then Make It Your Own"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Get It, Then Make It Your Own/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Get It, Then Make It Your Own}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Get It, Then Make It Your Own" :subtitle "" :label "yourOwnTemplates" :comment "body=itemize" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=yourOwnTemplates Get It, Then Make It Your Own body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -1930,28 +2894,43 @@ Every lesson learned in one project becomes a line in a skill, for the next proj
 
 \begin{frame}[fragile,plain,label=yourOwnTemplates]
     \frameaudio{"audio/yourOwnTemplates.mp3"}
-    \frametitle{Your Own Templates: Keep the Workflow, Replace the Skills}
+    \frametitle{Get It, Then Make It Your Own}
     \framesubtitle{}
 %%BxPy: impressiveFrameParSet('yourOwnTemplates', 'always', 'True')
 %%BxPy: impressiveFrameParSet('yourOwnTemplates', 'transition', 'UnSpecified')
 %%%#+END:
 
 \begin{itemize}
-  \item The workflow: adopt as-is, at near-zero cost
-  \item The ecosystem skills: build your own equivalent
+  \item \textbf{Get it}, one of two ways:
     \begin{itemize}
-    \item An Emacs package developer's conventions
-    \item An organization's ways of doing things
+    \item Do it yourself, from the five components --- \texttt{pipx install bisos.aiActivity}
+    \item Adopt BISOS + Blee, where it is all integrated --- BISOS Genesis (a work in progress)
+    \end{itemize}
+  \item \textbf{Make it your own}:
+    \begin{itemize}
+    \item The workflow: adopt as-is, at near-zero cost
+    \item The ecosystem skills: build your own equivalent ---\\
+      an Emacs package developer's conventions, an organization's ways of doing things
     \end{itemize}
   \item None of ByStar/BISOS/Blee is a prerequisite
   \end{itemize}
 
+  \vspace{0.1in}
+  Take the templates, adapt them --- and if you try it, let me know what breaks.
+
 \pnote{
 
-To adopt this, keep the workflow, which costs almost nothing,
+You can get all of this in one of two ways. Do it yourself, from the five components
+we saw earlier, starting with pipx install bisos.aiActivity.
+Or adopt BISOS and Blee, where it is all integrated, starting with BISOS Genesis;
+that path is a work in progress.
+
+Then make it your own. Keep the workflow, which costs almost nothing,
 and replace the ecosystem skills with your own:
 for example the conventions of Emacs package development.
 None of ByStar, BISOS or Blee is a prerequisite.
+
+Take the templates and adapt them. And if you try it, let me know what breaks.
 
 }
 
@@ -1960,40 +2939,30 @@ None of ByStar, BISOS or Blee is a prerequisite.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "An Example Session"
-%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
-\begin{whenOrg}
-*      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _An Example Session_ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\newpage
-\part{An Example Session}
-%%%#+END:
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "An Example Session, Recorded"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "All Large FLOSS Digital Ecosystems"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /An Example Session, Recorded/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /All Large FLOSS Digital Ecosystems/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{An Example Session, Recorded}
+\section{All Large FLOSS Digital Ecosystems}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "An Example Session" :subtitle "" :label "exampleSession" :comment "body=video-placeholder" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "All Large FLOSS DEs Need Something Like bisos.aiActivity" :subtitle "" :label "allFlossDes" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=exampleSession An Example Session body=video-placeholder
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=allFlossDes All Large FLOSS DEs Need Something Like bisos.aiActivity body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
 
-\begin{frame}[fragile,plain,label=exampleSession]
-    \frameaudio{"audio/exampleSession.mp3"}
+\begin{frame}[fragile,plain,label=allFlossDes]
+    \frameaudio{"audio/allFlossDes.mp3"}
     \frametitle{}
     \framesubtitle{}
     \begin{rawhtml}
 <div class="center">
-<img src="./disposition.gened/exampleSession/slide-1.png" height="500">
+<img src="./disposition.gened/allFlossDes/slide-1.png" height="500">
 </div>
     \end{rawhtml}
 \end{frame}
@@ -2001,32 +2970,38 @@ None of ByStar, BISOS or Blee is a prerequisite.
 
 \begin{verblatex}
 
-\begin{frame}[fragile,plain,label=exampleSession]
-    \frameaudio{"audio/exampleSession.mp3"}
-    \frametitle{An Example Session}
+\begin{frame}[fragile,plain,label=allFlossDes]
+    \frameaudio{"audio/allFlossDes.mp3"}
+    \frametitle{All Large FLOSS DEs Need Something Like bisos.aiActivity}
     \framesubtitle{}
-%%BxPy: impressiveFrameParSet('exampleSession', 'always', 'True')
-%%BxPy: impressiveFrameParSet('exampleSession', 'transition', 'UnSpecified')
+%%BxPy: impressiveFrameParSet('allFlossDes', 'always', 'True')
+%%BxPy: impressiveFrameParSet('allFlossDes', 'transition', 'UnSpecified')
 %%%#+END:
 
-\begin{center}
-    {\Large Video: an example session}\\
-    \vspace{0.2in}
-    (To be recorded)
-  \end{center}
 
-  \begin{itemize}
-  \item Start a session at an AI-Activity Root
-  \item Work a TODO from \texttt{AI-WorkPlan.org}
-  \item Record the results and the status
-  \item Commit, with an AI-written message
+\begin{itemize}
+  \item Every large FLOSS Digital Ecosystem has its own conventions, procedures and tooling
+    \begin{itemize}
+    \item Debian, GNOME, KDE, Emacs, ...
+    \end{itemize}
+  \item With AI, those need to be written down:\\
+    as AI-Activities and skills, under version control, shared
+  \item The workflow is common; the DE templates and skills are each ecosystem's own
+  \item What exists is particularly relevant to the \textbf{Emacs community}
+    \begin{itemize}
+    \item org-mode, dynamic blocks, Emacs as the host
+    \end{itemize}
   \end{itemize}
-
 \pnote{
 
-Now let's look at an example session: starting at an AI-Activity root,
-working a TODO from the work plan, recording the results and the status,
-and committing.
+Every large FLOSS digital ecosystem, Debian, GNOME, KDE, Emacs itself, has its own conventions,
+procedures and tooling. With AI, those need to be written down, as AI-Activities and skills,
+under version control, and shared.
+
+The workflow can be common; the digital ecosystem templates and skills are each ecosystem's own.
+
+What exists is particularly relevant to the Emacs community: it is built on org-mode,
+on dynamic blocks, with Emacs as the host.
 
 }
 
@@ -2035,29 +3010,19 @@ and committing.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-part :disabledP "false" :seg-title "Observations and Closing"
-%%% Args: :toc "NU" :tocDepth 3 :part "NU" :label "auto|spec" :partpage t
-\begin{whenOrg}
-*      ================
-*  [[elisp:(blee:ppmm:org-mode-toggle)][|n]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  *Part*   _Observations and Closing_ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\newpage
-\part{Observations and Closing}
-%%%#+END:
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Observations on the Future of AI in Emacs"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Observations"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Observations on the Future of AI in Emacs/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Observations/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{Observations on the Future of AI in Emacs}
+\section{Observations}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Some Observations on AI and AI Inside of Emacs" :subtitle "" :label "observations" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=observations Some Observations on AI and AI Inside of Emacs body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=observations Some Observations on AI and AI Inside of Emacs body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -2084,6 +3049,7 @@ and committing.
 %%BxPy: impressiveFrameParSet('observations', 'transition', 'UnSpecified')
 %%%#+END:
 
+
 \begin{itemize}
   \item Value shifts from code to the context that produces it
   \item Who owns the workflow matters: the user or the vendor
@@ -2106,78 +3072,10 @@ And we are early; none of us can claim to have figured out the right way yet.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Try It, Adapt It"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Try It, Adapt It/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{Try It, Adapt It}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Try It, Adapt It" :subtitle "" :label "tryIt" :comment "body=itemize" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=tryIt Try It, Adapt It body=itemize
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=tryIt]
-    \frameaudio{"audio/tryIt.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/tryIt/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=tryIt]
-    \frameaudio{"audio/tryIt.mp3"}
-    \frametitle{Try It, Adapt It}
-    \framesubtitle{}
-%%BxPy: impressiveFrameParSet('tryIt', 'always', 'True')
-%%BxPy: impressiveFrameParSet('tryIt', 'transition', 'UnSpecified')
-%%%#+END:
-
-\begin{itemize}
-  \item \texttt{pipx install bisos.aiActivity}
-  \item \href{https://github.com/bisos-pip/aiActivity}{https://github.com/bisos-pip/aiActivity}
-  \item \href{https://github.com/bxObjects/aiActivityTemplates}{https://github.com/bxObjects/aiActivityTemplates}
-  \item \href{https://github.com/bx-blee/vscode-claude}{https://github.com/bx-blee/vscode-claude}
-  \end{itemize}
-
-  \vspace{0.15in}
-  Take the templates, adapt them --- and if you try it, let me know what breaks.
-
-\pnote{
-
-Take the templates and adapt them.
-And if you try it, let me know what breaks.
-
-}
-
-\end{frame}
-\end{verblatex}
-
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Thanks"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Thanks/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{Thanks}
-%%%#+END:
-
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Thanks" :subtitle "" :label "thanks" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=thanks Thanks body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=thanks Thanks body=itemize
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -2203,6 +3101,7 @@ And if you try it, let me know what breaks.
 %%BxPy: impressiveFrameParSet('thanks', 'always', 'True')
 %%BxPy: impressiveFrameParSet('thanks', 'transition', 'UnSpecified')
 %%%#+END:
+
 
 \begin{center}
     {\Large Thanks to the EmacsConf 2026 organizers}\\
