@@ -1,2 +1,6 @@
 # term = how to say it  (whole words, case-sensitive; applied to tts only)
-# LCNT = L C N T
+LCNT = L C N T
+BISOS = By Sauce
+bisos = by sauce
+PyCS = Py C S
+
