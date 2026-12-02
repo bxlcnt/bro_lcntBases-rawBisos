@@ -62,23 +62,32 @@
 \section{Introduction}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "Absorbing AI Into Emacs, Too" :subtitle "" :label "greetings" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedVideo :title "Absorbing AI Into Emacs, Too" :subtitle "" :label "greetings" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=greetings Absorbing AI Into Emacs, Too body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedVideo [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=greetings Absorbing AI Into Emacs, Too body=itemize
 
 \end{whenOrg}
 
 \begin{htmlonly}
 
 \begin{frame}[fragile,plain,label=greetings]
-    \frameaudio{"audio/greetings.mp3"}
     \frametitle{}
     \framesubtitle{}
+    \begin{presentationMode}
     \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/greetings/slide-1.png" height="500">
-</div>
+<video preload="auto" data-audio-controls src="./video/derived-greetings.mp4"></video>
     \end{rawhtml}
+    \end{presentationMode}
+
+    \begin{articleMode}
+    \begin{rawhtml}
+    <!-- data-autoplay  controls -->
+    <p>
+    <video controls  preload="auto" src="./video/derived-greetings.mp4" height="50%%" width="50%%">
+    </video>
+    </p>
+     \end{rawhtml}
+    \end{articleMode}
 \end{frame}
 \end{htmlonly}
 
@@ -117,15 +126,15 @@ Greetings. Salaam. This is Mohsen Banan. I am a Software and Internet Engineer.
 
 Over the past 40 years or so, we have absorbed anything and everything into Emacs.
 
-Then came AI. The impact of AI on our profession, Software Engineering, can not be understated
+Then came AI. The impact of AI on our profession, Software Engineering, cannot be overstated,
 and its future impact should not be underestimated.
 
-So, naturally, we are going to absorb AI into Emacs as well and that absorption will have many
+So, naturally, we are going to absorb AI into Emacs as well, and that absorption will have many
 dimensions.
 
-This presentation is about a particular AI Workflow Framework called bisos.AiActivity.
-The emerging world of AI Workflow Frameworks is borader than just Emacs.
-The foundation of our bisos.AiActivity is org-mode, Git and Linux.
+This presentation is about a particular AI Workflow Framework called bisos.aiActivity.
+The emerging world of AI Workflow Frameworks is broader than just Emacs.
+The foundation of our bisos.aiActivity is org-mode, Git and Linux.
 Emacs is where it is richest, but VS Code users, even without Emacs, can use it too.
 
 In these early days of AI, none of us can say that we have it figured out.
@@ -202,9 +211,9 @@ And this talk was itself made as an AI-Activity. It has its own Work-Plan, its o
 and its skills, all in Git, the very model I am about to present. The link is on the slide.
 
 With AI, now I think of myself as the conductor, and I think of Agentic-AI as the musicians of an orchestra.
-In that context, think of this concept of AI-Activity as a workflow as the conductor's baton.
+In that context, think of the AI-Activity workflow as the conductor's baton.
 
-I take full reponsibility for what is being presented here.
+I take full responsibility for what is being presented here.
 The design is mine, the decisions are mine, and I have reviewed every word.
 
 }
@@ -259,8 +268,8 @@ The design is mine, the decisions are mine, and I have reviewed every word.
 
 \pnote{
 
-  With emergence of AI, our profession has fundamentally changed.
-  We don't code anymore. We design and express what we want. When done right, AI can do the rest.
+  With the emergence of AI, our profession has fundamentally changed.
+  We code less, and we design and specify more. We express what we want; when done right, AI can do the rest.
 
 }
 \end{frame}
@@ -314,9 +323,9 @@ The design is mine, the decisions are mine, and I have reviewed every word.
 
 \bigskip
 
-We Should Go Beyond the Individualist Chat-Bot, Towards:
+We should go beyond the individualist chatbot, towards:
 
-Collaboartibe Continual Natural Language Source Context: Conventions (Workflow, Skills), Plans, Status and Generated Artifacts
+Collaborative, continual, natural-language source context: conventions (workflow, skills), plans, status and generated artifacts
   
   
   \vspace{0.1in}
@@ -331,19 +340,21 @@ Collaboartibe Continual Natural Language Source Context: Conventions (Workflow, 
   }
 \pnote{
 
-  An over simplification of what Agentic-AI is in the contxt of Software Engineering
-  is that of: a natural-language compiler.
+  An oversimplification of what Agentic-AI is in the context of Software Engineering
+  is that of a natural-language compiler.
   
-Software enginnering evolved from machine code to assembler to high-level languages; now we state intent
+Software engineering evolved from machine code to assembler to high-level languages; now we state intent
 in natural language and the AI produces the code.
+The arrows on the slide run the way a compiler works, the reverse of that history:
+from natural language down to machine code.
 
-Our conventions for Workflow, codified skills,  plans and status --- the context --- has become the new Source.
-It is that entirety, plust the resulting artifacts that now deserves version control.
+Our conventions for workflow, codified skills, plans and status --- the context --- have become the new source.
+It is that entirety, plus the resulting artifacts, that now deserves version control.
 
 The common workflows today are chatbot oriented and individualistic. One person, one chat;
 the context lives in the session, perhaps preserved in a personal CLAUDE.md.
 
-Software engineering is inherently collaboratibe and cummulative.
+Software engineering is inherently collaborative and cumulative.
 It is a team activity. We need shared conventions, plans and status in the
 repository, so that sessions and colleagues continue each other's work.
 
@@ -522,7 +533,7 @@ and our scope for layering bisos.aiActivity on top of that.
 \begin{itemize}
   \item Over the years, we have made a mode for anything and everything
   \item Layering AI on top of all of those modes is the natural model for Emacs
-  \item As a global minor-mode, AI across all works naturally and consistently:
+  \item As a global minor-mode, AI works across all of them, naturally and consistently:
     \begin{itemize}
     \item Software development, in any language
     \item Content creation and publishing (\LaTeX)
@@ -534,7 +545,7 @@ and our scope for layering bisos.aiActivity on top of that.
 
 \bigskip
 
-Those who think only in the limited scope of VS Code don't know what they are missing
+Those who think only in the limited scope of VS Code don't know what they are missing.
 
 
 \pnote{
@@ -621,7 +632,7 @@ claude-code.el and claude-code-ide.el.
 
 The second is MCPs: ones that expose Emacs' editing capabilities to the AI,
 and ones that give the AI access to the Lisp engine, such as claude-code-ide.el, which does both,
-and monet. But, are these really needed when we already have emacsclient?
+and monet. For my purposes, emacsclient has been enough.
 
 The third is AI workflow frameworks, and in Emacs both are org-mode based.
 dev-agent-backlog keeps an org-mode backlog and design documents for agents, as a Claude Code plugin.
@@ -701,7 +712,7 @@ Its interface is VS Code Claude, and the workflow is layered so that it is also 
 
 \pnote{
 
-  This third dimension, that of workflow frameworks is not unique to Emacs. Indeed, a
+  This third dimension, that of workflow frameworks, is not unique to Emacs. Indeed, a
   whole world of AI workflow frameworks has been emerging organically, and it is worth
   knowing where it stands, as of November 2026.
 
@@ -850,16 +861,16 @@ These are the topics that this talk deals with.
 
 \pnote{
 
-In this very fast moving AI environment, instead of recreating the foundations that
+In this very fast-moving AI environment, instead of recreating the foundations that
 already exist, I have chosen to bring them in in full, as opposed to as components.
 
 So, instead of using packages such as aidermacs, gptel or claude-code.el, I am choosing to
-absorbe all of VS Code into Emacs first and then add VS Code Claude to it.
+absorb all of VS Code into Emacs first and then add VS Code Claude to it.
 
 And instead of using MCPs such as monet, I am letting Claude use emacsclient directly
 to get back into my Emacs.
 
-This approach of brining in the entirety of VS Code Claude into Emacs has worked really well for me.
+This approach of bringing in the entirety of VS Code Claude into Emacs has worked really well for me.
 
 Let's take a look.
 
@@ -1027,23 +1038,32 @@ and there are even org-mode extensions for VS Code.
 
 
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "An Example Screencast: Emacs and VS Code Together" :subtitle "" :label "emacsVscodeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedVideo :title "An Example Screencast: Emacs and VS Code Together" :subtitle "" :label "emacsVscodeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=emacsVscodeScreencast An Example Screencast: Emacs and VS Code Together body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedVideo [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=emacsVscodeScreencast An Example Screencast: Emacs and VS Code Together body=itemize
 
 \end{whenOrg}
 
 \begin{htmlonly}
 
 \begin{frame}[fragile,plain,label=emacsVscodeScreencast]
-    \frameaudio{"audio/emacsVscodeScreencast.mp3"}
     \frametitle{}
     \framesubtitle{}
+    \begin{presentationMode}
     \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/emacsVscodeScreencast/slide-1.png" height="500">
-</div>
+<video preload="auto" data-audio-controls src="./video/derived-emacsVscodeScreencast.mp4"></video>
     \end{rawhtml}
+    \end{presentationMode}
+
+    \begin{articleMode}
+    \begin{rawhtml}
+    <!-- data-autoplay  controls -->
+    <p>
+    <video controls  preload="auto" src="./video/derived-emacsVscodeScreencast.mp4" height="50%%" width="50%%">
+    </video>
+    </p>
+     \end{rawhtml}
+    \end{articleMode}
 \end{frame}
 \end{htmlonly}
 
@@ -1142,23 +1162,32 @@ And at that layer, we just absorb VS Code Claude into Emacs.
 
 
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "An Example Screencast: Emacs and VS Code Claude Together" :subtitle "" :label "vscodeClaudeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedVideo :title "An Example Screencast: Emacs and VS Code Claude Together" :subtitle "" :label "vscodeClaudeScreencast" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=vscodeClaudeScreencast An Example Screencast: Emacs and VS Code Claude Together body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedVideo [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=vscodeClaudeScreencast An Example Screencast: Emacs and VS Code Claude Together body=itemize
 
 \end{whenOrg}
 
 \begin{htmlonly}
 
 \begin{frame}[fragile,plain,label=vscodeClaudeScreencast]
-    \frameaudio{"audio/vscodeClaudeScreencast.mp3"}
     \frametitle{}
     \framesubtitle{}
+    \begin{presentationMode}
     \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/vscodeClaudeScreencast/slide-1.png" height="500">
-</div>
+<video preload="auto" data-audio-controls src="./video/derived-vscodeClaudeScreencast.mp4"></video>
     \end{rawhtml}
+    \end{presentationMode}
+
+    \begin{articleMode}
+    \begin{rawhtml}
+    <!-- data-autoplay  controls -->
+    <p>
+    <video controls  preload="auto" src="./video/derived-vscodeClaudeScreencast.mp4" height="50%%" width="50%%">
+    </video>
+    </p>
+     \end{rawhtml}
+    \end{articleMode}
 \end{frame}
 \end{htmlonly}
 
@@ -1240,15 +1269,15 @@ inside of VS Code; and how Claude can invoke anything inside of your Emacs throu
 %%%#+END:
 
 
+{\footnotesize \textcolor{gray}{Column A of the layers --- VS Code only}}
+
+
 \begin{itemize}
   \item The primary foundation of bisos.aiActivity is \textbf{org-mode}, not Emacs
   \item A limited org-mode is available in VS Code
   \item The AI is fully aware of org-mode
   \item Not as rich as the Emacs experience ---\\
     but immediately applicable to pure VS Code users
-    \begin{itemize}
-    \item Column A of the layers: VS Code only
-    \end{itemize}
   \end{itemize}
 \pnote{
 
@@ -1367,7 +1396,7 @@ and its model and terminology.
   \end{itemize}
 
   \vspace{0.15in}
-  A well established proven foundation that supports it:\\
+  A well-established, proven foundation that supports it:\\
   \hspace{0.2in} Linux + Git + org-mode + Emacs (optional) ---\\
   then shape AI usage within it
 
@@ -1380,7 +1409,7 @@ and continual: an AI-Activity is never finished. Every session improves the acti
 its skills, its templates and its Work-Plan. A chat ends, and what it learned goes with it;
 an AI-Activity keeps getting better.
 
-First, we start with a well established proven foundation that supports our activities:
+First, we start with a well-established, proven foundation that supports our activities:
 Linux, Git, org-mode and optionally Emacs.
 And then shape AI usage within it.
 
@@ -1605,7 +1634,7 @@ The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, blee v
 
 \end{whenOrg}
 
-\begin{frame}[fragile,plain,label=TheretwoParts]
+\begin{frame}[fragile,plain,label=twoParts]
     \frameaudio{"audio/twoParts.mp3"}
     \frametitle{Two Parts: A Thin Engine and the Templates}
     \framesubtitle{And the Emacs Interface}
@@ -1642,21 +1671,21 @@ The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, blee v
 
   And here are the same links as a native Reveal slide.
 
-  Many in the audiance will likely not install this software and not use it as is.
+  Many in the audience will likely not install this software and not use it as is.
 
-  For that segment of the audiance the key takeaways from this software and this
-  presentation are likely two fold, 1) is that integrating all of VS Code Claude with
-  emacs is paractical and 2) the emerging world of AI Workflow Frameworks needs to be
+  For that segment of the audience, the key takeaways from this software and this
+  presentation are likely twofold: first, that integrating all of VS Code Claude with
+  Emacs is practical; and second, that the emerging world of AI Workflow Frameworks needs to be
   properly shaped and this model of bisos.aiActivity is a step in that direction.
 
   For those of you who wish to install it and try it, I am providing two options:
 
-  1) A La Carte as do it yourself: you can reproduce all of what you are seeing from these
+  1) A la carte, do it yourself: you can reproduce all of what you are seeing from these
   components. The 5 repos above are well documented. You can start by following the
-  instructions at bisos.aiActivity. The latest of the 5 Python packages are available at
-  PyPi as well.
+  instructions at bisos.aiActivity. The two Python packages, bisos.aiActivity and bisos.vscodeClaude,
+  are also available on PyPI.
 
-  2) All as one. These are all integrated in BISOS and Blee, and that is a better way.
+  2) All in one. These are all integrated in BISOS and Blee, and that is a better way.
   Instructions for the BISOS and Blee approach are provided later.
   
 }
@@ -2642,23 +2671,32 @@ Claude writes the messages. You commit, in magit.
 \section{A Guided Tour}
 %%%#+END:
 
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "A Guided Tour of an AI-Activity, in Emacs and VS Code" :subtitle "" :label "guidedTour" :comment "body=itemize" :reveal "plain" :beamer "plain"
+%%%#+BEGIN: b:lcnt:pres:frame/derivedVideo :title "A Guided Tour of an AI-Activity, in Emacs and VS Code" :subtitle "" :label "guidedTour" :comment "body=itemize" :reveal "plain" :beamer "plain"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=guidedTour A Guided Tour of an AI-Activity, in Emacs and VS Code body=itemize
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedVideo [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=guidedTour A Guided Tour of an AI-Activity, in Emacs and VS Code body=itemize
 
 \end{whenOrg}
 
 \begin{htmlonly}
 
 \begin{frame}[fragile,plain,label=guidedTour]
-    \frameaudio{"audio/guidedTour.mp3"}
     \frametitle{}
     \framesubtitle{}
+    \begin{presentationMode}
     \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/guidedTour/slide-1.png" height="500">
-</div>
+<video preload="auto" data-audio-controls src="./video/derived-guidedTour.mp4"></video>
     \end{rawhtml}
+    \end{presentationMode}
+
+    \begin{articleMode}
+    \begin{rawhtml}
+    <!-- data-autoplay  controls -->
+    <p>
+    <video controls  preload="auto" src="./video/derived-guidedTour.mp4" height="50%%" width="50%%">
+    </video>
+    </p>
+     \end{rawhtml}
+    \end{articleMode}
 \end{frame}
 \end{htmlonly}
 
@@ -2761,7 +2799,8 @@ Here is the bigger picture, and how to get it that way.
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "" :subtitle "" :reveal "plain" :beamer "blank" :label "polyBookLayers" :comment "body=derivedImage"
 \begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=polyBookLayers  body=derivedInsert
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=polyBookLayers  body=derivedImage
+
 \end{whenOrg}
 
 \begin{htmlonly}
@@ -2791,12 +2830,11 @@ Here is the bigger picture, and how to get it that way.
 
 %%%#+BEGIN: bx:dblock:lcnt:body:odg-artpres :beamerSize "max" :fig-file "./figures/polyBookLayers-9x16.odg"
 \begin{comment}
-******  [[elisp:(org-cycle)][| ]]  [[elisp:(blee:ppmm:org-mode-toggle)][Nat]] [[elisp:(beginning-of-buffer)][Top]] [[elisp:(delete-other-windows)][(1)]] || /Figure/ =ODG-ArtPres=  *polyBookLayers-9x16* -- cat: ./figures/polyBookLayers-9x16.title: No such file or directory
- ::  [[elisp:(org-cycle)][| ]]
+******  [[elisp:(org-cycle)][| ]]  [[elisp:(blee:ppmm:org-mode-toggle)][Nat]] [[elisp:(beginning-of-buffer)][Top]] [[elisp:(delete-other-windows)][(1)]] || /Figure/ =ODG-ArtPres=  *polyBookLayers-9x16* -- Nature of Polyexistentials --- Book Outline ::  [[elisp:(org-cycle)][| ]]
 \end{comment}
 
 \begin{presentationMode}
-
+  
 \begin{latexonly}
   \begin{figure}
     \begin{center}
@@ -2813,17 +2851,16 @@ Here is the bigger picture, and how to get it that way.
   \end{rawhtml}
 \end{htmlonly}
 
-\end{presentationMode}
+\end{presentationMode}    
 
 
 \begin{articleMode}
-
+  
 \begin{latexonly}
   \begin{figure}[H]
     \begin{center}
       \includegraphics[width=\textwidth]{./figures/polyBookLayers-9x16}
-      \caption{cat: ./figures/polyBookLayers-9x16.title: No such file or directory
-}
+      \caption{Nature of Polyexistentials --- Book Outline}
       \label{fig:polyBookLayers-9x16}
     \end{center}
   \end{figure}
@@ -2832,14 +2869,13 @@ Here is the bigger picture, and how to get it that way.
 \begin{htmlonly}
   %BEGIN IMAGE
   \begin{center}
-      \includegraphics[width=\textwidth]{./figures/polyBookLayers-9x16}
+      \includegraphics[width=\textwidth]{./figures/polyBookLayers-9x16}      
   \end{center}
   %END IMAGE
   %HEVEA\imageflush
 
   \begin{figure}
-      \caption{cat: ./figures/polyBookLayers-9x16.title: No such file or directory
-}
+      \caption{Nature of Polyexistentials --- Book Outline}
       \label{fig:polyBookLayers-9x16}
   \end{figure}
 \end{htmlonly}
@@ -2852,17 +2888,16 @@ Here is the bigger picture, and how to get it that way.
 \pnote{
 
 I have my own digital ecosystem, to which you are also welcome.
-  
+
 Over the past two decades, I have been working on creating a comprehensive,
 interdisciplinary, and ethics-oriented non-proprietary digital ecosystem. We call it
 ByStar (By*). ByStar challenges the existing proprietary American digital ecosystem while
-operating concurrently alongside it. ByStar's primary offerings are tangible autonomy and
-genuine privacy on a very large scale. ByStar represents a moral inversion of the
-proprietary American internet services model. By* is about autonomy oriented
-redecentralization of internet application services. By* is inherently edge oriented.
+operating concurrently alongside it. It represents a moral inversion of the proprietary
+American internet services model: autonomy-oriented, edge-oriented redecentralization
+of internet application services.
 
 The scope of ByStar is lofty and immense. In many ways it is unbelievable.
-In my previous talks I have been criticized of having a ``prophetic'' style.
+In my previous talks I have been criticized for having a ``prophetic'' style.
 So, let me put a book on the table.
 
 The full title of my book is:
@@ -2870,139 +2905,15 @@ The full title of my book is:
   Basis For Abolishment Of The Western Intellectual Property Rights Regime ---
   And Introduction Of The Libre-Halaal ByStar Digital Ecosystem.
 
-Think of as being in two volumes. Volume I, is about recognition of the 
-Western Intellectual Property Rights Regime as utterly invalide and its full rejection.
+Think of it as being in two volumes. Volume I is about recognition of the
+Western Intellectual Property Rights Regime as utterly invalid, and its full rejection.
 For the purposes of this presentation, let's consider Volume I as just theoretical.
-
-Volume II, "The Libre-Halaal ByStar Digital Ecosystem" is our focus.
-
-After the emergence of AI, I needed to make ByStar AI-Aware. And this is why I built
-bisos.AiActivity. And now AI-Activity is part of ByStar. So, now by getting ByStar you get
-bisos.aiActivity. And you can also customize and use it for your own digital ecosystem.
-
-All the skills that I previously mentioned were developed in the context of enhancing and
-improving ByStar. And now that is a continual process.
+Volume II is our focus.
 
 }
 \end{frame}
 \end{verblatex}
 
-
-
-
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "The ByStar Big Picture"
-%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
-\begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /The ByStar Big Picture/ ::  [[elisp:(org-cycle)][| ]]
-\end{whenOrg}
-
-\section{The ByStar Big Picture}
-%%%#+END:
-
-%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The ByStar Big Picture" :subtitle "Nature of Polyexistentials, Volumes I and II" :label "twoVolumesConcepts" :comment "body=enumerate" :reveal "plain" :beamer "plain"
-\begin{whenOrg}
-*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=twoVolumesConcepts The ByStar Big Picture body=enumerate
-
-\end{whenOrg}
-
-\begin{htmlonly}
-
-\begin{frame}[fragile,plain,label=twoVolumesConcepts]
-    \frameaudio{"audio/twoVolumesConcepts.mp3"}
-    \frametitle{}
-    \framesubtitle{}
-    \begin{rawhtml}
-<div class="center">
-<img src="./disposition.gened/twoVolumesConcepts/slide-1.png" height="500">
-</div>
-    \end{rawhtml}
-\end{frame}
-\end{htmlonly}
-
-\begin{verblatex}
-
-\begin{frame}[fragile,plain,label=twoVolumesConcepts]
-    \frameaudio{"audio/twoVolumesConcepts.mp3"}
-    \frametitle{The ByStar Big Picture}
-    \framesubtitle{Nature of Polyexistentials, Volumes I and II}
-%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'always', 'True')
-%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'transition', 'UnSpecified')
-%%%#+END:
-
-
-
-    \begin{columns}
-
-      \begin{column}{0.45\textwidth}
-
-        \begin{center}
-          \colorbox{blue!30}{\color{black} \textbf{Volume I:}}
-          \colorbox{blue!30}{\color{black} \textbf{Rejection of the IPR Regime}}
-        \end{center}
-      \end{column}
-
-      \begin{column}{0.55\textwidth}
-
-        \begin{center}
-          \colorbox{blue!60}{\color{white} \textbf{Volume II:}}
-          \colorbox{blue!60}{\color{white} \textbf{Libre-Halaal ByStar Digital Ecosystem}}
-        \end{center}
-      \end{column}
-
-    \end{columns}
-
-    \bigskip
-
-    \begin{columns}
-
-      \begin{column}{0.5\textwidth}
-
-        \begin{itemize}
-          \item Polyexistentials
-          \item Western IPR and Americanism
-          \item Abolishment of IPR Regime
-          \item Libre-Halaal Governance of Polyexistentials
-          % \item Polyexistential Capitalism
-          \item Inside of IPR: Unique Software Public License: Affero GPL
-          \item Outside of IPR: Eastern Strategies
-        \end{itemize}
-      \end{column}
-
-      \begin{column}{0.5\textwidth}
-
-        \begin{itemize}
-          \item Libre-Halaal ByStar DE
-                \begin{itemize}
-                  \item Service Portability, Service Possession Assertion, Autonomy, Privacy
-                \end{itemize}
-          \item BISOS - By* Internet Services OS
-                \begin{itemize}
-                  \item PyCS, By* Portable Objects (BPOs), PALS
-                \end{itemize}
-          \item Blee - By* Libre Emacs Env
-                \begin{itemize}
-                  \item COMEEGA, Blee Panels, PyCS Player
-                \end{itemize}
-        \end{itemize}
-      \end{column}
-
-    \end{columns}
-
-
-
-\pnote{
-
-  
-  Our focus are Blee and BISOS in Volume II.
-
-  All of ByStar, BISOS and Blee are publicly available as a set of Github organizations.
-
-  You can go to https://github.com/mohsenBanan and explore the repos in those organizations.
-  
-}
-
-\end{frame}
-\end{verblatex}
 
 
 
@@ -3086,6 +2997,99 @@ It is available online, in PDF and EPUB on GitHub and with a DOI at Zenodo,
 and in print, on Amazon and, in Iran, through Jangal Publishers.
 There is a US edition and an International edition; I consider the International edition
 the authoritative one.
+
+}
+
+\end{frame}
+\end{verblatex}
+
+
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "The ByStar Big Picture"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /The ByStar Big Picture/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{The ByStar Big Picture}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "The ByStar Big Picture" :subtitle "Nature of Polyexistentials, Volume II" :label "twoVolumesConcepts" :comment "body=enumerate" :reveal "plain" :beamer "plain"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] outLevel=5 Label=twoVolumesConcepts The ByStar Big Picture body=enumerate
+
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=twoVolumesConcepts]
+    \frameaudio{"audio/twoVolumesConcepts.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/twoVolumesConcepts/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=twoVolumesConcepts]
+    \frameaudio{"audio/twoVolumesConcepts.mp3"}
+    \frametitle{The ByStar Big Picture}
+    \framesubtitle{Nature of Polyexistentials, Volume II}
+%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'always', 'True')
+%%BxPy: impressiveFrameParSet('twoVolumesConcepts', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+
+    \begin{center}
+      \colorbox{blue!60}{\color{white} \textbf{Volume II: The Libre-Halaal ByStar Digital Ecosystem}}
+    \end{center}
+
+    \bigskip
+
+    \begin{itemize}
+      \item Libre-Halaal ByStar DE
+            \begin{itemize}
+              \item Service Portability, Service Possession Assertion, Autonomy, Privacy
+            \end{itemize}
+      \item BISOS --- By* Internet Services OS
+            \begin{itemize}
+              \item PyCS, By* Portable Objects (BPOs), PALS
+            \end{itemize}
+      \item Blee --- By* Libre Emacs Env
+            \begin{itemize}
+              \item COMEEGA, Blee Panels, PyCS Player
+            \end{itemize}
+      \item AI for ByStar --- \textbf{bisos.aiActivity}
+            \begin{itemize}
+              \item Team-oriented AI-Activities, shared skills, VS Code Claude inside Blee
+            \end{itemize}
+    \end{itemize}
+
+    \vspace{0.1in}
+    {\footnotesize \href{https://github.com/mohsenBanan}{github.com/mohsenBanan}}
+
+\pnote{
+
+Volume II is the Libre-Halaal ByStar Digital Ecosystem. Its primary offerings are tangible
+autonomy and genuine privacy on a very large scale, through service portability and
+service possession assertion. BISOS, the By* Internet Services OS, is its foundation,
+and Blee, the By* Libre Emacs Environment, is where we work in it.
+
+After the emergence of AI, I needed to make ByStar AI-aware. That is why I built
+bisos.aiActivity: AI for ByStar. All the skills that I mentioned earlier were developed
+in the context of enhancing and improving ByStar, and that is now a continual process.
+So, by getting ByStar you get bisos.aiActivity, and you can also customize it and use it
+for your own digital ecosystem.
+
+All of ByStar, BISOS and Blee are publicly available as a set of GitHub organizations.
+The link on the slide is my GitHub page; start there and explore the repos in those
+organizations.
 
 }
 
@@ -3415,9 +3419,9 @@ on dynamic blocks, with Emacs as the host.
 
 \begin{itemize}
   \item AI is partial discovery, not an invention --- we stumbled into LLMs
-  \item Language and meaning are intertwined in ways that we dont understand
-  \item AI is Very Useful Bullshit --- It is Very Capable but does not Care
-  \item The generic chatbot model is a deadend
+  \item Language and meaning are intertwined in ways that we don't understand
+  \item AI is very useful bullshit, in Frankfurt's sense --- very capable, but it does not care about truth
+  \item The generic chatbot model is a dead end
   \item Value shifts from code to the context that produces it
   \item Who owns the workflow matters: the user (you) or the vendor
   \item Emacs now needs to become the place where and how the context lives and evolves
@@ -3428,10 +3432,19 @@ on dynamic blocks, with Emacs as the host.
 \pnote{
 
   In closing, a few observations. With AI, we really have not figured out what we are dealing
-  with and we don't really know what are the right ways of using it. Value is shifting
+  with. LLMs are a partial discovery, not an invention: we stumbled into them.
+  Language and meaning are intertwined in ways that we don't understand.
+
+  In Harry Frankfurt's sense, AI is bullshit: speech produced with no concern for whether it is true.
+  It is very capable and very useful, but it does not care. So the generic chatbot model is a dead end,
+  and the human has to stay the conductor.
+
+  We don't really know what the right ways of using it are. Value is shifting
   from code to the context that produces it. Who owns that workflow, the user (you) or the
-  vendor, matters. Emacs, org-mode and magit and our omni-moded and convivial models, are
+  vendor, matters. Emacs, org-mode and magit and our omni-moded and convivial models are
   a natural host for surrounding AI.
+
+  And AI evolving under Americanist corporate values is likely to be disastrous for humanity.
 
 }
 

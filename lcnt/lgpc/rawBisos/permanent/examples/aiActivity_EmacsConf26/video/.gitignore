@@ -1,0 +1,5 @@
+# The videos are not in git: they are large (the placeholders too, for consistency).
+# Kept: the <label>.txt notes of what each video shows.
+*.mp4
+*.mkv
+*.webm

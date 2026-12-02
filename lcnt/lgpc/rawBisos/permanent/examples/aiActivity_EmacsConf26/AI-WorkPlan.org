@@ -609,6 +609,24 @@ audio; TTS regenerated for the five changed frames; 43 narrated frames, 17:03. P
   =derivedVideo= (as EmacsConf25's =rawBleeBootstrap=) or keeps its image with the recording beside it.
 Rebuilt: 45 pages, 45 frame images, 45 Reveal sections with audio; 44 narrated frames, 17:15.
 
+2026-12-01/02, Mohsen's own edits throughout (5764a35), then a review round (Claude):
+- Reviewed: what works and what to reconsider. Taken: "we code less" (slide 4), the observations'
+  narration (partial discovery, Frankfurt's bullshit, Americanist values), "for my purposes, emacsclient
+  has been enough" (slide 9), the compiler arrows explained in the narration (slide 5).
+- Fixed: 43 grammar and spelling corrections ("cannot be overstated", "5 Python packages" -> the two);
+  the frame label =TheretwoParts= back to =twoParts= (Reveal's slide 23, =twoPartsInsert=, showed a
+  broken image); the =polyBookLayers-9x16= caption (its =.title=, by a =bx-dblock= pass). A
+  =:short-title= tried on the =allFlossDes= section was reverted: HeVeA printed it as text.
+- Slide 18: the "Column A" line moved to the top, as on 14 and 16.
+- Slides 40--43 reordered: the book (=polyBookLayers=), obtaining it, then =twoVolumesConcepts= (Volume
+  II only, one column, "AI for ByStar --- bisos.aiActivity", =github.com/mohsenBanan= at the bottom),
+  then BISOS Genesis. Their narrations split so that each slide narrates what it shows (40: 2:02 -> 1:19).
+- Videos: =greetings=, =emacsVscodeScreencast=, =vscodeClaudeScreencast= and =guidedTour= are now
+  =frame/derivedVideo=, as in EmacsConf25; placeholders =video/derived-<label>.mp4= (5 s, ffmpeg), a
+  =<label>.txt= each, =video/.gitignore= (=*.mp4=).
+Rebuilt: 48 pages, =audioBuild: ok=; TTS 24.7 min (synthetic run 1.6). Pages looked at. Not played in a
+browser. Open: the four recordings; the =audio/= git rule; videos in a release.
+
 ** TODO [#A] <<4.2>> New Slide: AI Usage Models: Prior Art and Similar Art   :aiAndMe:
 SCHEDULED: <2026-11-30 Mon 02:04>
 Goes between current slides 8 and 9.

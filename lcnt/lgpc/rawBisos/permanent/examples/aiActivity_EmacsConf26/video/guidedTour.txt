@@ -1,0 +1,5 @@
+derived-guidedTour.mp4 --- slide 38 (guidedTour): a screencast, a guided tour of an AI-Activity in Emacs and VS Code.
+Plays in Reveal in place of the frame (frame/derivedVideo); the PDF keeps the frame.
+The frame's narration (from its \pnote; audio/guidedTour.narr is the same text):
+
+Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code: a walk through the work plan of bisos.aiActivity itself.

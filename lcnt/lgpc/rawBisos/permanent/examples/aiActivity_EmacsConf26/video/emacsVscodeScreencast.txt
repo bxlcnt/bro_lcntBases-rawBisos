@@ -1,0 +1,6 @@
+derived-emacsVscodeScreencast.mp4 --- slide 15 (emacsVscodeScreencast): a screencast of Emacs and VS Code together.
+Plays in Reveal in place of the frame (frame/derivedVideo); the PDF keeps the frame.
+The frame's narration (from its \pnote; audio/emacsVscodeScreencast.narr is the same text):
+
+Still column B, layer three.
+This screencast shows Emacs and VS Code used together: going from Emacs to VS Code, and from VS Code back to Emacs, and which VS Code extensions are used for it.

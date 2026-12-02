@@ -1,0 +1,6 @@
+derived-vscodeClaudeScreencast.mp4 --- slide 17 (vscodeClaudeScreencast): a screencast of Emacs and VS Code Claude together.
+Plays in Reveal in place of the frame (frame/derivedVideo); the PDF keeps the frame.
+The frame's narration (from its \pnote; audio/vscodeClaudeScreencast.narr is the same text):
+
+Still column B, layer four.
+This screencast shows Emacs and VS Code Claude used together: how a session is selected; how you can send a prompt from Emacs directly to Claude inside of VS Code; and how Claude can invoke anything inside of your Emacs through emacsclient.

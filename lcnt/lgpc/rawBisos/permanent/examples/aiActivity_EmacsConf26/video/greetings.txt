@@ -1,0 +1,10 @@
+derived-greetings.mp4 --- slide 2 (greetings): Mohsen on camera, the opening.
+Plays in Reveal in place of the frame (frame/derivedVideo); the PDF keeps the frame.
+The frame's narration (from its \pnote; audio/greetings.narr is the same text):
+
+Greetings. Salaam. This is Mohsen Banan. I am a Software and Internet Engineer.
+Over the past 40 years or so, we have absorbed anything and everything into Emacs.
+Then came AI. The impact of AI on our profession, Software Engineering, cannot be overstated, and its future impact should not be underestimated.
+So, naturally, we are going to absorb AI into Emacs as well, and that absorption will have many dimensions.
+This presentation is about a particular AI Workflow Framework called bisos.aiActivity. The emerging world of AI Workflow Frameworks is broader than just Emacs. The foundation of our bisos.aiActivity is org-mode, Git and Linux. Emacs is where it is richest, but VS Code users, even without Emacs, can use it too.
+In these early days of AI, none of us can say that we have it figured out. But we can share ideas and shape collaborative directions, models and software. So, here is what I have built with AI for team-oriented AI activities.
