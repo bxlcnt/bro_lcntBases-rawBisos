@@ -27,8 +27,8 @@ Fill in the sections below when asked to update, following the structure provide
 
 * Current State
   As of 2026-12-02. Stage 4 (WorkPlan 4.1, still TODO): the presentation is ready to finalize
-  (Mohsen); not released. Title "Team-Oriented AI-Activity: / Beyond the Chatbot", subtitle "Org-Mode
-  Based: Richest in Emacs, Open to VS Code". 48 pages: the title page plus 47 frames, in an
+  (Mohsen); not released. Title "Team-Oriented AI-Activity: / Beyond the Chatbot", subtitle "Towards
+  Convivial AI Workflow Frameworks" (2026-12-02; "convivial" glossed on slide 2). 48 pages: the title page plus 47 frames, in an
   Introduction section and seven parts, each opened by a =\tableofcontents= frame (=part_*=).
   TTS of every frame: 24.7 min, of which 1.6 in the synthetic-voice run (slides 27--33, handed off on
   slide 26, taken back on 34); Piper speaks about 145 words a minute.
@@ -94,7 +94,7 @@ Fill in the sections below when asked to update, following the structure provide
     placeholder "December 2026"; the observations content; the illegible figures (startupWorkflow,
     usageWorkflow, ecosystemSkills); the Warsaw headline clutter and the red-on-blue footer; the
     part slides' placeholder narrations; the schedule still has the old title (tell the organizers: now "Team-Oriented AI-Activity:
-    Beyond the Chatbot" / "Org-Mode Based: Richest in Emacs, Open to VS Code", WorkPlan 4.2).
+    Beyond the Chatbot" / "Towards Convivial AI Workflow Frameworks", WorkPlan 4.2).
 
 * Key Design Decisions
   - Mohsen: 20 to 35 minutes (his speech is slower than the TTS, and more material is coming);

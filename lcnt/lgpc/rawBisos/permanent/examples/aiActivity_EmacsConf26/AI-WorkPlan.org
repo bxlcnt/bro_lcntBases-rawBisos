@@ -698,6 +698,18 @@ On current slide 18, Also add Evolutionary. Ever improving.
     (=part_emacsVscodeClaudeInterface=) begins "I'm back." Before recording: listen to 27--33 and fill
     =audio/ttsLexicon= (bisos.aiActivity, /bx- commands, AI-WorkPlan, VS Code).
   - Rebuilt: 47 frames, =audioBuild: ok=; slide 3 looked at.
+- Subtitle revisited (2026-12-02, decided with Mohsen): "Towards Convivial AI Workflow Frameworks"
+  replaces "Org-Mode Based: Richest in Emacs, Open to VS Code". It says what an AI-Activity is (an AI
+  workflow framework, the third category of the =aiWorkflowFrameworks= slide), and foreshadows the first
+  principle of =fourCs=. Org-mode and Emacs stay on slide 2 (and belong in the abstract's first sentence).
+  - =\subtitle= of =presentationEnFa.ttytex=, =LCNT-INFO/subTitle=; the dblock pass regenerated
+    =presArtEnFa.ttytex='s title page.
+  - The gloss, early: slide 2 (=greetings=) "This talk: a convivial AI workflow framework --- not
+    Emacs-centric", first sub-item "Convivial, in Illich's sense: a tool shaped by its user, not the
+    reverse"; its narration adds "and about moving towards convivial AI Workflow Frameworks. Convivial
+    in Ivan Illich's sense: a tool that is shaped by its user, not the reverse."
+  - Rebuilt; the title page and slide 2 looked at ("but" dropped so the line fits).
+  - Mohsen: the new title to the EmacsConf organizers (as above).
 
 ** TODO [#A] <<4.3>> Audio in the build: recordings as =rec-<label>.mp3=, frames from =disposition.gened=, =audioProc.spcs= replaces =mmUniteAudio.sh= :aiAndMe:
 SCHEDULED: <2026-11-30 Mon>
