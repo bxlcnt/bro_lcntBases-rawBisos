@@ -113,16 +113,24 @@
   \end{center}
 \pnote{
 
-Greetings. Salaam. This is Mohsen Banan.
+Greetings. Salaam. This is Mohsen Banan. I am a Software and Internet Engineer.
 
-Over the past 40 years we have absorbed anything and everything into Emacs.
-Then came AI. We are going to absorb that too.
-This presentation is about a way of doing that.
-But it is not Emacs-centric. Its foundation is org-mode, Git and Linux.
-Emacs is where it is richest, and VS Code users, even without Emacs, can use it too.
+Over the past 40 years or so, we have absorbed anything and everything into Emacs.
+
+Then came AI. The impact of AI on our profession, Software Engineering, can not be understated
+and its future impact should not be underestimated.
+
+So, naturally, we are going to absorb AI into Emacs as well and that absorption will have many
+dimensions.
+
+This presentation is about a particular AI Workflow Framework called bisos.AiActivity.
+The emerging world of AI Workflow Frameworks is borader than just Emacs.
+The foundation of our bisos.AiActivity is org-mode, Git and Linux.
+Emacs is where it is richest, but VS Code users, even without Emacs, can use it too.
 
 In these early days of AI, none of us can say that we have it figured out.
-But we can share ideas and shape collaborative directions in Emacs' context.
+But we can share ideas and shape collaborative directions, models and software.
+So, here is what I have built with AI for team-oriented AI activities.
 
 }
 
@@ -171,24 +179,33 @@ But we can share ideas and shape collaborative directions in Emacs' context.
     \begin{itemize}
     \item {\footnotesize \href{https://github.com/bxlcnt/bro_lcntBases-rawBisos/blob/main/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/AI-WorkPlan.org}{github.com/bxlcnt/bro\_lcntBases-rawBisos --- aiActivity\_EmacsConf26/AI-WorkPlan.org}}
     \end{itemize}
-  \item The human as the conductor; AI as the musicians of an orchestra
-    \begin{itemize}
-    \item Every decision is mine, and every word is reviewed
-    \end{itemize}
-  \end{itemize}
+  \item The human as the conductor; Agentic-AI as the musicians of an orchestra
+\end{itemize}
+
+\bigskip
+
+
+\begin{itemize}
+  \item I take full responsibility. 
+  \item The design is mine. Every decision is mine. I have reviewed every word.
+\end{itemize}
+  
 }
 
 \pnote{
 
-An AI disclosure. Much of the software behind this talk was created through AI:
+An AI disclosure. Much of the software behind this talk was created with Emacs using AI:
 Claude, through VS Code Claude. So were these slides, the figures, and some of the narration;
-a few slides are narrated by a synthetic voice, and I will say so when that happens.
+a few slides are even narrated by a synthetic voice, and I will say so when that happens.
 
 And this talk was itself made as an AI-Activity. It has its own Work-Plan, its own status file
 and its skills, all in Git, the very model I am about to present. The link is on the slide.
 
-I think of myself as the conductor, and of AI as the musicians of an orchestra.
-The decisions are mine, and I have reviewed every word.
+With AI, now I think of myself as the conductor, and I think of Agentic-AI as the musicians of an orchestra.
+In that context, think of this concept of AI-Activity as a workflow as the conductor's baton.
+
+I take full reponsibility for what is being presented here.
+The design is mine, the decisions are mine, and I have reviewed every word.
 
 }
 
@@ -242,7 +259,8 @@ The decisions are mine, and I have reviewed every word.
 
 \pnote{
 
-First, a step back: what AI is doing to the software engineering profession.
+  With emergence of AI, our profession has fundamentally changed.
+  We don't code anymore. We design and express what we want. When done right, AI can do the rest.
 
 }
 \end{frame}
@@ -290,12 +308,17 @@ First, a step back: what AI is doing to the software engineering profession.
 
 \begin{itemize}
   \item AI as a \textbf{natural-language compiler}:\\
-    machine code $\rightarrow$ assembler $\rightarrow$ high-level languages
-    $\rightarrow$ natural language
-  \item We state intent; the AI produces the code --- the \textbf{context} becomes the source:\\
-    conventions, plans, status
-  \end{itemize}
+    natural language $\rightarrow$  high-level languages $\rightarrow$ assembler $\rightarrow$ machine code 
+  \item We state intent; AI produces the code --- \textbf{context} becomes the source\\
+    \end{itemize}
 
+\bigskip
+
+We Should Go Beyond the Individualist Chat-Bot, Towards:
+
+Collaboartibe Continual Natural Language Source Context: Conventions (Workflow, Skills), Plans, Status and Generated Artifacts
+  
+  
   \vspace{0.1in}
 {\small \renewcommand{\arraystretch}{1.2}
   \begin{tabular}{p{2.5in}p{2.5in}}
@@ -308,14 +331,20 @@ First, a step back: what AI is doing to the software engineering profession.
   }
 \pnote{
 
-One way to look at AI in software engineering is as a natural-language compiler.
-We went from machine code to assembler to high-level languages; now we state intent
-in natural language and the AI produces the code. What deserves version control shifts:
-conventions, plans and status --- the context --- become the source.
+  An over simplification of what Agentic-AI is in the contxt of Software Engineering
+  is that of: a natural-language compiler.
+  
+Software enginnering evolved from machine code to assembler to high-level languages; now we state intent
+in natural language and the AI produces the code.
 
-The common workflows today are individualistic. One person, one chat;
+Our conventions for Workflow, codified skills,  plans and status --- the context --- has become the new Source.
+It is that entirety, plust the resulting artifacts that now deserves version control.
+
+The common workflows today are chatbot oriented and individualistic. One person, one chat;
 the context lives in the session, perhaps preserved in a personal CLAUDE.md.
-Engineering is a team activity. We need shared conventions, plans and status in the
+
+Software engineering is inherently collaboratibe and cummulative.
+It is a team activity. We need shared conventions, plans and status in the
 repository, so that sessions and colleagues continue each other's work.
 
 }
@@ -442,19 +471,21 @@ owned by you and not by the vendor.
 
 \pnote{
 
-Next, AI and Emacs: where the Emacs AI landscape stands, and the scope of bisos.aiActivity.
+Clearly, we are going to bring Agentic-AI into Emacs.
+Let's take a look at where the Emacs AI landscape stands today,
+and our scope for layering bisos.aiActivity on top of that.
 
 }
 \end{frame}
 \end{verblatex}
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "A Match Made in Heaven"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "AI and Emacs: A Match Made in Heaven"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /A Match Made in Heaven/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /AI and Emacs: A Match Made in Heaven/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{A Match Made in Heaven}
+\section{AI and Emacs: A Match Made in Heaven}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "AI and Emacs, A Match Made in Heaven" :subtitle "Natural-Language Intelligence Surrounding the Unified Omni-Moded Emacs" :label "matchMadeInHeaven" :comment "body=itemize" :reveal "plain" :beamer "plain"
@@ -489,9 +520,9 @@ Next, AI and Emacs: where the Emacs AI landscape stands, and the scope of bisos.
 
 
 \begin{itemize}
-  \item 40+ years of a mode for anything and everything
+  \item Over the years, we have made a mode for anything and everything
   \item Layering AI on top of all of those modes is the natural model for Emacs
-  \item AI across all work contexts --- consistently:
+  \item As a global minor-mode, AI across all works naturally and consistently:
     \begin{itemize}
     \item Software development, in any language
     \item Content creation and publishing (\LaTeX)
@@ -499,14 +530,21 @@ Next, AI and Emacs: where the Emacs AI landscape stands, and the scope of bisos.
     \item Task and time management (org-mode)
     \end{itemize}
   \item This convivial richness is unique to Emacs
-  \end{itemize}
+\end{itemize}
+
+\bigskip
+
+Those who think only in the limited scope of VS Code don't know what they are missing
+
 
 \pnote{
 
-Emacs is omni-moded. Over forty years people have added a mode for anything
+  Emacs is omni-moded. Over the years people have added a mode for anything
 and everything. Layering AI on top of all of those modes is the natural and
 instinctive model for Emacs: software development, LaTeX, Gnus, org-mode,
-all consistently. Those who think only in terms of VS Code don't know what they are missing.
+all consistently.
+
+Those who think only in the limited scope of VS Code don't know what they are missing.
 
 }
 
@@ -574,19 +612,20 @@ all consistently. Those who think only in terms of VS Code don't know what they 
   }
 \pnote{
 
-I organize the integration of AI into Emacs in three dimensions, and add a fourth column:
-the interface through which Emacs reaches the AI.
-
-The first dimension is packages. Some talk to existing LLMs through their API:
+  I think of the integration of AI into Emacs in three dimensions.
+  
+  The first dimension is packages that expose AI as global minor-modes.
+  Some talk to existing LLMs through their API:
 gptel, aidermacs and many more. Others drive an AI's own client in a terminal:
 claude-code.el and claude-code-ide.el.
 
 The second is MCPs: ones that expose Emacs' editing capabilities to the AI,
 and ones that give the AI access to the Lisp engine, such as claude-code-ide.el, which does both,
-and monet.
+and monet. But, are these really needed when we already have emacsclient?
 
 The third is AI workflow frameworks, and in Emacs both are org-mode based.
 dev-agent-backlog keeps an org-mode backlog and design documents for agents, as a Claude Code plugin.
+
 bisos.aiActivity is where this talk sits: team-oriented, transferable AI-Activities in org-mode.
 Its interface is VS Code Claude, and the workflow is layered so that it is also available outside of Emacs.
 
@@ -662,8 +701,9 @@ Its interface is VS Code Claude, and the workflow is layered so that it is also 
 
 \pnote{
 
-The third dimension is not unique to Emacs. A whole world of AI workflow frameworks is
-emerging, and it is worth knowing where it stands, as of November 2026.
+  This third dimension, that of workflow frameworks is not unique to Emacs. Indeed, a
+  whole world of AI workflow frameworks has been emerging organically, and it is worth
+  knowing where it stands, as of November 2026.
 
 Claude Code distributes skills and commands through plugins and marketplaces.
 Memory banks, in Cline and Roo Code, keep a project's state in files the agent reads.
@@ -672,7 +712,7 @@ to a plan and tasks. dev-agent-backlog keeps an org-mode backlog for agents; it 
 closest to Emacs. Claude Code's own Tasks can be shared between sessions.
 And rules are synced across agents, with AGENTS.md as the common file.
 
-Look at the last column. Most of these are individual, or shared only if someone commits them.
+Consider the last column. Most of these are individual, or shared only if someone commits them.
 bisos.aiActivity is team-oriented by design. The full survey, with its sources,
 is in the bisos.aiActivity repository.
 
@@ -726,7 +766,7 @@ is in the bisos.aiActivity repository.
 {\small
 \begin{itemize}
   \item We have the machinery to talk to LLM-AIs, and MCPs that give AI access to Emacs
-  \item Next: the right \textbf{model} for conducting AI-Activities\\
+  \item Next: the right \textbf{framework} for conducting AI-Activities\\
     through our existing Emacs and Linux paradigms
   \item The chatbot paradigm is simplistic and individualistic ---\\
     and can lead to deskilling and homogenization of knowledge\\
@@ -735,14 +775,13 @@ is in the bisos.aiActivity repository.
     \textbf{team-oriented} and \textbf{transferable}?
   \item How do we create collections of \textbf{shareable skills} for our Work-Plans?
   \item What \textbf{models and terminology} do Emacs-centered AI-Activities need?
-  \item Existing foundations are brought in in full, not re-created as components
-  \end{itemize}
+\end{itemize}
 }
 \pnote{
 
 After having created the needed machinery to interact with LLM-AIs,
 and after having created the needed MCPs for giving AI access to Emacs,
-we need to address the right model for conducting AI Activities through
+we need to address the right framework for conducting AI Activities through
 our existing rich Emacs and Linux paradigms.
 
 The existing common chatbot paradigm is simplistic and individualistic.
@@ -758,8 +797,6 @@ How do we go about creating collections of sharable skills for our Work-Plans?
 What are the models and terminology that we need to establish for Emacs centered AI-Activities?
 These are the topics that this talk deals with.
 
-In this very fast moving AI environment, instead of recreating the foundations that
-already exist, I have chosen to bring them in in full, as opposed to as components.
 
 }
 
@@ -813,7 +850,18 @@ already exist, I have chosen to bring them in in full, as opposed to as componen
 
 \pnote{
 
-Now, absorbing VS Code, and then VS Code Claude, into Emacs.
+In this very fast moving AI environment, instead of recreating the foundations that
+already exist, I have chosen to bring them in in full, as opposed to as components.
+
+So, instead of using packages such as aidermacs, gptel or claude-code.el, I am choosing to
+absorbe all of VS Code into Emacs first and then add VS Code Claude to it.
+
+And instead of using MCPs such as monet, I am letting Claude use emacsclient directly
+to get back into my Emacs.
+
+This approach of brining in the entirety of VS Code Claude into Emacs has worked really well for me.
+
+Let's take a look.
 
 }
 \end{frame}
@@ -887,7 +935,7 @@ Now, absorbing VS Code, and then VS Code Claude, into Emacs.
 \pnote{
 
 This is our layered approach. At the bottom, layer zero, are the templates:
-the workflow and the digital ecosystem templates, assembled into one templates base.
+the workflow commands and the digital ecosystem skill and activity templates, assembled into one templates base.
 Layer one is bisos.aiActivity, the engine that installs them in a project.
 Layer two is VS Code with its Claude Code extension.
 Layers three and four pair Emacs with VS Code, and with VS Code Claude.
@@ -952,11 +1000,12 @@ is the subject of the rest of this talk.
     \item A large extension marketplace, cross-platform
     \end{itemize}
   \item In team-oriented settings, we have to deal with VS Code
-  \item Not switching from Emacs to VS Code ---
+  \item Not switching from Emacs to VS Code ---\\
     \textbf{absorbing VS Code into Emacs}
-  \item Even in VS Code, your muscle memory remains intact
+  \item Even in VS Code, your Emacs muscle memory remains intact
     \begin{itemize}
-    \item Emacs key bindings, and org-mode extensions for VS Code
+      \item Awesome Emacs Keymap  (VS Code Plugin: tuttieee.emacs-mcx pinned=0.111.6)
+      \item org-mode extension (VS Code Plugin: realDestroyer.org-vscode pinned=2.4.2)  
     \end{itemize}
   \end{itemize}
 \pnote{
@@ -1310,7 +1359,7 @@ and its model and terminology.
 
 
 \begin{itemize}
-  \item \textbf{Convivial} --- shaped by its user, not the reverse (Illich)
+  \item \textbf{Convivial} --- a tool shaped by its user, not the reverse (Illich)
   \item \textbf{Collaborative} --- many sessions and many colleagues toward shared goals
   \item \textbf{Cumulative} --- each participant profits from the others' AI interactions
   \item \textbf{Continual} --- never finished: every session improves the activity itself ---\\
@@ -1318,20 +1367,22 @@ and its model and terminology.
   \end{itemize}
 
   \vspace{0.15in}
-  A foundation that supports it:\\
-  \hspace{0.2in} Linux + Git + org-mode --- then shape AI usage within it
+  A well established proven foundation that supports it:\\
+  \hspace{0.2in} Linux + Git + org-mode + Emacs (optional) ---\\
+  then shape AI usage within it
 
 \pnote{
 
-The move beyond the chatbot is toward AI that is convivial, shaped by its user and
+The move beyond the chatbot is toward AI as a tool that is convivial, shaped by its user and
 not the reverse; collaborative, many sessions and many colleagues toward shared goals;
 cumulative, each participant profiting from the others' AI interactions;
 and continual: an AI-Activity is never finished. Every session improves the activity itself,
 its skills, its templates and its Work-Plan. A chat ends, and what it learned goes with it;
 an AI-Activity keeps getting better.
 
-That needs a foundation that supports it: Linux, Git and org-mode first,
-and then AI usage shaped within it.
+First, we start with a well established proven foundation that supports our activities:
+Linux, Git, org-mode and optionally Emacs.
+And then shape AI usage within it.
 
 }
 
@@ -1388,22 +1439,23 @@ A kind of work that a human and an AI do together, \textbf{written down}.
     \hline
     \textbf{File} & \textbf{Holds} & \textbf{Shared or own} \\
     \hline
-    1. \texttt{CLAUDE.md} & The entry point: imports the files below & Own \\
+    1. \texttt{CLAUDE.md} & The entry point: imports the files below & Static \\
     \hline
     2. \texttt{AI-WORKFLOW.org} & The workflow, the same for every AI-Activity & Shared (symlink) \\
     \hline
     3. \texttt{AI-Activity.org} & This kind of work and its conventions & Shared (symlink) \\
     \hline
-    4. \texttt{AI-DevStatus.org} & Where it stands: the handoff to the next session or colleague & Own \\
+    4. \texttt{AI-DevStatus.org} & Where it stands: the handoff to the next session or colleague & Own (per repo)\\
     \hline
-    5. \texttt{AI-WorkPlan.org} & This effort, in Stages and TODOs & Own \\
+    5. \texttt{AI-WorkPlan.org} & This effort, in Stages and TODOs & Own (per repo)\\
     \hline
   \end{tabular}
   }
 
   \vspace{0.1in}
   Plus \textbf{skills}, loaded on demand, and the \texttt{/bx-} commands.\\
-  Kinds: bisos-pip, blee-pkg, lcnt, astro-site, ...
+  \bigskip
+  AI-Activity Kinds: bisos-pip, blee-pkg, lcnt, astro-site, ...
 \pnote{
 
 An AI-Activity is a kind of work that a human and an AI do together, written down,
@@ -1471,12 +1523,14 @@ Refine a kind once, and every project of that kind sees it at its next session.
   \item Scheduling and deadlines
   \item Cross-referencing anchors --- \texttt{<<3.1>>}
   \item Archiving --- finished work leaves the startup context
-  \item \textbf{Dynamic blocks} --- generated regions inside hand-edited files
-  \end{itemize}
+  \item Dynamic blocks --- generated regions inside hand-edited files
+\end{itemize}
 
   \vspace{0.1in}
   Markdown can only approximate these by convention.\\
-  Emacs is not required: org files are plain text.\\
+  Emacs is not required: org files are plain text.
+
+  \bigskip
   For Emacs package development, we can build directly on this.
 
 \pnote{
@@ -1540,10 +1594,6 @@ And a set of templates, which is where the compounding value lives:
 the workflow templates and the digital ecosystem templates, assembled into one templates base.
 The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, blee vscode-claude.
 
-Do it yourself: you can reproduce all of what you are seeing from these components.
-But these are all integrated in BISOS and Blee, and that is a better way.
-Instructions for the BISOS and Blee approach are provided later.
-
 }
 
 \end{frame}
@@ -1555,7 +1605,7 @@ Instructions for the BISOS and Blee approach are provided later.
 
 \end{whenOrg}
 
-\begin{frame}[fragile,plain,label=twoParts]
+\begin{frame}[fragile,plain,label=TheretwoParts]
     \frameaudio{"audio/twoParts.mp3"}
     \frametitle{Two Parts: A Thin Engine and the Templates}
     \framesubtitle{And the Emacs Interface}
@@ -1572,16 +1622,16 @@ Instructions for the BISOS and Blee approach are provided later.
     \end{itemize}
   \item \textbf{The templates} --- where the compounding value lives
     \begin{itemize}
-    \item[2.1] The workflow: \texttt{/bx-} commands, \texttt{AI-WORKFLOW.org} ---
+    \item[2.1] The workflow: \texttt{/bx-} commands, \texttt{AI-WORKFLOW.org} ---\\
       \href{https://github.com/bxObjects/aiTemplates-workFlow}{github.com/bxObjects/aiTemplates-workFlow}
-    \item[2.2] A digital ecosystem's activities and skills ---
+    \item[2.2] A digital ecosystem's activities and skills ---\\
       \href{https://github.com/bxObjects/aiTemplates-DE}{github.com/bxObjects/aiTemplates-DE}
     \end{itemize}
   \item \textbf{The Emacs interface}
     \begin{itemize}
-    \item[3.1] \texttt{vscode.cs}, \texttt{vscodeClaude.cs} ---
+    \item[3.1] \texttt{vscode.cs}, \texttt{vscodeClaude.cs} ---\\
       \href{https://github.com/bisos-pip/vscodeClaude}{github.com/bisos-pip/vscodeClaude}
-    \item[3.2] The Blee side ---
+    \item[3.2] The Blee side ---\\
       \href{https://github.com/bx-blee/vscode-claude}{github.com/bx-blee/vscode-claude}
     \end{itemize}
   \end{enumerate}
@@ -1590,8 +1640,25 @@ Instructions for the BISOS and Blee approach are provided later.
 
 \pnote{
 
-And here are the same links as a native Reveal slide.
+  And here are the same links as a native Reveal slide.
 
+  Many in the audiance will likely not install this software and not use it as is.
+
+  For that segment of the audiance the key takeaways from this software and this
+  presentation are likely two fold, 1) is that integrating all of VS Code Claude with
+  emacs is paractical and 2) the emerging world of AI Workflow Frameworks needs to be
+  properly shaped and this model of bisos.aiActivity is a step in that direction.
+
+  For those of you who wish to install it and try it, I am providing two options:
+
+  1) A La Carte as do it yourself: you can reproduce all of what you are seeing from these
+  components. The 5 repos above are well documented. You can start by following the
+  instructions at bisos.aiActivity. The latest of the 5 Python packages are available at
+  PyPi as well.
+
+  2) All as one. These are all integrated in BISOS and Blee, and that is a better way.
+  Instructions for the BISOS and Blee approach are provided later.
+  
 }
 
 \end{frame}
@@ -1718,7 +1785,7 @@ Yellow nodes are symlinks to the templates; pink nodes are per-project copies.
 
 
 {\footnotesize \renewcommand{\arraystretch}{1.25}
-  \begin{tabular}{|p{1.65in}|p{3.6in}|}
+  \begin{tabular}{|p{1.85in}|p{3.4in}|}
     \hline
     \textbf{Session-Root} & The working directory of a session: it decides the tooling \\
     \hline
@@ -1738,7 +1805,7 @@ Yellow nodes are symlinks to the templates; pink nodes are per-project copies.
   }
 
   \vspace{0.1in}
-  This presentation is reached as a \textbf{foreign} AI-Activity\\
+  For example, this presentation can be reached as a \textbf{foreign} AI-Activity\\
   from a session rooted in a Python package.
 \pnote{
 
@@ -2110,7 +2177,7 @@ and housekeeping at the end. The colors show what each command reads and writes.
   \end{tabular}
   }
 
-  \vspace{0.1in}
+  \vspace{0.2in}
   One set for every activity. The human commits; the AI writes the commit message.
 
 \pnote{
@@ -2319,7 +2386,7 @@ Every lesson learned in one project becomes a line in a skill, for the next proj
 
 \pnote{
 
-I'm back. Next, the interface between Emacs and VS Code Claude.
+I'm back. Next, details of the interface between Emacs and VS Code Claude.
 
 }
 \end{frame}
@@ -2546,8 +2613,6 @@ or by a call into that Emacs when the prompt names it.
   \texttt{/bx-git-commit-walk} opens each repo's magit status in turn.
 \pnote{
 
-This too is column C of our layers.
-
 Here is how Claude and magit work together.
 
 In the work cycle, slash bx todo do works on a TODO of the work plan;
@@ -2684,6 +2749,147 @@ Here is the bigger picture, and how to get it that way.
 \end{frame}
 \end{verblatex}
 
+
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "Nature of Polyexistentials and the ByStar Digital Ecosystem"
+%%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
+\begin{whenOrg}
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /Nature of Polyexistentials and the ByStar Digital Ecosystem/ ::  [[elisp:(org-cycle)][| ]]
+\end{whenOrg}
+
+\section{Nature of Polyexistentials and the ByStar Digital Ecosystem}
+%%%#+END:
+
+%%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "" :subtitle "" :reveal "plain" :beamer "blank" :label "polyBookLayers" :comment "body=derivedImage"
+\begin{whenOrg}
+*****  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  derivedImage [[elisp:(outline-show-subtree+toggle)][||]] Label=polyBookLayers  body=derivedInsert
+\end{whenOrg}
+
+\begin{htmlonly}
+
+\begin{frame}[fragile,plain,label=polyBookLayers]
+    \frameaudio{"audio/polyBookLayers.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+    \begin{rawhtml}
+<div class="center">
+<img src="./disposition.gened/polyBookLayers/slide-1.png" height="500">
+</div>
+    \end{rawhtml}
+\end{frame}
+\end{htmlonly}
+
+\begin{verblatex}
+
+\begin{frame}[fragile,plain,label=polyBookLayers]
+    \frameaudio{"audio/polyBookLayers.mp3"}
+    \frametitle{}
+    \framesubtitle{}
+%%BxPy: impressiveFrameParSet('polyBookLayers', 'always', 'True')
+%%BxPy: impressiveFrameParSet('polyBookLayers', 'transition', 'UnSpecified')
+%%%#+END:
+
+
+%%%#+BEGIN: bx:dblock:lcnt:body:odg-artpres :beamerSize "max" :fig-file "./figures/polyBookLayers-9x16.odg"
+\begin{comment}
+******  [[elisp:(org-cycle)][| ]]  [[elisp:(blee:ppmm:org-mode-toggle)][Nat]] [[elisp:(beginning-of-buffer)][Top]] [[elisp:(delete-other-windows)][(1)]] || /Figure/ =ODG-ArtPres=  *polyBookLayers-9x16* -- cat: ./figures/polyBookLayers-9x16.title: No such file or directory
+ ::  [[elisp:(org-cycle)][| ]]
+\end{comment}
+
+\begin{presentationMode}
+
+\begin{latexonly}
+  \begin{figure}
+    \begin{center}
+       \includegraphics[width=145mm,keepaspectratio]{./figures/polyBookLayers-9x16}
+    \end{center}
+  \end{figure}
+\end{latexonly}
+
+\begin{htmlonly}
+  \begin{rawhtml}
+<div class="center">
+<img src="./figures/polyBookLayers-9x16.png" height="450">
+</div>
+  \end{rawhtml}
+\end{htmlonly}
+
+\end{presentationMode}
+
+
+\begin{articleMode}
+
+\begin{latexonly}
+  \begin{figure}[H]
+    \begin{center}
+      \includegraphics[width=\textwidth]{./figures/polyBookLayers-9x16}
+      \caption{cat: ./figures/polyBookLayers-9x16.title: No such file or directory
+}
+      \label{fig:polyBookLayers-9x16}
+    \end{center}
+  \end{figure}
+\end{latexonly}
+
+\begin{htmlonly}
+  %BEGIN IMAGE
+  \begin{center}
+      \includegraphics[width=\textwidth]{./figures/polyBookLayers-9x16}
+  \end{center}
+  %END IMAGE
+  %HEVEA\imageflush
+
+  \begin{figure}
+      \caption{cat: ./figures/polyBookLayers-9x16.title: No such file or directory
+}
+      \label{fig:polyBookLayers-9x16}
+  \end{figure}
+\end{htmlonly}
+
+\end{articleMode}
+
+%%%#+END:
+
+
+\pnote{
+
+I have my own digital ecosystem, to which you are also welcome.
+  
+Over the past two decades, I have been working on creating a comprehensive,
+interdisciplinary, and ethics-oriented non-proprietary digital ecosystem. We call it
+ByStar (By*). ByStar challenges the existing proprietary American digital ecosystem while
+operating concurrently alongside it. ByStar's primary offerings are tangible autonomy and
+genuine privacy on a very large scale. ByStar represents a moral inversion of the
+proprietary American internet services model. By* is about autonomy oriented
+redecentralization of internet application services. By* is inherently edge oriented.
+
+The scope of ByStar is lofty and immense. In many ways it is unbelievable.
+In my previous talks I have been criticized of having a ``prophetic'' style.
+So, let me put a book on the table.
+
+The full title of my book is:
+  Nature Of Polyexistentials ---
+  Basis For Abolishment Of The Western Intellectual Property Rights Regime ---
+  And Introduction Of The Libre-Halaal ByStar Digital Ecosystem.
+
+Think of as being in two volumes. Volume I, is about recognition of the 
+Western Intellectual Property Rights Regime as utterly invalide and its full rejection.
+For the purposes of this presentation, let's consider Volume I as just theoretical.
+
+Volume II, "The Libre-Halaal ByStar Digital Ecosystem" is our focus.
+
+After the emergence of AI, I needed to make ByStar AI-Aware. And this is why I built
+bisos.AiActivity. And now AI-Activity is part of ByStar. So, now by getting ByStar you get
+bisos.aiActivity. And you can also customize and use it for your own digital ecosystem.
+
+All the skills that I previously mentioned were developed in the context of enhancing and
+improving ByStar. And now that is a continual process.
+
+}
+\end{frame}
+\end{verblatex}
+
+
+
+
 %%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "The ByStar Big Picture"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
@@ -2786,17 +2992,13 @@ Here is the bigger picture, and how to get it that way.
 
 \pnote{
 
-  You can think of this book as being in two volumes.
-
+  
   Our focus are Blee and BISOS in Volume II.
 
-  Volume I deals with the general concept of polyexistence and invalidity of IPR
-  and our terminoloy of Libre-Halaal --- instead of the common but ill directed
-  vocabulary of Free Software and Open-Source and FOSS.
+  All of ByStar, BISOS and Blee are publicly available as a set of Github organizations.
 
-  In Chapter 11, I introduce the very sensitive and potent vocabulary of Halaal and
-  Libre-Halaal.
-
+  You can go to https://github.com/mohsenBanan and explore the repos in those organizations.
+  
 }
 
 \end{frame}
@@ -3084,8 +3286,7 @@ Finally, making it your own.
 
 You can get all of this in one of two ways. Do it yourself, from the five components
 we saw earlier, starting with pipx install bisos.aiActivity.
-Or adopt BISOS and Blee, where it is all integrated, starting with BISOS Genesis;
-that path is a work in progress.
+Or adopt BISOS and Blee, where it is all integrated, starting with BISOS Genesis.
 
 Then make it your own. Keep the workflow, which costs almost nothing,
 and replace the ecosystem skills with your own:
@@ -3101,13 +3302,13 @@ Take the templates and adapt them. And if you try it, let me know what breaks.
 
 
 
-%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "All Large FLOSS Digital Ecosystems"
+%%%#+BEGIN: bx:dblock:lcnt:latex-section :mode "auto" :seg-title "All Large FLOSS Digital Ecosystems Need Something Like bisos.aiActivity"
 %%% Args: :class "book|pres+art" :langs "en+fa" :disabledP "false" :seg-title "str" :short-title "str" :label "auto"
 \begin{whenOrg}
-*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /All Large FLOSS Digital Ecosystems/ ::  [[elisp:(org-cycle)][| ]]
+*  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  Section    [[elisp:(outline-show-subtree+toggle)][||]]   /All Large FLOSS Digital Ecosystems Need Something Like bisos.aiActivity/ ::  [[elisp:(org-cycle)][| ]]
 \end{whenOrg}
 
-\section{All Large FLOSS Digital Ecosystems}
+\section{All Large FLOSS Digital Ecosystems Need Something Like bisos.aiActivity}
 %%%#+END:
 
 %%%#+BEGIN: b:lcnt:pres:frame/derivedImage :title "All Large FLOSS DEs Need Something Like bisos.aiActivity" :subtitle "" :label "allFlossDes" :comment "body=itemize" :reveal "plain" :beamer "plain"
@@ -3144,7 +3345,7 @@ Take the templates and adapt them. And if you try it, let me know what breaks.
 \begin{itemize}
   \item Every large FLOSS Digital Ecosystem has its own conventions, procedures and tooling
     \begin{itemize}
-    \item Debian, GNOME, KDE, Emacs, ...
+    \item Linux Kernel, Debian, GNOME, KDE, Emacs, ...
     \end{itemize}
   \item With AI, those need to be written down:\\
     as AI-Activities and skills, under version control, shared
@@ -3156,7 +3357,7 @@ Take the templates and adapt them. And if you try it, let me know what breaks.
   \end{itemize}
 \pnote{
 
-Every large FLOSS digital ecosystem, Debian, GNOME, KDE, Emacs itself, has its own conventions,
+Every large FLOSS digital ecosystem, Linux Kernel, Debian, GNOME, KDE, Emacs itself, has its own conventions,
 procedures and tooling. With AI, those need to be written down, as AI-Activities and skills,
 under version control, and shared.
 
@@ -3213,19 +3414,24 @@ on dynamic blocks, with Emacs as the host.
 
 
 \begin{itemize}
+  \item AI is partial discovery, not an invention --- we stumbled into LLMs
+  \item Language and meaning are intertwined in ways that we dont understand
+  \item AI is Very Useful Bullshit --- It is Very Capable but does not Care
+  \item The generic chatbot model is a deadend
   \item Value shifts from code to the context that produces it
-  \item Who owns the workflow matters: the user or the vendor
-  \item The editor becomes the place where the context lives
-  \item Emacs, omni-moded and convivial, is a natural host
+  \item Who owns the workflow matters: the user (you) or the vendor
+  \item Emacs now needs to become the place where and how the context lives and evolves
   \item We are early: none of us has figured out the right way yet
+  \item Evolution of AI under Americanist corporate values is likely disastrous for humanity  
   \end{itemize}
 
 \pnote{
 
-A few observations. Value is shifting from code to the context that produces it.
-Who owns that workflow, the user or the vendor, matters.
-Emacs, omni-moded and convivial, is a natural host for it.
-And we are early; none of us can claim to have figured out the right way yet.
+  In closing, a few observations. With AI, we really have not figured out what we are dealing
+  with and we don't really know what are the right ways of using it. Value is shifting
+  from code to the context that produces it. Who owns that workflow, the user (you) or the
+  vendor, matters. Emacs, org-mode and magit and our omni-moded and convivial models, are
+  a natural host for surrounding AI.
 
 }
 
