@@ -184,7 +184,7 @@ So, here is what I have built with AI for team-oriented AI activities.
 
 {\small
 \begin{itemize}
-  \item Much of the software was created through AI: Claude, through VS Code Claude
+  \item Much of the bisos.aiActivity software was created with Emacs through AI (Claude), through VS Code Claude
   \item So were these slides, the figures, and some of the narration ---\\
     a few slides are narrated by a synthetic voice, announced when it happens
   \item Made as an AI-Activity: this talk has its own Work-Plan, status and skills, in Git
@@ -206,7 +206,7 @@ So, here is what I have built with AI for team-oriented AI activities.
 
 \pnote{
 
-An AI disclosure. Much of the software behind this talk was created with Emacs using AI:
+An AI disclosure. Much of the bisos.aiActivity software which is the subject of this talk was created with Emacs using AI:
 Claude, through VS Code Claude. So were these slides, the figures, and some of the narration;
 a few slides are even narrated by a synthetic voice, and I will say so when that happens.
 
@@ -271,7 +271,7 @@ The design is mine, the decisions are mine, and I have reviewed every word.
 
 \pnote{
 
-  With the emergence of AI, our profession has fundamentally changed.
+  With the emergence of AI, our profession, Software Engineering, has fundamentally changed.
   We code less, and we design and specify more. We express what we want; when done right, AI can do the rest.
 
 }
@@ -343,8 +343,7 @@ Collaborative, continual, natural-language source context: conventions (workflow
   }
 \pnote{
 
-  An oversimplification of what Agentic-AI is in the context of Software Engineering
-  is that of a natural-language compiler.
+  In the context of Software Engineering, an oversimplification of what Agentic-AI is would be that of a natural-language compiler.
   
 Software engineering evolved from machine code to assembler to high-level languages; now we state intent
 in natural language and the AI produces the code.
@@ -357,7 +356,7 @@ It is that entirety, plus the resulting artifacts, that now deserves version con
 The common workflows today are chatbot oriented and individualistic. One person, one chat;
 the context lives in the session, perhaps preserved in a personal CLAUDE.md.
 
-Software engineering is inherently collaborative and cumulative.
+But, software engineering is inherently collaborative and cumulative.
 It is a team activity. We need shared conventions, plans and status in the
 repository, so that sessions and colleagues continue each other's work.
 
@@ -552,13 +551,18 @@ Those who think only in the limited scope of VS Code don't know what they are mi
 
 
 \pnote{
+  
+  From a certain perspective, AI and Emacs are a match made in heaven.
 
-  Emacs is omni-moded. Over the years people have added a mode for anything
-and everything. Layering AI on top of all of those modes is the natural and
-instinctive model for Emacs: software development, LaTeX, Gnus, org-mode,
-all consistently.
+Emacs is omni-moded. Over the years people have added a mode for anything and
+everything.
 
-Those who think only in the limited scope of VS Code don't know what they are missing.
+Emacs has the global minor-mode paradigm for layering AI on top of all of those
+modes. That is the natural and instinctive model for AI under emacs: software development,
+LaTeX, Gnus, org-mode, all consistently.
+
+Those who think only in the limited scope of VS Code don't know
+what they are missing.
 
 }
 
@@ -633,11 +637,11 @@ Those who think only in the limited scope of VS Code don't know what they are mi
 gptel, aidermacs and many more. Others drive an AI's own client in a terminal:
 claude-code.el and claude-code-ide.el.
 
-The second is MCPs: ones that expose Emacs' editing capabilities to the AI,
+The second dimension is MCPs: ones that expose Emacs' editing capabilities to the AI,
 and ones that give the AI access to the Lisp engine, such as claude-code-ide.el, which does both,
 and monet. For my purposes, emacsclient has been enough.
 
-The third is AI workflow frameworks, and in Emacs both are org-mode based.
+The third dimension is AI workflow frameworks, and in Emacs both are org-mode based.
 dev-agent-backlog keeps an org-mode backlog and design documents for agents, as a Claude Code plugin.
 
 bisos.aiActivity is where this talk sits: team-oriented, transferable AI-Activities in org-mode.
@@ -1031,7 +1035,7 @@ known for its large extension marketplace and cross-platform support.
 In team-oriented settings, we have to deal with VS Code.
 
 Unlike the likes of Lex Fridman, who switched from Emacs to VS Code, we are going to absorb
-VS Code into Emacs. Even in VS Code your muscle memory remains intact,
+VS Code into Emacs. Even in VS Code your Emacs muscle memory remains intact,
 and there are even org-mode extensions for VS Code.
 
 }
@@ -1093,13 +1097,20 @@ and there are even org-mode extensions for VS Code.
   \begin{center}
     \fbox{\parbox{4.2in}{\centering \textcolor{gray}{\textit{Screencast --- to be recorded}}}}
   \end{center}
+
 \pnote{
 
-Still column B, layer three.
+  In this screencast I am showing how we have paired Emacs and VS Code.
 
-This screencast shows Emacs and VS Code used together:
-going from Emacs to VS Code, and from VS Code back to Emacs,
-and which VS Code extensions are used for it.
+  On the screen we have two Gnome Windows, on the left is Emacs and on the right is VS Code.
+
+  The Emacs buffer is on AI-WorkPlan.org. Inside of the workflow driver Dblock, I have a
+  VS Code Visit command, which will open up this file inside of VS Code for me.
+
+  Now, on the VS Code side, I go to the CLAUDE.md file and on line 7 with my Ctrl-K Ctrl-E key binding,
+  I open up that file on that line in an emacs Buffer.
+
+  So, you see Emacs and VS Code are paired.
 
 }
 
@@ -1219,11 +1230,33 @@ And at that layer, we just absorb VS Code Claude into Emacs.
   \end{center}
 \pnote{
 
-Still column B, layer four.
-
 This screencast shows Emacs and VS Code Claude used together:
-how a session is selected; how you can send a prompt from Emacs directly to Claude
-inside of VS Code; and how Claude can invoke anything inside of your Emacs through emacsclient.
+
+Again, Emacs on the left and Claude as a VS Code Plugin is on right.
+
+Through the workflow dirver dblock, I can send prompts from Emacs to VS Code and have it
+get back to me.
+
+First, let's do a setup check to see which VS Code Plugins have been installed.
+For that, I run setup-check.
+
+Notice that we have antropic.claude-code, and emacs-mcx and org-vscode as plugins.
+
+Next, let me send the bx status read command to Claude. This will make claude read
+AI-DevStatus.org and tells me how it has understood it.
+
+Notice that it showed up at the prompt. I now just hit enter at the Claude prompt in VS Code.
+
+While Clude is doing that, let me show you a few of the bisos.aiActivity's command lines.
+
+Here are some examples of vscode.cs and vscodeClaude.cs.
+
+Now back to Claude. Notice that it is saying which of my TODOs are still open.
+Let's take a look at Stage 2's 4.2.
+That was actually done. So, let me markit as DONE and archive it.
+
+So, you see, AI can now follow our natural org-mode workflow in emacs, because
+Emacs and VS Code Claude are paired.
 
 }
 
@@ -1624,7 +1657,7 @@ aiActivity has two parts, and an Emacs interface.
 A thin execution engine, a PyPI package you install with pipx.
 And a set of templates, which is where the compounding value lives:
 the workflow templates and the digital ecosystem templates, assembled into one templates base.
-The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, blee vscode-claude.
+The Emacs interface is a pair: bisos-pip vscodeClaude, and the Blee side, an emacs package, blee vscode-claude.
 
 }
 
@@ -2566,10 +2599,10 @@ holds a hierarchy of AI-Activities. The Emacs side is optional.
 
 \pnote{
 
-Still column C.
+Again refering to the Layering Slide, column C.
 
 Emacs sends prompts into a session; results come back by file,
-or by a call into that Emacs when the prompt names it.
+or by an emacsclient call into that Emacs when the prompt names it.
 
 }
 
@@ -2728,8 +2761,19 @@ Claude writes the messages. You commit, in magit.
 
 \pnote{
 
-Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code:
-a walk through the work plan of bisos.aiActivity itself.
+  Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code.
+
+  Let me first issue a session-report to Claude, so that it tells us what the current
+  session is about.
+
+  While that is happeing, let me also show you some more of the Emacs user interfaces of
+  AI-Activity.
+
+  In addition to the org-mode commands that you have seen inside of the workflow/driver,
+  there is also a Transient menu and drop down menus for AI-Activity. Here they are:
+
+  
+  
 
 }
 
@@ -2896,8 +2940,10 @@ Over the past two decades, I have been working on creating a comprehensive,
 interdisciplinary, and ethics-oriented non-proprietary digital ecosystem. We call it
 ByStar (By*). ByStar challenges the existing proprietary American digital ecosystem while
 operating concurrently alongside it. It represents a moral inversion of the proprietary
-American internet services model: autonomy-oriented, edge-oriented redecentralization
-of internet application services.
+American internet services model.
+
+ByStar is about autonomy-oriented and edge-oriented redecentralization of
+internet application services.
 
 The scope of ByStar is lofty and immense. In many ways it is unbelievable.
 In my previous talks I have been criticized for having a ``prophetic'' style.
@@ -3075,7 +3121,7 @@ the authoritative one.
     \end{itemize}
 
     \vspace{0.1in}
-    {\footnotesize \href{https://github.com/mohsenBanan}{github.com/mohsenBanan}}
+    {\footnotesize \href{https://github.com/mohsenBanan}{https://github.com/mohsenBanan}}
 
 \pnote{
 
@@ -3370,7 +3416,7 @@ under version control, and shared.
 
 The workflow can be common; the digital ecosystem templates and skills are each ecosystem's own.
 
-What exists is particularly relevant to the Emacs community: it is built on org-mode,
+With bisos.aiActivity, what exists is particularly relevant to the Emacs community: it is built on org-mode,
 on dynamic blocks, with Emacs as the host.
 
 }
@@ -3424,10 +3470,10 @@ on dynamic blocks, with Emacs as the host.
   \item AI is partial discovery, not an invention --- we stumbled into LLMs
   \item Language and meaning are intertwined in ways that we don't understand
   \item AI is very useful bullshit, in Frankfurt's sense --- very capable, but it does not care about truth
-  \item The generic chatbot model is a dead end
+  \item The generic chatbot model is a dead end for anything enduring or serious
   \item Value shifts from code to the context that produces it
   \item Who owns the workflow matters: the user (you) or the vendor
-  \item Emacs now needs to become the place where and how the context lives and evolves
+  \item Emacs now needs to become the place where and how the context lives
   \item We are early: none of us has figured out the right way yet
   \item Evolution of AI under Americanist corporate values is likely disastrous for humanity  
   \end{itemize}
@@ -3439,15 +3485,16 @@ on dynamic blocks, with Emacs as the host.
   Language and meaning are intertwined in ways that we don't understand.
 
   In Harry Frankfurt's sense, AI is bullshit: speech produced with no concern for whether it is true.
-  It is very capable and very useful, but it does not care. So the generic chatbot model is a dead end,
-  and the human has to stay the conductor.
+  It is very capable and very useful, but it does not care.
 
-  We don't really know what the right ways of using it are. Value is shifting
+  The generic chatbot model will likely prove to be a dead end for anything enduring or serious.  
+
+  We don't really know what the right ways of using AI are. Value is shifting
   from code to the context that produces it. Who owns that workflow, the user (you) or the
   vendor, matters. Emacs, org-mode and magit and our omni-moded and convivial models are
   a natural host for surrounding AI.
 
-  And AI evolving under Americanist corporate values is likely to be disastrous for humanity.
+  And AI evolving under Americanist corporate values is likely to prove disastrous for humanity.
 
 }
 

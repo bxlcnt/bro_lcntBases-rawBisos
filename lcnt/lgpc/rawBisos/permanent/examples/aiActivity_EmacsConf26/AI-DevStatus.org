@@ -26,103 +26,129 @@ Note to a fresh Claude: this file is intentionally sparse at project start.
 Fill in the sections below when asked to update, following the structure provided.
 
 * Current State
-  As of 2026-12-02. Stage 4 (WorkPlan 4.1, still TODO): the presentation is ready to finalize
-  (Mohsen); not released. Title "Team-Oriented AI-Activity: / Beyond the Chatbot", subtitle "Towards
-  Convivial AI Workflow Frameworks" (2026-12-02; "convivial" glossed on slide 2). 48 pages: the title page plus 47 frames, in an
-  Introduction section and seven parts, each opened by a =\tableofcontents= frame (=part_*=).
-  TTS of every frame: 24.7 min, of which 1.6 in the synthetic-voice run (slides 27--33, handed off on
-  slide 26, taken back on 34); Piper speaks about 145 words a minute.
-  2026-12-01/02: Mohsen's own edits throughout (5764a35), reviewed: grammar and spelling fixed, the
-  frame label =twoParts= restored (an edit inside the dblock had broken Reveal's slide 23), the
-  observations narrated in full, slide 42 =twoVolumesConcepts= reduced to Volume II with a fourth bullet
-  "AI for ByStar --- bisos.aiActivity", and the book slides kept together (40 the book, 41 obtaining it,
-  42 Volume II, 43 BISOS Genesis).
-  Videos: slides 2, 15, 17 and 38 (=greetings=, =emacsVscodeScreencast=, =vscodeClaudeScreencast=,
-  =guidedTour=) are =frame/derivedVideo=; =video/derived-<label>.mp4= are 5 s placeholders until Mohsen
-  records them (a recording replaces its file, no rebuild). The Stage 3 body is kept as
-  =stage3-bodyPresArtEnFa.tex=.
+  As of 2026-12-02 evening. Stage 4 (WorkPlan 4.1, still TODO): Mohsen is recording the narration,
+  frame by frame, in deck order; not released. Title "Team-Oriented AI-Activity: / Beyond the
+  Chatbot", subtitle "Towards Convivial AI Workflow Frameworks" ("convivial" glossed on slide 2).
+  48 pages: the title page plus 47 frames, in an Introduction section and seven parts, each opened by
+  a =\tableofcontents= frame (=part_*=).
+  - Recordings: =rec-<label>.mp3= exist for 33 frames, from =aiDisclosure= through =observations=
+    (=audioReport=: rec plays 18 frames, 15:59; tts 29, 13:33; 29:32 in all). Those made after the last
+    =audioBuild= (17:26) are not yet selected: rerun =lcntProc.sh -i audioBuild=. A recording runs
+    about 1.4 times its TTS (the last recording, =observations=, at 20:13), so the fully recorded talk is near 33 minutes, against the 20--35 target.
+  - Not recorded: =greetings= and the three screencasts (videos), =titlePage=, =thanks=, and slides
+    27--33 (the synthetic-voice run). =rec-modelTerminology.mp3= and =rec-emacsVscodePairing.mp3= are
+    13 KB placeholders, no =.textHash= (=audioReport= "rec placeholder").
+  - Stale recordings (=\pnote= edited after recording): =matchMadeInHeaven=, =threeDimensions=.
+  - Stale tts (=\pnote= edited since the 17:26 =audioBuild=; it regenerates them): 12 frames, among
+    them =profession=, =polyBookLayers=, =allFlossDes= and both screencasts.
+  - Orphan: =audio/TheretwoParts.mp3=, a dangling link left from the =TheretwoParts= label bug
+    (=audioOrphans= lists it; delete it, do not commit it).
+  - Narration in progress (Mohsen's): the two screencasts' and =guidedTour='s =\pnote= narrate what
+    each recording shows; =guidedTour='s is unfinished (it stops at "Here they are:").
+  - Held out of git: all of =audio/rec-*= and the =<label>.mp3= links (until the audio git rule
+    below is settled); an untracked =mmUnite.sh= (copied 2026-12-01 from =marmeeEmacsConf22=, its
+    "This File" line still names it); build intermediates (=*.vrb=, =*.aux=, =comment.cut=,
+    =.auctex-auto/=: =fullClean= removes them).
+  - Videos: =video/derived-<label>.mp4= are still the 5 s placeholders for =greetings=,
+    =emacsVscodeScreencast=, =vscodeClaudeScreencast= and =guidedTour=.
 
 * Architecture
   - Sources: =presentationEnFa.ttytex= (Beamer and Reveal), =presArtEnFa.ttytex= (the slides as an
     article), both inputting =bodyPresArtEnFa.tex=, where every frame and its =\pnote= live.
     =articleEnFa.ttytex= is untouched. =figures/= holds copies (not links) of the aiActivity,
-    vscode-claude and EmacsConf25 figures; pdfs cropped (=pdfcrop --margins 4=).
+    vscode-claude and EmacsConf25 figures; pdfs cropped (=pdfcrop --margins 4=). The Stage 3 body is
+    kept as =stage3-bodyPresArtEnFa.tex=.
   - The Beamer title is hand-edited in =presentationEnFa.ttytex= (=\title=, in the
     =BEGINNOT= common-packages-style-settings region); presArt's title page is a dblock from
     =LCNT-INFO/mainTitle=, =subTitle= (both set; presArt not rebuilt since).
-  - The parts, in order: AI and the Software Engineering Profession; AI and Emacs; Absorbing VS Code
-    Claude Into Emacs (=layeredApproach= first, full frame, then sections "B --- Blee + VS Code
-    Claude" and "A --- VS Code Only", after the columns of =figures/blee-aiActivity-layers=, from
+  - The parts, in order: AI and the Software Engineering Profession; AI and Emacs (with
+    =aiWorkflowFrameworks=, prior and similar art); Absorbing VS Code Claude Into Emacs
+    (=layeredApproach= first, full frame, then sections "B --- Blee + VS Code Claude" and "A --- VS Code
+    Only", after the columns of =figures/blee-aiActivity-layers=, from
     =blee/vscode-claude/images/LibreOffice/=); bisos.aiActivity Overview; Emacs to VS Code Claude
     Interface (column C, ending with =guidedTour=); Getting bisos.aiActivity as an Integral Part of
-    ByStar, BISOS and Blee (EmacsConf25's slides, not its videos); Making It Your Own. =thanks= has no
-    section, so it is in no part's table of contents.
-  - Frame forms: mostly =frame/derivedImage= (Reveal shows the Beamer image). =twoParts= is an
-    image-then-HTML pair (=twoPartsInsert=, =insertDerivedImage=, then =twoParts=,
-    =frame:begin/plain=), so its five URLs are clickable in Reveal; the insert leaves a placeholder
-    page in the PDF, as in EmacsConf25.
+    ByStar, BISOS and Blee (40 the book, 41 obtaining it, 42 =twoVolumesConcepts= Volume II only, 43
+    BISOS Genesis; EmacsConf25's slides, not its videos); Making It Your Own. =thanks= has no section,
+    so it is in no part's table of contents.
+  - Frame forms: mostly =frame/derivedImage= (Reveal shows the Beamer image); slides 2, 15, 17, 38
+    (=greetings=, =emacsVscodeScreencast=, =vscodeClaudeScreencast=, =guidedTour=) are
+    =frame/derivedVideo=. =twoParts= is an image-then-HTML pair (=twoPartsInsert=,
+    =insertDerivedImage=, then =twoParts=, =frame:begin/plain=), so its five URLs are clickable in
+    Reveal; the insert leaves a placeholder page in the PDF, as in EmacsConf25.
   - Build, from Claude's shell: the dblock pass through Mohsen's Blee,
     =bx-dblock -p emacsSocket=<socket> -i dblockUpdateFiles <file>= (with the =/de/sys/lcnt/...= path
     the file uses), then =lcntProc.sh -i beamerDerivedFullBuild= with =G_emacsServerPid= exported, so
     the build's own bx-dblock calls (the ttytex, the Reveal html) reach that Blee.
+    =lcntProc.sh -i audioBuild= alone for the narration loop (no PDF).
   - =LCNT-INFO/Builds/enabledList=: presPdf, pres-reveal, presArt-8.5x11, presArt-html.
   - Reveal shows each frame as =disposition.gened/<label>/slide-1.png=, made from the PDF by
     =beamerDerivedFullBuild=; =revealJsBase/= links =disposition.gened=, =audio= and =video= from here. Build
     outputs are in =.gitignore=; =Release/= is kept, as in EmacsConf25.
   - =audio/=: =audioProc.spcs= (seed =lcntAudio-seed.cs=, bisos.lcnt), =ttsLexicon= (still empty),
     =.gitignore=. The frames are those of =disposition.gened=, the narration their =\pnote=.
-    =rec-<label>.mp3= (the original recording; none yet) and =tts-<label>.*=; =<label>.mp3= / =.length=
-    (a file parameter) link to one of them, which Reveal plays; =<label>.narr= and =narrations.txt= for a
-    tele-prompter. =beamerDerivedFullBuild= runs =audioBuild= (WorkPlan 4.3).
+    =rec-<label>.mp3= (the original recording, Audacity export) with =rec-<label>.textHash=, and
+    =tts-<label>.*=; =<label>.mp3= / =.length= (a file parameter) link to one of them, which Reveal
+    plays; =<label>.narr= and =narrations.txt= for a tele-prompter. =audioBuild= (run by
+    =beamerDerivedFullBuild=) selects a new or replaced recording (WorkPlan 4.3).
+  - =video/=: =derived-<label>.mp4= per =derivedVideo= frame (Reveal plays it in place of the frame, its
+    sound instead of the voice-over; the PDF keeps the frame), a =<label>.txt= beside each (what it is
+    to show, and the frame's narration); =video/.gitignore= keeps =*.mp4= out of git.
 
 * What Works
-  - The full build (=beamerDerivedFullBuild=): 45 pages, 45 frame images, 45 Reveal sections, each with
-    its image and =audio/<label>.mp3=; every referenced file exists except =audio/titlePage.mp3= (the
-    title page has an empty =\pnote=). The only build errors are BibTeX's missing =plpcUrl.bib=.
+  - The full build (=beamerDerivedFullBuild=): 48 pages, a frame image each, 48 Reveal sections with
+    their image and audio; =audio/titlePage.mp3= is the one missing file (empty =\pnote=). The only
+    build errors are BibTeX's missing =plpcUrl.bib=.
   - The dblock pass through Blee changes only org lines of Claude's generated frames, part and
     section dblocks, the insert pair included.
-  - TTS for all frames (=ttsClean= then =ttsGenerate= at the start of Stage 4; changed frames since).
-  - Since 4.3 (2026-11-30) the build makes the audio too: =audioBuild: ok frames=45 rec=0 tts=44 none=1=;
-    Mohsen has listened to the TTS on a box with sound.
+  - Real recordings through =audioBuild=: selected per frame, staleness reported when a =\pnote= changes
+    after recording, placeholders recognized, recordings longer than the TTS shown side by side.
+    Mohsen has listened to the deck on a box with sound.
 
 * What Is Untested
-  - No real recording yet; recordings, staleness and =recImport= tested with synthetic files only.
   - presArtEnFa.ttytex and the presArt builds since Stage 3.
-  - A full release: it now copies what plays into the released =audio/= (tested alone, not in a
-    release); its =disposition.gened= and =figures= are still links that do not resolve from =Release/=.
+  - A full release: it copies what plays into the released =audio/= (tested alone, not in a release);
+    its =disposition.gened=, =figures= and =video= are still links that do not resolve from =Release/=.
+  - The Reveal deck end to end with real videos (none recorded yet).
   - Open: the templates URL (=bxexamples= in the abstract, =bxObjects= in the slides); the date
-    placeholder "December 2026"; the observations content; the illegible figures (startupWorkflow,
-    usageWorkflow, ecosystemSkills); the Warsaw headline clutter and the red-on-blue footer; the
-    part slides' placeholder narrations; the schedule still has the old title (tell the organizers: now "Team-Oriented AI-Activity:
-    Beyond the Chatbot" / "Towards Convivial AI Workflow Frameworks", WorkPlan 4.2).
+    placeholder "December 2026"; the illegible figures (startupWorkflow, usageWorkflow,
+    ecosystemSkills); the Warsaw headline clutter and the red-on-blue footer; =ttsLexicon= (needed for
+    27--33, which stay synthetic); the purpose of =mmUnite.sh= here (the old model; =audioProc.spcs=
+    replaced it, WorkPlan 4.3); the schedule still has the old title (tell the organizers: now
+    "Team-Oriented AI-Activity: Beyond the Chatbot" / "Towards Convivial AI Workflow Frameworks",
+    WorkPlan 4.2).
 
 * Key Design Decisions
-  - Mohsen: 20 to 35 minutes (his speech is slower than the TTS, and more material is coming);
-    English only, with the name in Farsi; EmacsConf25's style and tuned =.ttytex= files.
+  - Mohsen: 20 to 35 minutes; English only, with the name in Farsi; EmacsConf25's style and tuned
+    =.ttytex= files.
   - Stage 4 outline (WorkPlan Stage 4) by Mohsen; where a slide there is narration-shaped, his text is
     the =\pnote= and the slide gets condensed text. "New Part" means a =\part= dblock plus a
     part-opening =\tableofcontents= frame, as in EmacsConf25.
   - The layers figure is the map of the VS Code part: B, then A; C is the rest of the talk; each slide
     refers back by a text line (no highlighted variants of the =.odg=).
+  - Not Emacs-centric: org-mode + Git + Linux is the foundation, Emacs its richest home, VS Code alone
+    usable. The category is "AI workflow frameworks" (not "AI Activity Frameworks"); the fourth
+    principle is "Continual" (=fourCs=).
   - Two ways to get it, on =yourOwnTemplates= ("Get It, Then Make It Your Own"): DIY from the five
     components of =twoParts=, or adopting BISOS + Blee (BISOS Genesis, a work in progress).
+  - Voices: Mohsen's own for everything first-person (=aiDisclosure= included; a synthetic voice saying
+    "he has reviewed every word" was weighed and dropped); slides 27--33 (the mechanics) stay synthetic,
+    handed off at the end of 26, "I'm back" at 34.
   - The full narration is the =\pnote= of each frame. TTS (Piper, a public-domain voice) is the
-    scaffold; Mohsen's recordings replace it frame by frame by relinking, without a rebuild.
+    scaffold; recordings replace it frame by frame by relinking, without a rebuild. Recordings are mp3
+    (no =.wav=), constant 192 kbps, 48 kHz, mono.
   - =disposition.gened/= is not in git (=fullClean ForGit= deletes it; rerun =beamerDerivedFullBuild=
-    after it, and after editing frames). Audio (4.3): the design keeps =rec-<label>.mp3=,
+    after it, and after editing frames). Audio git rule: the design keeps =rec-<label>.mp3=,
     =rec-<label>.textHash= and the =<label>.mp3= links in git, but the links were never committed (found
-    2026-12-02; untracked, all to tts, no recordings yet): open, with Mohsen's rethinking of the
-    =audio/.gitignore= rule: proposed in bisos-pip/lcnt AI-WorkPlan 4.17, on hold until recording here
-    shows whether keeping the links by hand is enough. The tts, lengths and =.narr= are made again by
-    =audioBuild=.
-  - =video/=: =derived-<label>.mp4= per =derivedVideo= frame (Reveal plays it in place of the frame, its
-    sound instead of the voice-over; the PDF keeps the frame), a =<label>.txt= beside each (what it is to
-    show, and the frame's narration). =video/.gitignore= keeps =*.mp4= out of git. A release copies
-    =revealJsBase/video= as a link: it carries no video yet (as audio before =vis_releaseAudioResolve=).
+    2026-12-02): open, with Mohsen's rethinking of the =audio/.gitignore= rule, proposed in
+    bisos-pip/lcnt AI-WorkPlan 4.17, on hold until recording here shows whether keeping the links by
+    hand is enough. Now that recordings exist, this is to be settled before they are committed.
+  - A =:short-title= on a section was tried and reverted: HeVeA prints it as text. Frame labels are
+    read by Reveal: an edit inside a dblock that changes one (=twoParts= -> =TheretwoParts=) breaks the
+    slide.
 
   Pointer outside the import chain: the figure-title fixes ("Homogeneous", "Heterogeneous",
   "aiTemplates-workFlow") are in =bisos-pip/aiActivity/py3/images/LibreOffice/=; this document's
-  =figures/= holds copies.
+  =figures/= holds copies. Audio tooling decisions: bisos-pip/lcnt AI-WorkPlan 4.15--4.17.
 
 # Local Variables:
 # eval: (setq-local toc-org-max-depth 4)
