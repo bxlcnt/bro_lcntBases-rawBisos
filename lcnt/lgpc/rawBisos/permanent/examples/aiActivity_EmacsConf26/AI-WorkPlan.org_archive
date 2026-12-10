@@ -1,0 +1,97 @@
+#    -*- mode: org -*-
+
+
+Archived entries from file /de/sys/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/AI-WorkPlan.org
+
+
+* DONE [#A] <<4.2>> New Slide: AI Usage Models: Prior Art and Similar Art :aiAndMe:
+CLOSED: [2026-12-02 Wed 22:19] SCHEDULED: <2026-11-30 Mon 02:04>
+:PROPERTIES:
+:ARCHIVE_TIME: 2026-12-02 Wed 22:19
+:ARCHIVE_FILE: /de/sys/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/AI-WorkPlan.org
+:ARCHIVE_OLPATH: Stage 4 TODOs  -- In Progress
+:ARCHIVE_CATEGORY: AI-WorkPlan
+:ARCHIVE_TODO: DONE
+:END:
+Goes between current slides 8 and 9.
+It mentions dev-agent-backlog, Claude Tasks, AWS Spec Driven Development with AI.
+Point to exisiting priorArts page at bisos-pip/aiActivity
+Re-visit the category label for "AI Usage Models" -- Perhaps "AI Usage Frameworks", or "AI Activity Frameworks" What else.
+The frame's title/subtitle could be "The Emerging World of: AI Activity Frameworks -- Prior Art and Similar Art"
+Mention dev-agent-backlog being org-mode based.
+Based on this label other exisiting slides need to be readjusted.
+On current slide 18, Also add Evolutionary. Ever improving.
+----- Results: ------
+2026-11-30 The new slide is in, and the slide 18 part (now slide 19) is done; see the last two items.
+- Decided with Mohsen: the category is *AI Workflow Frameworks* (not "AI Activity Frameworks", which
+  would name the field after bisos.aiActivity); one image frame, not an image-then-HTML pair; a fresh web
+  check first; dev-agent-backlog also on =threeDimensions=.
+- New section "AI Workflow Frameworks" and frame =aiWorkflowFrameworks= (=derivedImage=), slide 9, between
+  =threeDimensions= and =scopeOfAiActivity=: "The Emerging World of AI Workflow Frameworks" / "Prior and
+  Similar Art (as of November 2026)". A table Kind | Examples | Shared by a team?: Claude Code
+  distribution, memory banks, spec-driven development (GitHub Spec Kit, AWS Kiro, BMAD), org-mode agent
+  backlogs (dev-agent-backlog, Claude Code Tasks), rules sync and starter kits (AGENTS.md); bisos.aiActivity
+  "by design" in violet; a link to =PriorAndSimilarArt.org=. Its narration names dev-agent-backlog as the
+  one closest to Emacs and ends on the team column. TTS 63 s.
+- Readjusted: =threeDimensions= row 3 is "3. Workflow Frameworks" with "bisos.aiActivity,
+  dev-agent-backlog" and "VS Code Claude, Claude Code" (line breaks, the justified cells stretched badly);
+  its narration; =scopeOfAiActivity= "AI-Workflows" (slide and narration) to "AI workflow frameworks".
+- The web check (five searches) updated =bisos-pip/aiActivity/PriorAndSimilarArt.org= in place, as its
+  method says: Claude Code Tasks (v2.1.16, January 2026; shared by =CLAUDE_CODE_TASK_LIST_ID=), Spec Kit 1.0
+  (August 2026) to 1.4.x (November), Kiro's committed steering files and Memory (1.4, October 2026), a CVE
+  on steering-file trust, dev-agent-backlog as a Claude Code plugin with agent-neutral org templates, and
+  AGENTS.md as the cross-tool file. Third-party guides mostly.
+- The dblock pass over the body changed only its "This File" line (restored): the generated frame and
+  section are what the generator writes. =beamerDerivedFullBuild=: 46 pages, 46 frame images,
+  =audioBuild: ok frames=46=, 46 Reveal sections with audio.
+- Slide 8 revised with Mohsen (the single violet row made dev-agent-backlog look part of
+  bisos.aiActivity, and org-mode was missing): dimension 3 split as dimension 1 is, 3.1 dev-agent-backlog
+  ("Org-mode backlog and design docs for agents", Claude Code plugin, black) and 3.2 bisos.aiActivity
+  ("Team-oriented, transferable AI-Activities in org-mode", VS Code Claude, violet); explicit line breaks
+  in those cells; narration "in Emacs both are org-mode based".
+- Slide 19: the fourth principle *Continual* (Mohsen's choice, over Evolutionary and Cultivated): "never
+  finished: every session improves the activity itself --- its skills, templates and Work-Plan"; its
+  narration ends "A chat ends, and what it learned goes with it; an AI-Activity keeps getting better".
+  Label =threeCs= renamed =fourCs=; the title "bisos.aiActivity Principles" with the four words as its
+  subtitle (on one line the title wrapped). The orphaned =threeCs= tts removed (=audioOrphans --clean=tts=).
+  Rebuilt: 46 frames, =audioBuild: ok=; both slides looked at.
+- Not Emacs-centric (from the discussion of the new slide, decided with Mohsen):
+  - Title "Team-Oriented AI-Activity: Beyond the Chatbot" ("with Emacs" dropped; the same as the short
+    title), subtitle "Org-Mode Based: Richest in Emacs, Open to VS Code": =\title= / =\subtitle= of
+    =presentationEnFa.ttytex=, =LCNT-INFO/mainTitle=, =subTitle=, =shortTitle=; the dblock pass regenerated
+    the title headings and =presArtEnFa.ttytex='s title page (it still had the abstract's title).
+  - Slide 2 (=greetings=): "This talk: a way of doing that --- but not Emacs-centric", with "Its
+    foundation: org-mode + Git + Linux; Emacs is its richest home" and "Also usable from VS Code alone";
+    the conductor line now in the narration only; the narration adds the same.
+  - Rebuilt: 46 frames, =audioBuild: ok=; the title page and slide 2 looked at.
+  - Mohsen: tell the EmacsConf organizers the new title (the schedule has "Beyond the Chatbot:
+    Team-Oriented AI in Emacs").
+- AI disclosure and voices (decided with Mohsen; slide 2 becomes his video, so its bullets are spoken,
+  not shown):
+  - New slide 3, =aiDisclosure= (=derivedImage=, after =greetings=): "AI Disclosure" / "This Talk Is
+    Itself an AI-Activity": Claude through VS Code Claude; slides, figures and some narration, "a few
+    slides are narrated by a synthetic voice, announced when it happens"; this talk's own Work-Plan,
+    status and skills in Git, linked
+    (=github.com/bxlcnt/bro_lcntBases-rawBisos/.../aiActivity_EmacsConf26/AI-WorkPlan.org=); the conductor
+    line with "Every decision is mine, and every word is reviewed". Narrated in Mohsen's own voice, first
+    person (a synthetic voice saying "he has reviewed every word" was weighed and dropped). Set in
+    =\small=.
+  - Slide 2's narration no longer has the disclosure and the conductor line.
+  - Slides 27 to 33 (=homogeneousActivity= ... =ecosystemSkills=, the mechanics, no first person in their
+    narration) keep the synthetic voice: slide 26 (=modelTerminology=) ends with the hand-off, slide 34
+    (=part_emacsVscodeClaudeInterface=) begins "I'm back." Before recording: listen to 27--33 and fill
+    =audio/ttsLexicon= (bisos.aiActivity, /bx- commands, AI-WorkPlan, VS Code).
+  - Rebuilt: 47 frames, =audioBuild: ok=; slide 3 looked at.
+- Subtitle revisited (2026-12-02, decided with Mohsen): "Towards Convivial AI Workflow Frameworks"
+  replaces "Org-Mode Based: Richest in Emacs, Open to VS Code". It says what an AI-Activity is (an AI
+  workflow framework, the third category of the =aiWorkflowFrameworks= slide), and foreshadows the first
+  principle of =fourCs=. Org-mode and Emacs stay on slide 2 (and belong in the abstract's first sentence).
+  - =\subtitle= of =presentationEnFa.ttytex=, =LCNT-INFO/subTitle=; the dblock pass regenerated
+    =presArtEnFa.ttytex='s title page.
+  - The gloss, early: slide 2 (=greetings=) "This talk: a convivial AI workflow framework --- not
+    Emacs-centric", first sub-item "Convivial, in Illich's sense: a tool shaped by its user, not the
+    reverse"; its narration adds "and about moving towards convivial AI Workflow Frameworks. Convivial
+    in Ivan Illich's sense: a tool that is shaped by its user, not the reverse."
+  - Rebuilt; the title page and slide 2 looked at ("but" dropped so the line fits).
+  - Mohsen: the new title to the EmacsConf organizers (as above).
+

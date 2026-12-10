@@ -1,0 +1,2068 @@
+WEBVTT captioned by Mohsen Banan
+
+NOTE Introduction
+
+00:00.000 --> 00:00:07.339
+Greetings! Salaam! This is Mohsen Banan.
+
+00:07.340 --> 00:10.180
+I'm a software and internet engineer.
+
+00:10.320 --> 00:00:14.359
+Over the past 40 years or so, we have absorbed
+
+00:14.360 --> 00:00:17.479
+anything and everything into Emacs.
+
+00:17.480 --> 00:00:22.419
+Then came AI. The impact of AI on our profession,
+
+00:22.420 --> 00:00:26.739
+software engineering, cannot be overstated, and
+
+00:26.740 --> 00:00:30.559
+its future impact should not be underestimated.
+
+00:30.560 --> 00:00:35.079
+So, naturally, we're going to absorb AI into Emacs
+
+00:35.080 --> 00:00:38.419
+as well, and that absorption will have many
+
+00:38.420 --> 00:39.400
+dimensions.
+
+NOTE bisos.aiActivity and convivial AI workflow frameworks
+
+00:40.040 --> 00:00:43.499
+This presentation is about a particular AI
+
+00:43.500 --> 00:00:50.319
+workflow framework called bisos.aiActivity, and
+
+00:50.320 --> 00:00:54.059
+about moving towards convivial AI workflow
+
+00:54.060 --> 00:55.440
+frameworks.
+
+00:56.000 --> 00:01:00.459
+Convivial in Ivan Illich's sense, a tool that's
+
+01:00.460 --> 01:03.160
+shaped by its user, not the reverse.
+
+01:03.500 --> 00:01:07.479
+The emerging world of AI workflow frameworks is
+
+01:07.480 --> 00:01:11.799
+broader than just Emacs. The foundation of our
+
+01:11.800 --> 01:16.760
+bisos.aiActivity is org-mode, Git, and Linux.
+
+01:17.380 --> 00:01:21.419
+Emacs is where it's richest, but VS Code users,
+
+01:21.420 --> 01:24.380
+even without Emacs, can use it too.
+
+01:24.620 --> 00:01:28.579
+In these early days of AI, none of us can say that
+
+01:28.580 --> 00:01:32.319
+we have it figured out, but we can share ideas and
+
+01:32.320 --> 00:01:35.119
+shape collaborative directions, models, and
+
+01:35.120 --> 00:01:39.679
+software. So, here is what I have built with AI
+
+01:39.680 --> 01:43.140
+for team-oriented AI-Activities.
+
+NOTE AI disclosure
+
+01:44.340 --> 01:45.980
+An AI disclosure.
+
+01:46.420 --> 00:01:49.979
+Much of the BISOS activity software, which is the
+
+01:49.980 --> 00:01:54.359
+subject of this talk, was created with Emacs using
+
+01:54.360 --> 01:58.180
+AI Claude through VS Code Claude.
+
+01:58.460 --> 00:02:02.159
+So were these slides, the figures and some of the
+
+02:02.160 --> 00:02:06.039
+narration. A few slides are even narrated by a
+
+02:06.040 --> 00:02:09.219
+synthetic voice and I will say so when that
+
+02:09.220 --> 00:02:14.319
+happens. And this talk was itself made as an AI
+
+02:14.320 --> 00:02:19.979
+activity. It has its own Work-Plan, its own status
+
+02:19.980 --> 00:02:24.939
+file and and its skills, all in Git, the very
+
+02:24.940 --> 02:27.180
+model I'm about to present.
+
+02:27.700 --> 02:29.620
+The link is on the slide.
+
+02:30.200 --> 00:02:34.939
+With AI, now I think of myself as a conductor, and
+
+02:34.940 --> 00:02:38.639
+I think of agentic AI as the musicians of an
+
+02:38.640 --> 00:02:42.459
+orchestra. In that context, think of the AI
+
+02:42.460 --> 00:02:45.979
+activity workflow as the conductor's baton.
+
+02:45.980 --> 00:02:50.339
+I take full responsibility for what is being
+
+02:50.340 --> 00:02:54.699
+presented here. The design is mine, the decisions
+
+02:54.700 --> 00:02:58.259
+are mine, and I have reviewed every word.
+
+NOTE AI and the software engineering profession
+
+02:58.260 --> 00:03:02.919
+With the emergence of AI, our profession, software
+
+03:02.920 --> 03:06.400
+engineering, has fundamentally changed.
+
+03:06.560 --> 00:03:10.799
+We code less, and we design and specify more.
+
+03:10.800 --> 00:03:13.999
+more. We express what we want.
+
+03:14.000 --> 00:03:17.579
+When done right, AI can do the rest.
+
+03:17.580 --> 00:03:21.179
+In the context of software engineering, an
+
+03:21.180 --> 00:03:25.999
+oversimplification of what agentic AI is would be
+
+03:26.000 --> 03:29.120
+that of a natural language compiler.
+
+03:29.600 --> 00:03:33.419
+Software engineering evolved from machine code to
+
+03:33.420 --> 03:36.220
+assembler to high-level languages.
+
+03:36.640 --> 00:03:41.639
+Now, we state intent in natural language and AI
+
+03:41.640 --> 00:03:46.159
+produces the code. The arrows on the slide run the
+
+03:46.160 --> 00:03:49.659
+way a compiler works, the reverse of the history,
+
+03:49.660 --> 03:53.200
+from natural language down to machine.
+
+03:53.640 --> 00:03:58.679
+Our conventions for workflow, codified skills,
+
+03:58.680 --> 00:04:03.339
+plans and status, the context, have become the new
+
+04:03.340 --> 00:04:07.979
+source. It is that entirety plus the resulting
+
+04:07.980 --> 00:04:13.139
+artifacts that now deserve version control. The
+
+04:13.140 --> 00:04:17.199
+common workflows today are chatbot-oriented and
+
+04:17.200 --> 00:04:22.059
+individualistic. One person, one chat. The context
+
+04:22.060 --> 00:04:25.959
+lives in the session, perhaps preserved in a
+
+04:25.960 --> 00:04:31.779
+personal CLAUDE.md. But software engineering is
+
+04:31.780 --> 04:34.840
+inherently collaborative and cumulative.
+
+04:35.080 --> 04:40.060
+It is a team activity. We need shared conventions,
+
+04:40.120 --> 00:04:44.199
+plans, and status in the repository so that
+
+04:44.200 --> 00:04:47.719
+session and colleagues continue each other's work.
+
+NOTE The real problem: continuity across a discontinuity
+
+04:47.720 --> 00:04:51.119
+The real problem is continuity across the
+
+04:51.120 --> 04:55.320
+discontinuity. Claude does not remember yesterday.
+
+04:56.000 --> 00:04:59.959
+A colleague can read your code, but not how you
+
+04:59.960 --> 00:05:04.399
+collaborated with your AI to produce it. These are
+
+05:04.400 --> 05:05.800
+the same problem.
+
+05:06.420 --> 00:05:10.079
+With the chatbot, the session is the unit of work,
+
+05:10.080 --> 05:12.740
+and every session starts fresh.
+
+05:13.720 --> 00:05:17.919
+What is needed is the state: the conventions and
+
+05:17.920 --> 00:05:21.619
+the open TODOs in files that a fresh reader,
+
+05:21.620 --> 00:05:27.461
+human or AI, can pick up cold in your Org files,
+
+00:05:27.462 --> 00:05:29.541
+in your Git repository,
+
+00:05:29.542 --> 00:05:32.719
+owned by you and not by the vendor.
+
+NOTE AI and Emacs, a match made in heaven
+
+05:32.720 --> 00:05:36.579
+Clearly, we're going to bring agentic AI into
+
+05:36.580 --> 00:05:40.419
+Emacs. Let's take a look at where the Emacs AI
+
+05:40.420 --> 00:05:44.499
+landscape stands today and our scope for for
+
+05:44.500 --> 05:48.980
+layering bisos.aiActivity on top of that.
+
+05:49.150 --> 00:05:53.019
+From a certain perspective, AI and Emacs are a
+
+05:53.020 --> 05:54.520
+match made in heaven.
+
+05:55.160 --> 00:05:59.559
+Emacs is omni-moded. Over the years, people have
+
+05:59.560 --> 06:02.620
+added a mode for anything and everything.
+
+06:03.180 --> 00:06:06.919
+Emacs has the global minor mode paradigm for
+
+06:06.920 --> 06:10.520
+layering AI on top of all of those modes.
+
+06:10.680 --> 00:06:14.759
+That's the natural and instinctive model for AI
+
+06:14.760 --> 00:06:19.319
+under Emacs. Software development, LaTeX, GNU, Org
+
+06:19.320 --> 06:21.480
+mode, all consistently.
+
+06:22.120 --> 00:06:25.640
+Those who think only in the limited scope
+
+00:06:25.641 --> 00:06:28.659
+of VS Code don't know what they are missing.
+
+NOTE Three dimensions of AI in Emacs
+
+06:28.660 --> 00:06:32.479
+I think of integration of AI into Emacs in three
+
+06:32.480 --> 00:06:36.359
+dimensions. The first dimension is packages that
+
+06:36.360 --> 06:39.740
+expose AI as global minor modes.
+
+06:40.120 --> 00:06:43.739
+Some talk to existing listing LLMs through their
+
+06:43.740 --> 06:48.220
+API: gptel, aidermacs, and many more.
+
+06:48.720 --> 00:06:53.419
+Others drive an AI's own client in a terminal:
+
+06:53.420 --> 00:06:57.579
+claude-code.el and claude-code-ide.el.
+
+06:57.580 --> 00:07:02.559
+The second dimension is MCPs, ones that expose
+
+07:02.560 --> 00:07:07.599
+Emacs's editing capabilities to the AI, and
+
+07:07.600 --> 00:07:13.019
+ones that give AI access to the Lisp engine, such
+
+07:13.020 --> 07:17.920
+as claude-code-ide.el, which does both, and Monet.
+
+07:18.020 --> 07:22.280
+For my purposes, emacsclient has been enough.
+
+07:22.600 --> 00:07:27.619
+The third dimension is AI workflow frameworks, and
+
+07:27.620 --> 07:31.400
+in Emacs, both are Org-mode based.
+
+07:31.920 --> 00:07:36.919
+dev-agent-backlog keeps an Org-mode backlog and
+
+07:36.920 --> 00:07:39.376
+design documents for agents
+
+00:07:39.377 --> 00:07:42.020
+as a Claude Code plug-in.
+
+07:42.980 --> 07:47.460
+bisos.aiActivity is where this talk sits,
+
+07:47.720 --> 00:07:51.535
+team-oriented, transferable AI activities
+
+00:07:51.536 --> 00:07:56.627
+in Org mode. Its interface is VS Code Claude,
+
+00:07:56.628 --> 00:07:58.763
+and the workflow is layered
+
+00:07:58.764 --> 00:08:02.720
+so that it's also available outside of Emacs.
+
+NOTE The emerging world of AI workflow frameworks
+
+08:02.740 --> 08:07.060
+This third dimension, that of workflow frameworks,
+
+08:07.080 --> 00:08:12.199
+is not unique to Emacs. Indeed, a whole world of
+
+08:12.200 --> 00:08:15.499
+AI workflow frameworks has been emerging
+
+08:15.500 --> 00:08:18.979
+organically, and it is worth knowing where it
+
+08:18.980 --> 08:22.820
+stands as of November 2026.
+
+08:23.300 --> 00:08:26.539
+Claude Code distributes skills and commands
+
+08:26.540 --> 08:29.020
+through plugins and marketplaces.
+
+08:29.500 --> 00:08:35.619
+Memory banks in Cline and Roo Code keep a project
+
+08:35.620 --> 08:39.240
+state in files the agent reads.
+
+08:39.380 --> 00:08:44.899
+Spec-driven development with GitHub Spec Kit, AWS
+
+08:44.900 --> 00:08:50.199
+Kiro, and BMAD goes from specification to a plan
+
+08:50.200 --> 00:08:55.319
+and tasks. dev-agent-backlog keeps an org-mode
+
+08:55.320 --> 08:59.660
+backlog for agent. It's the one closest to Emacs.
+
+09:00.100 --> 00:09:04.319
+Claude Code's own tasks can be shared between
+
+09:04.320 --> 00:09:09.079
+sessions, and rules are synced across agents, with
+
+09:09.080 --> 09:13.080
+agents.md as the common file.
+
+09:13.600 --> 00:09:16.899
+Consider the last column. Most of these are
+
+09:16.900 --> 00:09:21.219
+individual, or shared only if someone commits them.
+
+09:21.220 --> 00:09:26.479
+bisos.aiActivity is team oriented by design.
+
+09:26.480 --> 00:09:31.465
+The full survey, with its sources, is in
+
+00:09:31.466 --> 00:09:35.219
+the bisos.aiActivity repository.
+
+NOTE Scope and context of bisos.aiActivity
+
+09:35.220 --> 00:09:40.039
+After having created the needed machinery to
+
+09:40.040 --> 00:09:44.279
+interact with LLM AIs, and after having created
+
+09:44.280 --> 00:09:48.000
+the needed MCPs for giving AI access to Emacs,
+
+00:09:48.001 --> 00:09:49.800
+we need to address the right framework
+
+00:09:49.801 --> 00:09:53.262
+for conducting AI-Activities
+
+00:09:53.263 --> 00:09:57.439
+through our existing rich Emacs and
+
+09:57.440 --> 09:59.260
+Linux paradigms.
+
+09:59.920 --> 00:10:03.319
+The existing common chatbot paradigm is simplistic
+
+10:03.320 --> 00:10:08.219
+and individualistic. In their paper, "What if AI
+
+10:08.220 --> 10:11.080
+systems weren't chatbots?"
+
+10:11.280 --> 00:10:15.039
+Ghosh and colleagues show how it is potentially
+
+10:15.040 --> 00:10:19.579
+harmful and can lead to de-skilling and
+
+10:19.580 --> 10:22.540
+homogenization of knowledge.
+
+10:23.000 --> 00:10:27.139
+The convivial Emacs environment has plenty of
+
+10:27.140 --> 00:10:31.099
+potential to go beyond the chatbot, but we need to
+
+10:31.100 --> 00:10:32.879
+shape those models properly.
+
+10:32.880 --> 00:10:36.367
+How do we go about building on our existing
+
+00:10:36.368 --> 00:10:41.167
+Org mode, Git, and Emacs user interfaces
+
+00:10:41.168 --> 00:10:42.733
+to create AI workflow frameworks
+
+00:10:42.734 --> 00:10:48.040
+that are team-oriented and transferable?
+
+10:48.580 --> 00:10:52.079
+How do we go about creating collections of
+
+10:52.080 --> 10:55.480
+shareable skills for our work plans?
+
+10:55.860 --> 00:10:59.919
+What are the models and terminology that we need
+
+10:59.920 --> 11:04.100
+to establish for Emacs-centered AI-Activities?
+
+11:04.640 --> 11:08.540
+These are the topics that this talk deals with.
+
+NOTE Absorbing VS Code Claude into Emacs
+
+11:08.580 --> 00:11:12.645
+In this very fast-moving AI environment,
+
+00:11:12.646 --> 00:11:16.068
+instead of recreating the foundations
+
+00:11:16.069 --> 00:11:17.779
+that already exist,
+
+11:17.780 --> 00:11:21.841
+I have chosen to bring them in, in full,
+
+00:11:21.842 --> 00:11:23.579
+as opposed to as components.
+
+11:23.580 --> 00:11:28.339
+So instead of using packages such as
+
+11:28.340 --> 00:11:32.639
+either aidermacs, gptel or claude-code.el, I'm
+
+11:32.640 --> 00:11:36.879
+choosing to absorb all of VS Code into Emacs first
+
+11:36.880 --> 11:41.300
+and then add VS Code Claude to it.
+
+11:41.640 --> 00:11:46.859
+And instead of using MCPs such as Monet, I'm
+
+11:46.860 --> 00:11:50.839
+letting Claude use emacsclient directly to get
+
+11:50.840 --> 11:52.840
+back into my Emacs.
+
+11:53.620 --> 00:11:57.411
+This approach of bringing in the entirety of
+
+00:11:57.412 --> 00:11:59.456
+VS Code Claude into Emacs
+
+00:11:59.457 --> 00:12:02.242
+has worked really well for me.
+
+00:12:02.243 --> 00:12:03.859
+Let's take a look.
+
+NOTE AI-Activity, VS Code and Emacs: the layers and their uses
+
+12:03.860 --> 12:06.640
+This is our layered approach.
+
+12:06.740 --> 00:12:12.179
+At the bottom, layer 0 are the templates, the
+
+12:12.180 --> 00:12:14.439
+workflow commands, and the digital ecosystem
+
+12:14.440 --> 00:12:19.639
+skills and activity templates, assembled into one
+
+12:19.640 --> 12:21.180
+template space.
+
+12:21.600 --> 00:12:26.979
+Layer 1 is bisos.aiActivity, the engine that
+
+12:26.980 --> 12:29.800
+installs them in a project.
+
+12:29.960 --> 12:35.800
+Layer 2 is VS Code with its Claude Code extension.
+
+12:36.480 --> 00:12:39.510
+Layer 3 and 4 pair Emacs
+
+00:12:39.511 --> 00:12:43.650
+with VS Code and VS Code Claude.
+
+00:12:43.651 --> 00:12:47.833
+Layer 5 adds the AI-Activity on top.
+
+00:12:47.834 --> 00:12:52.920
+The three columns are three ways of using it.
+
+12:53.840 --> 00:12:58.859
+We take column B first, Blee and VS Code Claude,
+
+12:58.860 --> 00:13:02.879
+then column A, VS Code alone.
+
+13:02.880 --> 00:13:08.519
+Column C, Blee and VS Code and AI-Activity,
+
+13:08.520 --> 00:13:11.899
+is the subject of the rest of this talk.
+
+13:11.900 --> 00:13:16.605
+In column B of our layers, this is layer 3,
+
+00:13:16.606 --> 00:13:18.460
+Emacs and VS Code.
+
+NOTE First, absorbing VS Code into Emacs
+
+13:19.320 --> 00:13:22.979
+Like it or not, Visual Studio Code has become the
+
+13:22.980 --> 00:13:27.099
+most widely used code editor, known for its large
+
+13:27.100 --> 00:13:30.259
+extension, marketplace, and cross-platform
+
+13:30.260 --> 13:31.480
+support. support.
+
+13:31.900 --> 00:13:34.060
+In team-oriented settings,
+
+00:13:34.061 --> 00:13:36.720
+we have to deal with VS Code.
+
+13:38.000 --> 00:13:41.159
+Unlike the likes of Lex Fridman who switched from
+
+13:41.160 --> 00:13:44.226
+Emacs to VS Code, we are going to
+
+00:13:44.227 --> 00:13:47.100
+absorb VS Code into Emacs.
+
+13:48.020 --> 00:13:51.700
+Even in VS Code, your Emacs muscle memory
+
+00:13:51.701 --> 00:13:53.140
+remains intact.
+
+13:53.580 --> 00:13:58.460
+There are even Org mode extensions for VS Code.
+
+NOTE Screencast: paired Emacs and VS Code
+
+13:58.680 --> 00:14:02.459
+In this screencast, I'm showing how we have paired
+
+14:02.460 --> 00:14:08.039
+Emacs and VS Code. On the screen, we have two
+
+14:08.040 --> 00:14:12.359
+GNOME windows. On the left is Emacs and on the
+
+14:12.360 --> 00:14:17.459
+right is VS Code. In the Emacs buffer, we have
+
+14:17.460 --> 14:20.760
+AI-WorkPlan.Org.
+
+14:21.300 --> 14:24.040
+We are inside of that buffer.
+
+14:24.460 --> 00:14:30.519
+And inside of the workflow driver,
+
+14:30.520 --> 00:14:37.119
+dblock. In there, I have a command for visiting
+
+14:37.120 --> 14:44.000
+that buffer in VS Code. So if I click on that, we
+
+14:44.780 --> 00:14:50.859
+will see that that buffer appears in VS Code for
+
+14:50.860 --> 14:54.120
+me, and I can work on it as I wish.
+
+14:55.740 --> 00:14:59.059
+Going back inside of VS Code
+
+00:14:59.060 --> 00:15:02.233
+to the CLAUDE.md file.
+
+00:15:02.234 --> 00:15:08.419
+Now here, I'll go to line 7 and hit
+
+15:08.420 --> 00:15:12.839
+`C-k C-e`, which is my key binding for
+
+15:12.840 --> 15:15.520
+going back to Emacs.
+
+15:16.260 --> 00:15:20.368
+I open that file while on that line number
+
+00:15:20.369 --> 00:15:22.500
+in an Emacs buffer.
+
+00:15:22.501 --> 00:15:26.720
+So you see Emacs and VS Code are paired.
+
+15:27.780 --> 00:15:31.700
+In column B, this is layer four,
+
+00:15:31.701 --> 00:15:35.067
+Emacs and VS Code Claude.
+
+NOTE Second, absorbing VS Code Claude into Emacs
+
+00:15:35.068 --> 00:15:40.019
+The general design of bisos.aiActivity is
+
+15:40.020 --> 00:15:43.579
+AI-provider-neutral, but the current
+
+15:43.580 --> 15:46.820
+implementation is directly tied to Claude.
+
+15:47.640 --> 00:15:51.199
+Anthropic provides a first-class plug-in
+
+00:15:51.200 --> 00:15:54.800
+for Claude in VS Code, so we use that.
+
+15:55.200 --> 00:15:59.339
+At that layer, we just absorb VS Code Claude
+
+15:59.340 --> 16:00.860
+into Emacs.
+
+16:01.640 --> 00:16:05.419
+This screencast shows Emacs and VS Code Claude
+
+16:05.420 --> 00:16:11.299
+used together. Again, Emacs is on the left, and
+
+16:11.300 --> 16:14.560
+Claude Code's prompt is on the right.
+
+16:15.700 --> 00:16:21.539
+So with the workflow driver dblock, I can send
+
+16:21.540 --> 00:16:25.799
+commands from Emacs to VS Code.
+
+16:25.800 --> 00:16:31.079
+But prior to that, let's do a setup check and see
+
+16:31.080 --> 00:16:35.279
+which plugins have been installed.
+
+16:35.280 --> 00:16:40.619
+Notice here, Anthropic Claude Code, notice Emacs
+
+16:40.620 --> 00:16:46.399
+key bindings, and notice a rudimentary org-mode.
+
+16:46.400 --> 00:16:53.179
+So next, let me send a status read from
+
+16:53.180 --> 00:17:01.619
+Emacs to VS Claude.
+
+00:17:01.620 --> 00:17:03.967
+You see it appearing on the command line
+
+00:17:03.968 --> 00:17:05.900
+and then executing.
+
+00:17:05.901 --> 00:17:09.933
+While that is happening, let me show you
+
+00:17:09.934 --> 00:17:16.300
+some of the AI-Activity command-line features.
+
+17:16.380 --> 00:17:21.839
+So I just ran vscode.cs, and these are some of the
+
+17:21.840 --> 00:17:24.739
+commands available at command line.
+
+17:24.740 --> 00:17:31.299
+I'm going to run also, just to have a taste of
+
+00:17:31.300 --> 17:36.220
+what commands are available in vscodeClaude.cs...
+
+17:36.560 --> 00:17:42.239
+Now, going back to the results,
+
+17:42.240 --> 00:17:48.387
+Claude has read the status of where we stand,
+
+00:17:48.388 --> 00:17:53.065
+and is telling us that on stage 4,
+
+00:17:53.066 --> 00:17:58.239
+some of the to-do's are still pending.
+
+17:58.240 --> 00:18:03.079
+Let's go, let's focus on 4.2.
+
+18:03.080 --> 00:18:09.619
+I'm going to go to
+
+00:18:09.620 --> 00:18:16.200
+stage 4 to-dos and look at 4.2.
+
+18:17.260 --> 00:18:24.079
+There we had a to-do for a new slide for
+
+18:24.080 --> 18:27.680
+prior art and similar art.
+
+18:27.940 --> 00:18:30.899
+I'm reading what happened and it looks like
+
+18:30.900 --> 18:36.120
+it's already done. Let me mark it as done.
+
+18:39.740 --> 00:18:42.669
+It closed it, it dated it.
+
+18:42.670 --> 00:18:46.359
+and also let me archive it.
+
+18:46.360 --> 00:18:51.939
+4.2 is gone now.
+
+00:18:51.940 --> 00:18:55.209
+Did you see how we can use
+
+18:55.210 --> 00:19:01.766
+our common Org mode workflow
+
+00:19:01.767 --> 00:19:05.309
+and AI will next be following it?
+
+19:05.310 --> 19:07.090
+It will know that it was
+
+19:08.290 --> 19:10.950
+closed and archived.
+
+NOTE Using AI-Activity in VS Code without Emacs
+
+19:14.000 --> 19:18.220
+Column A of our layers is VS Code only.
+
+19:18.440 --> 00:19:23.003
+The primary foundation of bisos.aiActivity
+
+00:19:23.004 --> 00:19:26.759
+is Org mode, not Emacs.
+
+00:19:26.760 --> 00:19:28.899
+A limited version of Org mode
+
+00:19:28.900 --> 00:19:31.267
+is available in VS Code,
+
+00:19:31.268 --> 00:19:35.067
+and AI is fully aware of Org mode.
+
+00:19:35.068 --> 00:19:37.133
+So even though it's not
+
+00:19:37.134 --> 00:19:39.933
+as rich as the Emacs experience,
+
+00:19:39.934 --> 00:19:43.139
+bisos.aiActivity is immediately
+
+19:43.140 --> 19:47.080
+applicable to pure VS Code users.
+
+NOTE bisos.aiActivity overview
+
+19:47.720 --> 00:19:53.119
+Now, an overview of bisos.aiActivity, its
+
+19:53.120 --> 00:19:57.799
+principles, its files, its parts, and its model
+
+19:57.800 --> 19:59.120
+and terminology.
+
+19:59.680 --> 00:20:04.499
+The move beyond the chatbot is toward AI as a tool
+
+20:04.500 --> 00:20:08.167
+that is convivial: shaped by its user
+
+00:20:08.168 --> 00:20:10.533
+and not the reverse.
+
+00:20:10.534 --> 00:20:13.267
+Collaborative: many sessions
+
+00:20:13.268 --> 00:20:16.733
+and many colleagues towards shared goals.
+
+00:20:16.734 --> 00:20:19.500
+Cumulative: each participant
+
+00:20:19.501 --> 00:20:22.859
+profiting from others AI interactions.
+
+20:22.860 --> 00:20:28.259
+And continual: an AI-Activity is never finished.
+
+20:28.260 --> 00:20:33.839
+Every session improves the the activity itself,
+
+20:33.840 --> 20:37.660
+its skills, its templates, and its Work-Plan.
+
+20:37.980 --> 00:20:42.099
+A chat ends and what is learned goes with it.
+
+20:42.100 --> 20:45.660
+An AI-Activity keeps getting better.
+
+20:46.500 --> 00:20:49.719
+First, we start with a well-established proven
+
+20:49.720 --> 20:53.560
+foundation that supports our activities,
+
+20:54.020 --> 00:20:57.579
+Linux, Git, Org mode, and optionally Emacs,
+
+20:57.580 --> 00:21:02.599
+and then shape AI usage within it.
+
+NOTE What is an AI-Activity?
+
+21:02.600 --> 00:21:06.939
+An AI-Activity is kind of work that a human and an
+
+21:06.940 --> 00:21:11.439
+AI do together, written down so that every session
+
+21:11.440 --> 21:14.960
+starts already knowing how the work is done.
+
+21:15.380 --> 21:20.040
+CLAUDE.md is the entry point and imports the rest.
+
+21:20.680 --> 00:21:24.499
+AI-WORKFLOW.org is the workflow, the same for
+
+21:24.500 --> 21:26.260
+every AI-Activity.
+
+21:27.280 --> 00:21:31.139
+AI-Activity.org describes this kind of work and
+
+21:31.140 --> 21:32.380
+its conventions.
+
+21:33.060 --> 00:21:35.190
+Those two are shared,
+
+00:21:35.191 --> 00:21:39.279
+symlinked from the templates.
+
+00:21:39.280 --> 00:21:43.219
+AI-DevStatus.org says where the work stands, the
+
+21:43.220 --> 00:21:46.579
+handoff to the next session or colleague.
+
+00:21:46.580 --> 00:21:51.839
+AI-WorkPlan.Org holds this effort, the stages and
+
+21:51.840 --> 21:55.520
+the to-dos. Those are the project's own.
+
+21:56.380 --> 00:21:58.367
+Refine the kind once
+
+00:21:58.368 --> 00:22:00.500
+and every project of that kind
+
+00:22:00.501 --> 00:22:03.459
+sees it at its next session.
+
+NOTE Org mode, deliberately, not Markdown
+
+22:03.460 --> 00:22:07.367
+The model rests on Org mode, deliberately,
+
+00:22:07.368 --> 00:22:11.533
+not Markdown. Real TODO state machines,
+
+00:22:11.534 --> 00:22:16.033
+scheduling, cross-referencing, anchors,
+
+00:22:16.034 --> 00:22:19.333
+archiving, and dynamic blocks.
+
+00:22:19.334 --> 22:23.400
+Markdown can only approximate these by convention.
+
+22:23.920 --> 22:28.680
+The commitment is to Org mode as a file format.
+
+22:28.860 --> 00:22:31.067
+Emacs is not required,
+
+00:22:31.068 --> 00:22:33.500
+but for those of us in Emacs,
+
+00:22:33.501 --> 00:22:35.940
+we can build directly on it.
+
+NOTE Two parts: a thin engine and the templates, and the Emacs interface
+
+22:36.000 --> 00:22:40.720
+AI-Activity has two parts and an Emacs interface:
+
+22:41.200 --> 00:22:45.939
+A thin execution engine, engine, a PYPI package
+
+22:45.940 --> 00:22:50.759
+you installed with pipx, and a set of templates,
+
+22:50.760 --> 22:53.500
+which is where compounding value lives.
+
+22:53.540 --> 00:22:56.659
+The workflow templates and the digital ecosystem
+
+22:56.660 --> 23:00.880
+templates assembled into one template space.
+
+23:01.400 --> 00:23:04.667
+The Emacs interface is a pair,
+
+00:23:04.668 --> 00:23:10.733
+BISOS pip, VS Code Claude, and the Blee side:
+
+00:23:10.734 --> 00:23:15.279
+an Emacs package, Blee VS Code Claude.
+
+23:15.280 --> 00:23:17.700
+And here are the same links
+
+00:23:17.701 --> 00:23:19.920
+as a native Reveal slide.
+
+NOTE Takeaways
+
+23:20.760 --> 00:23:24.159
+Many in the audience will likely not install this
+
+23:24.160 --> 23:26.800
+software and not use it as is.
+
+23:27.260 --> 00:23:30.359
+For that segment of the audience, the key
+
+23:30.360 --> 00:23:34.179
+takeaways from this software and this presentation
+
+23:34.180 --> 00:23:39.559
+are likely twofold. First, that integrating all of
+
+23:39.560 --> 23:43.280
+VS Code Claude with Emacs is practical.
+
+23:44.060 --> 00:23:47.167
+And second, that the emerging world
+
+00:23:47.168 --> 00:23:49.767
+of AI workflow frameworks
+
+00:23:49.768 --> 00:23:52.400
+needs to be properly shaped,
+
+00:23:52.401 --> 00:23:56.133
+and this model of bisos.aiActivity
+
+00:23:56.134 --> 00:23:58.440
+is a step in that direction.
+
+NOTE Installing and trying it
+
+23:59.280 --> 00:24:03.000
+For those of you who wish to install it and try it,
+
+00:24:03.001 --> 00:24:05.040
+I'm providing two options.
+
+24:05.600 --> 00:24:09.219
+One: a la carte, do it yourself.
+
+24:09.220 --> 00:24:12.985
+You can reproduce all of what you are seeing
+
+00:24:12.986 --> 00:24:14.680
+from these components.
+
+24:15.520 --> 00:24:20.011
+The five repos above are well-documented,
+
+00:24:20.012 --> 00:24:23.437
+and you can start by following the instructions
+
+00:24:23.438 --> 00:24:28.859
+at bisos.aiActivity. The two Python packages,
+
+24:28.860 --> 00:24:33.780
+bisos.aiActivity and bisos.vscodeClaude,
+
+00:24:33.781 --> 00:24:37.000
+are also available on PYPI.
+
+NOTE All-in-one
+
+24:38.540 --> 00:24:44.599
+Two, all-in-one. These are all integrated in BISOS
+
+24:44.600 --> 24:47.540
+and Blee, and that's a better way.
+
+24:48.040 --> 00:24:51.399
+Instructions for the BISOS and Blee approach are
+
+24:51.400 --> 24:52.980
+provided later.
+
+NOTE Structure at a glance
+
+24:53.180 --> 24:56.480
+This is the whole structure in one picture.
+
+24:56.720 --> 00:25:01.499
+The templates at the top, the engine, the files it
+
+25:01.500 --> 00:25:05.119
+installs in a project, and Claude Code at
+
+25:05.120 --> 25:08.120
+the bottom, reading them at startup.
+
+25:09.180 --> 25:12.900
+Yellow nodes are symlinks to the templates.
+
+25:13.300 --> 00:25:16.119
+Pink nodes are per-project copies.
+
+NOTE Model and terminology
+
+25:16.120 --> 00:25:19.205
+A few terms: a session is anchored
+
+00:25:19.206 --> 00:25:20.799
+at its session root,
+
+00:25:20.800 --> 00:25:22.849
+which decides the tooling,
+
+00:25:22.850 --> 00:25:24.502
+the workflow commands,
+
+00:25:24.503 --> 00:25:27.159
+and the digital ecosystem's templates
+
+25:27.160 --> 25:32.360
+and skills. The AI-Activity decides the content.
+
+25:33.460 --> 00:25:37.496
+A session may reach other AI-Activities
+
+00:25:37.497 --> 00:25:41.100
+with `/bx-activity-reach`.
+
+25:41.720 --> 00:25:45.102
+Native ones are within the session root,
+
+00:25:45.103 --> 00:25:47.686
+foreign ones are outside it.
+
+00:25:47.687 --> 00:25:50.179
+Hierarchical ones are nested
+
+25:50.180 --> 00:25:52.391
+within the same repo,
+
+00:25:52.392 --> 00:25:57.059
+lateral ones span independent repos.
+
+00:25:57.060 --> 00:25:59.199
+Homogeneous ones share the same
+
+25:59.200 --> 00:26:01.657
+digital ecosystem template.
+
+00:26:01.658 --> 00:26:04.700
+Heterogeneous ones do not.
+
+00:26:04.701 --> 00:26:08.300
+In fact, this presentation is worked on
+
+00:26:08.301 --> 00:26:11.567
+from a session rooted in a python package
+
+00:26:11.568 --> 00:26:16.533
+reaching it as a foreign AI-Activity.
+
+00:26:16.534 --> 00:26:19.567
+The next few slides are mechanics.
+
+00:26:19.568 --> 00:26:21.859
+I'll handle their narration to the
+
+26:21.860 --> 00:26:24.267
+synthetic voice I mentioned,
+
+00:26:24.268 --> 00:26:26.079
+and take it back when
+
+26:26.080 --> 26:28.980
+we get to Emacs and VS Code.
+
+NOTE Homogeneous AI-Activities (start of LLM narration)
+
+26:29.100 --> 00:26:31.819
+Projects are decomposed with a hierarchical.
+
+26:31.820 --> 00:26:32.600
+Tree and siblings model initiate installs,
+
+00:26:32.601 --> 00:26:38.278
+an AI activity route. Initiate sub-installs,
+
+00:26:38.279 --> 00:26:40.113
+a slim sub inside it.
+
+00:26:40.114 --> 00:26:42.866
+A base repo and its sub-projects
+
+00:26:42.867 --> 00:26:44.391
+each carry their own plan
+
+00:26:44.392 --> 00:26:46.740
+while inheriting shared conventions.
+
+26:47.200 --> 00:26:49.233
+A sub-project may draw on
+
+00:26:49.234 --> 00:26:51.167
+a different template's tree from its root,
+
+00:26:51.168 --> 00:26:54.033
+for example, an organization's own tree
+
+00:26:54.034 --> 00:26:57.033
+at the root, with a sub from the BISOS tree.
+
+00:26:57.034 --> 00:27:00.167
+The sub then brings all of its tree skills.
+
+00:27:00.168 --> 27:03.860
+This is how an AI-Activity setup comes into being.
+
+27:04.000 --> 00:27:06.819
+Discover the activities, install from the shared
+
+27:06.820 --> 00:27:09.399
+templates into the repository, inspect and trim
+
+27:09.400 --> 00:27:13.039
+the startup context, use it, and maintain it.
+
+NOTE A session, command by command
+
+27:13.040 --> 00:27:14.567
+And this is a session.
+
+00:27:14.568 --> 00:27:16.667
+Confirm the context at the start,
+
+00:27:16.668 --> 00:27:18.433
+a work loop per to-do,
+
+00:27:18.434 --> 00:27:19.933
+and housekeeping at the end.
+
+00:27:19.934 --> 00:27:23.280
+The colors show what each command reads and writes.
+
+NOTE The /bx- commands are the workflow
+
+27:23.520 --> 00:27:25.719
+The slash commands are the workflow.
+
+27:25.720 --> 00:27:29.079
+One set, the same for every activity, session,
+
+27:29.080 --> 00:27:32.019
+activity, work, record, git, and a cross-project
+
+27:32.020 --> 00:27:35.339
+ledger of findings. The human does all commits.
+
+27:35.340 --> 27:37.540
+The AI writes the message.
+
+27:37.560 --> 00:27:40.979
+A template's base is assembled from two inputs.
+
+27:40.980 --> 00:27:43.767
+The workflow, the same for everyone,
+
+00:27:43.768 --> 00:27:47.000
+and an ecosystem's own skills and activities.
+
+27:47.330 --> 00:27:51.019
+Ours are those of ByStar, BISOS, and Blee.
+
+27:51.020 --> 00:27:54.859
+These are the BISOS, Blee, and ByStar skills,
+
+27:54.860 --> 00:27:58.959
+grouped by area. Each one is a procedure that an
+
+27:58.960 --> 00:28:01.639
+AI loads when a task matches it.
+
+28:01.640 --> 00:28:04.859
+Every lesson learned in one project becomes a line
+
+28:04.860 --> 28:07.520
+in a skill for the next project.
+
+NOTE Emacs to VS Code Claude interface (back to Mohsen narrating)
+
+28:07.960 --> 00:28:12.639
+I'm back. Next, details of the interface between
+
+28:12.640 --> 00:28:14.579
+Emacs and VS Code Claude.
+
+28:14.580 --> 00:28:20.739
+We now return to column C of our layers: Blee with
+
+28:20.740 --> 28:24.060
+VS Code, Claude, and AI-Activity.
+
+28:24.740 --> 00:28:28.236
+In my own use, one Emacs partners with
+
+00:28:28.237 --> 00:28:30.360
+one VS Code instance.
+
+28:30.920 --> 00:28:32.690
+A VS Code Windows folder
+
+00:28:32.691 --> 00:28:35.670
+is the root of its Claude sessions,
+
+00:28:35.671 --> 00:28:40.000
+and each session holds a hierarchy of AI activities.
+
+28:40.600 --> 00:28:44.239
+The Emacs side is optional.
+
+NOTE The channels between Blee and VS Code Claude
+
+00:28:44.240 --> 00:28:48.619
+Again, referring to the layering slide, column C,
+
+28:48.620 --> 28:52.840
+Emacs sends prompts into a session.
+
+28:53.080 --> 00:28:58.224
+Results come back by file or by an emacsclient call
+
+00:28:58.225 --> 00:29:02.279
+into that Emacs when the prompt names it.
+
+29:02.280 --> 00:29:05.439
+Here is how Claude and Magit work together.
+
+29:05.440 --> 00:29:11.959
+In the work cycle, `/bx-todo-do` works on a
+
+29:11.960 --> 29:14.500
+to-do of the Work-Plan.
+
+29:14.900 --> 00:29:21.099
+`/bx-git-commit-msg` writes the commit message of
+
+29:21.100 --> 29:22.580
+what is staged.
+
+29:22.980 --> 00:29:28.799
+And `/bx-ai-outputs` records findings that matter
+
+29:28.800 --> 00:29:34.899
+beyond this project. closing a session slash bx
+
+29:34.900 --> 00:29:40.219
+session verify checks that everything is recorded
+
+00:29:40.220 --> 00:29:45.239
+`/bx-skills-improve` proposes improvements
+
+29:45.240 --> 00:29:49.453
+to the skills from what was learned.
+
+00:29:49.454 --> 00:29:55.839
+`/bx-git-commit-walk` opens each repo's Magit status
+
+29:55.840 --> 00:29:59.849
+in turn with its message ready,
+
+00:29:59.850 --> 00:30:03.700
+and `/bx-git-pull-list-add` records
+
+00:30:03.701 --> 00:30:07.440
+what other machines need to pull.
+
+30:08.160 --> 30:12.120
+Claude writes the message you commit in Magit.
+
+30:13.900 --> 00:30:17.679
+Column C of our layers in action.
+
+NOTE Guided tour
+
+30:17.680 --> 00:30:21.439
+Here is a guided tour of an AI-Activity
+
+00:30:21.440 --> 00:30:23.180
+in Emacs and VS Code.
+
+30:24.060 --> 00:30:29.519
+Let me first issue a session report to Claude
+
+00:30:29.520 --> 00:30:33.860
+to tell us what this session is about.
+
+30:40.840 --> 00:30:44.733
+While Claude is doing that, let me show you
+
+00:30:44.734 --> 00:30:51.319
+more of the Emacs user interface aspects of AI-Activity.
+
+30:51.320 --> 00:30:57.859
+There is a transient menu which you could also use
+
+30:57.860 --> 00:31:04.267
+in addition to this Org model,
+
+00:31:04.268 --> 00:31:10.559
+and separate from this, if you also are
+
+31:10.560 --> 00:31:15.499
+into the drop-down menus, you can get
+
+00:31:15.500 --> 00:31:19.100
+the Claude Code menus Prompt
+
+00:31:19.101 --> 00:31:22.067
+for prompts being sent for Magit,
+
+00:31:22.068 --> 00:31:26.900
+for session management, or for VS Code interfaces.
+
+00:31:26.901 --> 00:31:30.919
+So all three types are available: transient,
+
+31:30.920 --> 00:31:37.719
+drop-down, and Org mode commands inside of a
+
+31:37.720 --> 00:31:43.399
+dblock. Now, let's take a look at what was
+
+31:43.400 --> 00:31:47.759
+produced here with respect to a session report.
+
+31:47.760 --> 00:31:52.839
+It's saying that the activity type is LCNT.
+
+31:52.840 --> 31:55.580
+LCNT stands for Libre Content.
+
+31:55.660 --> 00:32:01.780
+It was the topic of my talk at EmacsConf
+
+00:32:01.781 --> 00:32:09.019
+in 2025, last year. This is how the
+
+32:09.020 --> 00:32:15.879
+presentation is built. I'm using this Claude
+
+32:15.880 --> 32:20.460
+to actually help me develop this presentation.
+
+32:20.520 --> 32:23.920
+It's native and homogeneous.
+
+32:24.100 --> 00:32:30.779
+It means that the root is right here in this repo
+
+32:30.780 --> 00:32:36.039
+and that we only use one set
+
+00:32:36.040 --> 00:32:41.499
+of digital ecosystem skills.
+
+NOTE LCNT activity type in some more detail
+
+00:32:41.500 --> 00:32:46.299
+Now, let's take a look at that LCNT activity type
+
+32:46.300 --> 32:49.220
+in some more detail.
+
+32:53.210 --> 00:33:00.791
+So here is what an AI-Activity description looks like.
+
+00:33:00.792 --> 00:33:05.900
+It is saying that we're using LaTeX
+
+00:33:05.901 --> 00:33:10.633
+in combination with HeVeA and Reveal.js
+
+00:33:10.634 --> 00:33:14.890
+to produce this type of multimedia presentations.
+
+33:16.070 --> 00:33:23.309
+It's describing how everything fits together.
+
+33:23.310 --> 00:33:27.949
+Additionally, notice here LCNT skills.
+
+33:27.950 --> 00:33:33.929
+It is listing the set of skills,
+
+33:33.930 --> 00:33:40.929
+Claude Code skills, that are available, what it is
+
+33:40.930 --> 00:33:47.739
+performing this type of activity.
+
+NOTE The work-plan
+
+00:33:47.740 --> 00:33:53.259
+Now let's go back to the Work-Plan, which is an
+
+33:53.260 --> 00:33:58.199
+instance of that AI-Activity, which is what has
+
+33:58.200 --> 34:02.380
+been driving the development of this presentation.
+
+34:02.700 --> 00:34:06.999
+Now, let's say that I was mostly done with what we
+
+34:07.000 --> 00:34:11.059
+wanted to do, and I wanted to commit the work
+
+34:11.060 --> 00:34:16.179
+through Git. I would issue a Git commit walk at
+
+34:16.180 --> 00:34:21.739
+this point, and the git commit walk goes to Claude.
+
+34:21.740 --> 00:34:27.979
+It also mentions the Emacs instance that I am at.
+
+34:27.980 --> 00:34:34.859
+And as a result, after Claude
+
+34:34.860 --> 00:34:41.339
+writes the commit messages, it will send
+
+34:41.340 --> 00:34:48.833
+back an Emacs, true emacsclient
+
+00:34:48.834 --> 00:34:53.559
+and put me inside of Magit right here,
+
+34:53.560 --> 00:35:00.479
+saying that these are the unstaged changes.
+
+35:00.480 --> 00:35:07.079
+At this point I'll accept these as staged, and
+
+35:07.080 --> 00:35:11.979
+then I do the usual `C-c C-c` for committing them.
+
+35:11.980 --> 00:35:16.019
+But notice here that down here, it is saying that
+
+35:16.020 --> 00:35:20.299
+Claude commit message is already available.
+
+35:20.300 --> 00:35:23.739
+So all I have to do is say yes.
+
+35:23.740 --> 00:35:33.833
+I end up with an EmacsConf 26 narration reworded
+
+00:35:33.834 --> 00:35:36.599
+and recordings done.
+
+35:36.600 --> 00:35:42.599
+There you have it. It's an accurate reflection
+
+35:42.600 --> 00:35:48.499
+of what was done. I'm going to accept that
+
+35:48.500 --> 35:53.520
+and actually even commit it.
+
+35:54.080 --> 35:58.580
+After committing it, actually upload it.
+
+36:05.630 --> 00:36:11.161
+It has been pushed now, and that is it.
+
+00:36:11.162 --> 00:36:14.888
+So this is how Claude, Magit,
+
+00:36:14.889 --> 00:36:20.979
+and activities come together.
+
+NOTE Getting bisos.aiActivity as an integral part of ByStar, BISOS, and Blee
+
+00:36:20.980 --> 00:36:26.100
+bisos.aiActivity is an integral part of ByStar,
+
+00:36:26.101 --> 00:36:27.860
+BISOS and Blee.
+
+36:28.080 --> 00:36:29.900
+Here is the bigger picture
+
+00:36:29.901 --> 00:36:32.400
+and how to get it that way.
+
+36:32.460 --> 00:36:35.439
+I have my own digital ecosystem,
+
+00:36:35.440 --> 00:36:37.240
+to which you are also welcome.
+
+36:37.640 --> 00:36:41.033
+Over the past two decades, I have been working on
+
+00:36:41.034 --> 00:36:45.119
+creating a comprehensive, interdisciplinary and
+
+36:45.120 --> 36:49.660
+ethics-oriented non-proprietary digital ecosystem.
+
+36:50.020 --> 00:36:54.719
+We call it ByStar. ByStar challenges the existing
+
+36:54.720 --> 00:36:58.759
+proprietary American digital ecosystem while
+
+36:58.760 --> 00:37:01.919
+operating concurrently alongside it.
+
+37:01.920 --> 00:37:06.019
+It represents a moral inversion of the proprietary
+
+37:06.020 --> 37:09.420
+American internet services model.
+
+37:09.900 --> 00:37:14.039
+ByStar is about autonomy-oriented and
+
+37:14.040 --> 00:37:18.579
+edge-oriented re-decentralization of internet
+
+37:18.580 --> 37:20.620
+application services. services.
+
+37:21.320 --> 37:25.180
+The scope of my story is lofty and immense.
+
+37:25.200 --> 37:28.040
+In many ways, it's unbelievable.
+
+37:28.380 --> 00:37:32.039
+In my previous talks, I have been criticized for
+
+37:32.040 --> 37:35.040
+having a prophetic style.
+
+37:35.320 --> 37:38.720
+So let me put a book on the table.
+
+37:39.180 --> 00:37:43.619
+The full title of my book is Nature of
+
+37:43.620 --> 00:37:47.859
+Polyexistentials, Basis for Abolishment of the
+
+37:47.860 --> 00:37:51.879
+Western Intellectual Property Rights Regime and
+
+37:51.880 --> 00:37:54.715
+Introduction of the Libre-Halaal
+
+00:37:54.716 --> 00:37:57.440
+ByStar Digital Ecosystem.
+
+37:58.000 --> 38:01.320
+Think of it as being in two volumes.
+
+38:01.560 --> 00:38:05.739
+Volume 1 is about recognition of the Western
+
+38:05.740 --> 00:38:09.759
+Intellectual Property Rights Regime as utterly
+
+38:09.760 --> 00:38:13.299
+invalid, and its full rejection.
+
+38:13.300 --> 00:38:17.019
+For the purposes of this presentation, let's
+
+38:17.020 --> 38:20.480
+consider Volume 1 as just theoretical.
+
+38:20.900 --> 38:23.960
+Volume 2 is our focus.
+
+NOTE Obtaining the Nature of Polyexistentials book
+
+38:24.460 --> 00:38:28.899
+The Nature of Polyexistentials book belongs to
+
+38:28.900 --> 00:38:32.959
+all of humanity. Verbatim copying of it is
+
+38:32.960 --> 00:38:37.759
+unrestricted. It's available online in PDF and
+
+38:37.760 --> 00:38:43.839
+EPUB on GitHub, and with a DOI at Zenodo, and in
+
+38:43.840 --> 00:38:47.719
+print on Amazon and in Iran through Jangal
+
+38:47.720 --> 00:38:50.799
+Publishers. There is a U.S.
+
+38:50.800 --> 38:53.560
+edition and an international edition.
+
+38:53.940 --> 00:38:57.179
+I consider the international edition the
+
+38:57.180 --> 38:58.600
+authoritative one.
+
+NOTE The ByStar Big Picture
+
+38:58.800 --> 00:39:02.759
+Volume 2 is the Libre-Halaal ByStar Digital
+
+39:02.760 --> 00:39:07.179
+Ecosystem. Its primary offerings are tangible
+
+39:07.180 --> 00:39:12.219
+autonomy and genuine privacy on a very large scale
+
+39:12.220 --> 00:39:16.479
+through service portability and service possession
+
+39:16.480 --> 00:39:22.739
+assertion. BiSOS, the ByStar Internet Services OS,
+
+39:22.740 --> 00:39:27.919
+is its foundation, and Blee, the ByStar Libre
+
+39:27.920 --> 39:31.840
+Emacs environment is where we work in it.
+
+39:32.580 --> 00:39:36.899
+After the emergence of AI, I needed to make ByStar
+
+39:36.900 --> 39:38.420
+AI-aware.
+
+39:39.060 --> 00:39:45.080
+That's why I built bisos.aiActivity, AI for ByStar.
+
+39:45.740 --> 00:39:49.139
+All the skills that I mentioned earlier were
+
+39:49.140 --> 00:39:52.279
+developed in the context of enhancing,
+
+39:52.280 --> 00:39:54.470
+and improving ByStar,
+
+00:39:54.471 --> 00:39:58.100
+and that's now a continual process.
+
+39:58.680 --> 00:40:03.599
+So, by getting ByStar, you get bisos.aiActivity,
+
+40:03.600 --> 00:40:08.719
+and you can also customize it and use it for your
+
+40:08.720 --> 40:10.560
+own digital ecosystem.
+
+40:11.200 --> 00:40:15.219
+All of ByStar, BISoS, and Blee are publicly
+
+40:15.220 --> 00:40:20.019
+available as a set of GitHub organizations.
+
+00:40:20.020 --> 00:40:23.133
+The link on the slide is my GitHub page.
+
+00:40:23.134 --> 00:40:27.679
+Start there and explore the repos in those organizations.
+
+NOTE BISOS Genesis: from fresh Debian to Raw-BISOS and Raw-Blee
+
+40:27.680 --> 00:40:34.019
+The second way to get bisos.aiActivity is as an
+
+40:34.020 --> 40:37.320
+integral part of BISOS and Blee.
+
+40:37.840 --> 40:42.480
+BISOS Genesis starts from a fresh Debian.
+
+40:43.140 --> 40:47.560
+At https://github.com/bxGenesis/start,
+
+40:48.400 --> 00:40:51.883
+One script, raw-bisos.sh,
+
+00:40:51.884 --> 00:40:56.580
+bootstraps the raw-bisos and raw-blee.
+
+40:57.080 --> 00:41:03.039
+It installs pipx, then bisos.provision from pypi,
+
+41:03.040 --> 00:41:05.759
+which sets up the accounts, the directory
+
+41:05.760 --> 41:09.560
+hierarchies, and the Debian and Python packages.
+
+41:09.780 --> 00:41:14.419
+It does a lot as root, so try it first on a
+
+41:14.420 --> 41:16.620
+disposable virtual machine.
+
+41:17.180 --> 00:41:20.999
+BISOS is a work in progress, but enough is
+
+41:21.000 --> 41:23.060
+functional to start.
+
+NOTE Get it, then make it your own
+
+41:24.240 --> 00:41:26.819
+Finally, making it your own.
+
+41:26.820 --> 00:41:30.339
+You can get all of this in one of two ways.
+
+41:30.340 --> 00:41:33.979
+Do it yourself from the five components we saw
+
+41:33.980 --> 00:41:36.016
+earlier, starting with
+
+00:41:36.017 --> 00:41:40.169
+`pipx install bisos.aiActivity`,
+
+00:41:40.170 --> 00:41:43.189
+or adopt BISOS and Blee
+
+00:41:43.190 --> 00:41:45.625
+where it's all integrated, generated,
+
+00:41:45.626 --> 00:41:47.940
+starting with BISOS Genesis.
+
+41:48.420 --> 00:41:52.100
+Then make it your own. Keep the workflow,
+
+00:41:52.101 --> 00:41:54.192
+which costs almost nothing,
+
+00:41:54.193 --> 00:41:58.011
+and replace the ecosystem skills with your own.
+
+00:41:58.012 --> 00:42:00.239
+For example, the conventions
+
+42:00.240 --> 42:02.900
+of Emacs package development.
+
+42:04.040 --> 42:09.180
+None of ByStar, BISOS, or Blee is a prerequisite.
+
+42:09.340 --> 00:42:12.479
+Take the templates and adapt them.
+
+42:12.480 --> 42:17.660
+And if you try it, let me know what breaks.
+
+NOTE All large FLOSS DEs need something like bisos.aiActivity
+
+42:18.220 --> 00:42:22.639
+Every large FLOSS digital ecosystem, Linux kernel,
+
+42:22.640 --> 00:42:27.479
+Debian, GNOME, KDE, Emacs itself, has its own
+
+42:27.480 --> 42:30.720
+conventions, procedures, and tooling.
+
+42:31.120 --> 00:42:35.204
+With AI, those need to be written down as
+
+00:42:35.205 --> 00:42:37.434
+AI activities and skills,
+
+00:42:37.435 --> 00:42:40.424
+under version control and shared.
+
+00:42:40.425 --> 00:42:42.799
+The workflow can be common.
+
+42:42.800 --> 00:42:47.699
+The digital ecosystem templates and skills are
+
+42:47.700 --> 42:50.040
+each ecosystem's own.
+
+42:50.460 --> 00:42:56.159
+With bisos.aiActivity, what exists is particularly
+
+42:56.160 --> 42:59.020
+relevant to the Emacs community.
+
+42:59.280 --> 00:43:04.619
+It is built on Org mode on dynamic blocks with
+
+43:04.620 --> 00:43:07.459
+Emacs as the host.
+
+NOTE Some observations on AI and AI inside of Emacs
+
+00:43:07.460 --> 43:09.940
+In closing, a few observations.
+
+43:10.380 --> 00:43:13.719
+With AI, we really have not figured out what we
+
+43:13.720 --> 00:43:17.739
+are dealing with. LLMs are a partial discovery,
+
+43:17.740 --> 43:21.700
+not an invention. We stumbled into them.
+
+43:22.560 --> 00:43:26.879
+Language and meaning are intertwined in ways that
+
+43:26.880 --> 43:28.640
+we don't understand.
+
+43:29.860 --> 00:43:33.659
+In Harry Frankfurt's sense, AI is bullshit:
+
+43:33.660 --> 00:43:37.859
+speech produced with no concern for whether
+
+43:37.860 --> 00:43:42.830
+it's true. It's very capable and very useful,
+
+00:43:42.831 --> 00:43:45.999
+but it doesn't care.
+
+00:43:46.000 --> 00:43:49.267
+The generic chatbot model will likely prove
+
+00:43:49.268 --> 00:43:54.733
+to be a dead end for anything enduring or serious.
+
+00:43:54.734 --> 00:43:57.500
+We don't really know what the right ways
+
+00:43:57.501 --> 00:44:00.467
+of using AI are.
+
+00:44:00.468 --> 00:44:03.967
+Value is shifting from code to the context
+
+00:44:03.968 --> 00:44:05.633
+that produces it.
+
+00:44:05.634 --> 00:44:08.033
+Who owns that workflow,
+
+00:44:08.034 --> 00:44:12.040
+the user, you, or the vendor, matters.
+
+44:13.140 --> 00:44:18.239
+Emacs, Org mode, and Magit, and our omni-moded and
+
+44:18.240 --> 00:44:21.919
+convivial models are a natural host for
+
+44:21.920 --> 44:23.620
+surrounding AI.
+
+44:24.580 --> 00:44:31.059
+And AI evolving under Americanist corporate values
+
+44:31.060 --> 44:35.300
+is likely to prove disastrous for humanity.
+
+44:36.300 --> 00:44:40.199
+These Emacs conferences have proven to be very
+
+44:40.200 --> 00:44:43.939
+useful and productive. I look forward to your
+
+44:43.940 --> 44:46.560
+thoughts, feedback, and questions.
+
+44:46.780 --> 00:44:51.719
+I want to thank all the EmacsConf organizers, and
+
+44:51.720 --> 44:53.500
+Sacha in particular.

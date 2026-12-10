@@ -1,0 +1,100 @@
+# captionLexicon --- how Whisper's words are written in the captions, one "heard = written" per line.
+# Matched as whole words, case-insensitively, in each caption line. A line with no "=" is a term only.
+# The written forms and terms are also given to Whisper as its prompt (the vocabulary it should
+# expect): rerun captionTranscribe after adding them. Lines starting with # are comments.
+
+bisos.aiActivity
+BISOS
+by sauce = BISOS
+Blee
+ByStar
+EmacsConf
+org-mode
+VS Code
+Claude
+AI-Activity
+AI-WorkPlan.org
+AI-DevStatus.org
+CLAUDE.md
+dblock
+magit
+emacsclient
+gptel
+aidermacs
+claude-code.el
+MCP
+Mohsen Banan
+Polyexistentials
+Sacha
+
+# Heard in the EmacsConf26 recording (2026-12-03):
+VS Code Cloud = VS Code Claude
+Cloud Code = Claude Code
+Cloud = Claude
+cloud.md = CLAUDE.md
+vs-code.cs = vscode.cs
+VS Code cloud.cs = vscodeClaude.cs
+ai-workplan.org = AI-WorkPlan.org
+MugIt = magit
+Margit = magit
+mogit = magit
+Hevia = HeVeA
+D-block = dblock
+by source = BISOS
+slash bx-to-do-do = /bx-todo-do
+slash bx-git-commit-message = /bx-git-commit-msg
+slash bx-ai-outputs = /bx-ai-outputs
+slash bx session verify = /bx-session-verify
+slash bx skills improve = /bx-skills-improve
+slash bx git commit walk = /bx-git-commit-walk
+slash BX pull list add = /bx-git-pull-list-add
+Sasha = Sacha
+BySource.ai activity = bisos.aiActivity
+BISoS.AI Activity = bisos.aiActivity
+BISOS that AI activity = bisos.aiActivity
+bysos.aiactivity = bisos.aiActivity
+bysos.VSCodeCloud = bisos.vscodeClaude
+BySource = BISOS
+bysos = bisos
+AI activity = AI-Activity
+AI activities = AI-Activities
+AIActivity.org = AI-Activity.org
+AIDevStatus.org = AI-DevStatus.org
+AIWorkPlan.org = AI-WorkPlan.org
+work plan = Work-Plan
+BLEE = Blee
+BLE = Blee
+GPTEL = gptel
+ADERmax = aidermacs
+maxgptel = aidermacs, gptel
+CloudCodeIDE.L = claude-code-ide.el
+CloudCode.L = claude-code.el
+Magit = magit
+Org Mode = org-mode
+Pipex = pipx
+Dev Agent Backlog = dev-agent-backlog
+spec kit = Spec Kit
+reveal = Reveal
+by-source = BISOS
+BiSTAR = ByStar
+raw-by-sauce = raw-bisos
+BySauce = BISOS
+by-sauce = bisos
+Ppex = pipx
+AIworkflow.org = AI-WORKFLOW.org
+BISOS.ai = bisos.aiActivity
+EMAC-centered = Emacs-centered
+Gauche = Ghosh
+Claude Quotes' = Claude Code's
+Lex Friedman = Lex Fridman
+sim-linked = symlinked
+Real-to-do = real TODO
+bxActivityReach = /bx-activity-reach
+Liber Halal by Star = Libre-Halaal ByStar
+Liber Halal = Libre-Halaal
+Xenadu = Zenodo
+Jungle = Jangal
+OrgMode = org-mode
+Claude market and activities = Claude, magit and AI-Activities
+C-line = Cline
+root code = Roo Code
