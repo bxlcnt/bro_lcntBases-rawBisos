@@ -31,6 +31,13 @@ Fill in the sections below when asked to update, following the structure provide
   Chatbot", subtitle "Towards Convivial AI Workflow Frameworks" ("convivial" glossed on slide 2).
   48 pages: the title page plus 47 frames, in an Introduction section and seven parts, each opened by
   a =\tableofcontents= frame (=part_*=).
+  - 2026-12-03 (WorkPlan 4.4, still TODO): the final video, =video/aiActivity-emacsConf26-261203.mp4=
+    (44:54, also =.mkv=), has captions: =video/aiActivity-emacsConf26-261203.vtt= (640 cues, from what
+    was said, by Whisper) and =video/aiActivity-emacsConf26-261203-captioned.mp4= (soft subtitles). Not
+    yet watched with them on, nor edited in subed. The three screencasts' narration as said is drafted
+    in =video/screencastPnotes-draft.org=, for Mohsen to agree before it replaces their =\pnote=s (the
+    draft is then deleted). =video/emacsconf-2026-team--...--main.vtt= is Mohsen's own.
+  The bullets below are as of 2026-12-02, except Videos.
   - Recordings: =rec-<label>.mp3= exist for 33 frames, from =aiDisclosure= through =observations=
     (=audioReport=: rec plays 18 frames, 15:59; tts 29, 13:33; 29:32 in all). Those made after the last
     =audioBuild= (17:26) are not yet selected: rerun =lcntProc.sh -i audioBuild=. A recording runs
@@ -49,8 +56,10 @@ Fill in the sections below when asked to update, following the structure provide
     below is settled); an untracked =mmUnite.sh= (copied 2026-12-01 from =marmeeEmacsConf22=, its
     "This File" line still names it); build intermediates (=*.vrb=, =*.aux=, =comment.cut=,
     =.auctex-auto/=: =fullClean= removes them).
-  - Videos: =video/derived-<label>.mp4= are still the 5 s placeholders for =greetings=,
-    =emacsVscodeScreencast=, =vscodeClaudeScreencast= and =guidedTour=.
+  - Videos (2026-12-03): =video/derived-<label>.mp4= of =greetings=, =emacsVscodeScreencast=,
+    =vscodeClaudeScreencast= and =guidedTour= are the real recordings (=greetings= 174 MB), and
+    =thanks= has one (=.mkv=). They show as modified in git (the placeholders had been committed despite
+    =*.mp4= being ignored): not to be committed.
 
 * Architecture
   - Sources: =presentationEnFa.ttytex= (Beamer and Reveal), =presArtEnFa.ttytex= (the slides as an
@@ -93,6 +102,12 @@ Fill in the sections below when asked to update, following the structure provide
   - =video/=: =derived-<label>.mp4= per =derivedVideo= frame (Reveal plays it in place of the frame, its
     sound instead of the voice-over; the PDF keeps the frame), a =<label>.txt= beside each (what it is
     to show, and the frame's narration); =video/.gitignore= keeps =*.mp4= out of git.
+  - Captions (WorkPlan 4.4; the tools are bisos.lcnt's, run from =audio/=):
+    =./audioProc.spcs -i captionTranscribe ../video/<video>.mp4= (=<video>.whisper.json=, ignored by git),
+    =captionFrames= (each frame located in the video; with labels, its words as said), =captionVtt=
+    (=<video>.vtt=, kept once written: =--force=t= to redo), =captionEmbed= (=<video>-captioned.mp4=).
+    =audio/captionLexicon= fixes Whisper's mishearings (about 70 entries) and is its vocabulary. Until
+    bisos.lcnt is reinstalled, run them with =/bisos/git/bxRepos/bisos-pip/lcnt/py3/bin= first in PATH.
 
 * What Works
   - The full build (=beamerDerivedFullBuild=): 48 pages, a frame image each, 48 Reveal sections with
@@ -103,12 +118,16 @@ Fill in the sections below when asked to update, following the structure provide
   - Real recordings through =audioBuild=: selected per frame, staleness reported when a =\pnote= changes
     after recording, placeholders recognized, recordings longer than the TTS shown side by side.
     Mohsen has listened to the deck on a box with sound.
+  - Captions of the final video: 43 of 49 frames located (the rest are the five video frames and the
+    title page), 640 cues, in order, none over 50 characters; the embedded stream reads back whole.
 
 * What Is Untested
   - presArtEnFa.ttytex and the presArt builds since Stage 3.
   - A full release: it copies what plays into the released =audio/= (tested alone, not in a release);
     its =disposition.gened=, =figures= and =video= are still links that do not resolve from =Release/=.
-  - The Reveal deck end to end with real videos (none recorded yet).
+  - The Reveal deck end to end with the real videos.
+  - The captions, watched: nobody has played the captioned video (no sound in Claude's container);
+    misheard names the lexicon misses remain (e.g. "BISOS pip vs code"), and a stray "it." at 30:12.
   - Open: the templates URL (=bxexamples= in the abstract, =bxObjects= in the slides); the date
     placeholder "December 2026"; the illegible figures (startupWorkflow, usageWorkflow,
     ecosystemSkills); the Warsaw headline clutter and the red-on-blue footer; =ttsLexicon= (needed for
@@ -142,13 +161,16 @@ Fill in the sections below when asked to update, following the structure provide
     2026-12-02): open, with Mohsen's rethinking of the =audio/.gitignore= rule, proposed in
     bisos-pip/lcnt AI-WorkPlan 4.17, on hold until recording here shows whether keeping the links by
     hand is enough. Now that recordings exist, this is to be settled before they are committed.
+  - Captions are what was said, by Whisper (faster-whisper large-v3, CPU), not the =\pnote= text; the
+    =\pnote=s only locate the frames. aeneas is dropped (Mohsen, 2026-12-03, WorkPlan 4.4).
   - A =:short-title= on a section was tried and reverted: HeVeA prints it as text. Frame labels are
     read by Reveal: an edit inside a dblock that changes one (=twoParts= -> =TheretwoParts=) breaks the
     slide.
 
   Pointer outside the import chain: the figure-title fixes ("Homogeneous", "Heterogeneous",
   "aiTemplates-workFlow") are in =bisos-pip/aiActivity/py3/images/LibreOffice/=; this document's
-  =figures/= holds copies. Audio tooling decisions: bisos-pip/lcnt AI-WorkPlan 4.15--4.17.
+  =figures/= holds copies. Audio tooling decisions: bisos-pip/lcnt AI-WorkPlan 4.15--4.17;
+  the caption tooling (Whisper, the =caption*= verbs): bisos-pip/lcnt AI-WorkPlan 4.19.
 
 # Local Variables:
 # eval: (setq-local toc-org-max-depth 4)
