@@ -34,9 +34,11 @@ Fill in the sections below when asked to update, following the structure provide
   - 2026-12-03 (WorkPlan 4.4, still TODO): the final video, =video/aiActivity-emacsConf26-261203.mp4=
     (44:54, also =.mkv=), has captions: =video/aiActivity-emacsConf26-261203.vtt= (640 cues, from what
     was said, by Whisper) and =video/aiActivity-emacsConf26-261203-captioned.mp4= (soft subtitles). Not
-    yet watched with them on, nor edited in subed. The three screencasts' narration as said is drafted
-    in =video/screencastPnotes-draft.org=, for Mohsen to agree before it replaces their =\pnote=s (the
-    draft is then deleted). =video/emacsconf-2026-team--...--main.vtt= is Mohsen's own.
+    yet watched with them on, nor edited in subed. 2026-12-09: the three screencasts' =\pnote=s are
+    their narration as said (from the transcript, lightly cleaned); bisos.lcnt 0.20 is installed, so
+    the caption verbs need no PATH workaround. =disposition.gened= is absent (a =fullClean=): rerun
+    =beamerDerivedFullBuild= before =audioBuild= or =captionFrames=.
+    =video/emacsconf-2026-team--...--main.vtt= is Mohsen's own.
   The bullets below are as of 2026-12-02, except Videos.
   - Recordings: =rec-<label>.mp3= exist for 33 frames, from =aiDisclosure= through =observations=
     (=audioReport=: rec plays 18 frames, 15:59; tts 29, 13:33; 29:32 in all). Those made after the last
@@ -106,8 +108,8 @@ Fill in the sections below when asked to update, following the structure provide
     =./audioProc.spcs -i captionTranscribe ../video/<video>.mp4= (=<video>.whisper.json=, ignored by git),
     =captionFrames= (each frame located in the video; with labels, its words as said), =captionVtt=
     (=<video>.vtt=, kept once written: =--force=t= to redo), =captionEmbed= (=<video>-captioned.mp4=).
-    =audio/captionLexicon= fixes Whisper's mishearings (about 70 entries) and is its vocabulary. Until
-    bisos.lcnt is reinstalled, run them with =/bisos/git/bxRepos/bisos-pip/lcnt/py3/bin= first in PATH.
+    =audio/captionLexicon= fixes Whisper's mishearings (about 70 entries) and is its vocabulary. They
+    come with bisos.lcnt 0.20 and later.
 
 * What Works
   - The full build (=beamerDerivedFullBuild=): 48 pages, a frame image each, 48 Reveal sections with

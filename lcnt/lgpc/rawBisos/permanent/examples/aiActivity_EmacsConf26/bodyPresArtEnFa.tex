@@ -1100,17 +1100,19 @@ and there are even org-mode extensions for VS Code.
 
 \pnote{
 
-  In this screencast I am showing how we have paired Emacs and VS Code.
+In this screencast, I am showing how we have paired Emacs and VS Code.
 
-  On the screen we have two Gnome Windows, on the left is Emacs and on the right is VS Code.
+On the screen we have two GNOME windows: on the left is Emacs, and on the right is VS Code.
 
-  The Emacs buffer is on AI-WorkPlan.org. Inside of the workflow driver Dblock, I have a
-  VS Code Visit command, which will open up this file inside of VS Code for me.
+In the Emacs buffer we have AI-WorkPlan.org. Inside of its workflow driver dblock, I have a
+command for visiting that buffer in VS Code. If I click on it, that buffer appears in VS Code,
+and I can work on it as I wish.
 
-  Now, on the VS Code side, I go to the CLAUDE.md file and on line 7 with my Ctrl-K Ctrl-E key binding,
-  I open up that file on that line in an emacs Buffer.
+Now, going back inside of VS Code, to the CLAUDE.md file: I go to line seven and hit Ctrl-K
+Ctrl-E, my key binding for going back to Emacs, and that file opens on that line in an Emacs
+buffer.
 
-  So, you see Emacs and VS Code are paired.
+So you see, Emacs and VS Code are paired.
 
 }
 
@@ -1230,33 +1232,31 @@ And at that layer, we just absorb VS Code Claude into Emacs.
   \end{center}
 \pnote{
 
-This screencast shows Emacs and VS Code Claude used together:
+This screencast shows Emacs and VS Code Claude used together. Again, Emacs is on the left, and
+Claude Code's prompt is on the right.
 
-Again, Emacs on the left and Claude as a VS Code Plugin is on right.
+With the workflow driver dblock, I can send commands from Emacs to VS Code. But prior to that,
+let's do a setup check and see which plugins have been installed. Notice here anthropic
+claude-code, the Emacs key bindings, and a rudimentary org-mode.
 
-Through the workflow dirver dblock, I can send prompts from Emacs to VS Code and have it
-get back to me.
+Next, let me send a status read from Emacs to VS Code Claude. You see it appearing on the
+command line, and then executing.
 
-First, let's do a setup check to see which VS Code Plugins have been installed.
-For that, I run setup-check.
+While that is happening, let me show you some of the AI-Activity command line features. I just
+ran vscode.cs, and these are some of the commands available at the command line. And just to
+have a taste, here are the commands available in vscodeClaude.cs.
 
-Notice that we have antropic.claude-code, and emacs-mcx and org-vscode as plugins.
+Now, going back to the results: Claude has read the status of where we stand, and is telling us
+that in Stage 4 some of the TODOs are still pending. Let's focus on 4.2. So I go to the Stage 4
+TODOs and look at 4.2.
 
-Next, let me send the bx status read command to Claude. This will make claude read
-AI-DevStatus.org and tells me how it has understood it.
+There we had a TODO for a new slide on prior art and similar art. Reading what happened, it looks
+like it is already done. So let me mark it as DONE.
 
-Notice that it showed up at the prompt. I now just hit enter at the Claude prompt in VS Code.
+It closed it and dated it. And let me also archive it. So 4.2 is gone now.
 
-While Clude is doing that, let me show you a few of the bisos.aiActivity's command lines.
-
-Here are some examples of vscode.cs and vscodeClaude.cs.
-
-Now back to Claude. Notice that it is saying which of my TODOs are still open.
-Let's take a look at Stage 2's 4.2.
-That was actually done. So, let me markit as DONE and archive it.
-
-So, you see, AI can now follow our natural org-mode workflow in emacs, because
-Emacs and VS Code Claude are paired.
+Did you see how we can use our common org-mode workflow, and AI will follow it? It will know
+that it was closed and archived.
 
 }
 
@@ -2761,19 +2761,41 @@ Claude writes the messages. You commit, in magit.
 
 \pnote{
 
-  Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code.
+Column C of our layers, in action. Here is a guided tour of an AI-Activity, in Emacs and VS Code.
+Let me first issue a session report to Claude, so that it tells us what this session is about.
 
-  Let me first issue a session-report to Claude, so that it tells us what the current
-  session is about.
+While Claude is doing that, let me show you more of the Emacs user interface of AI-Activity.
+There is a transient menu, which you can use in addition to these org-mode commands. And if you
+are into drop-down menus, there are the Claude Code menus: for prompts being sent, for magit, for
+session management, and for the VS Code interfaces. So all three types are available: transient,
+drop-down, and org-mode commands inside of a dblock.
 
-  While that is happeing, let me also show you some more of the Emacs user interfaces of
-  AI-Activity.
+Now, let's take a look at what was produced for the session report. It says that the activity
+type is LCNT. LCNT stands for Libre Content; it was the topic of my talk at EmacsConf in 2025,
+last year, and it is how this presentation is built. I am using this Claude to help me develop
+this presentation. The activity is native and homogeneous: its root is right here in this repo,
+and we use only one set of digital ecosystem skills.
 
-  In addition to the org-mode commands that you have seen inside of the workflow/driver,
-  there is also a Transient menu and drop down menus for AI-Activity. Here they are:
+Now, let's take a look at the LCNT activity type in some more detail. Here is what an AI-Activity
+description looks like. It says that we are using LaTeX in combination with HeVeA and Reveal.js
+to produce this type of multimedia presentation, and it describes how everything fits together.
+Additionally, notice here the LCNT skills: it lists the set of Claude Code skills that are
+available when performing this type of activity.
 
-  
-  
+Now, let's go back to the Work-Plan, which is an instance of that AI-Activity, and which has been
+driving the development of this presentation. Let's say that I was mostly done with what I wanted
+to do, and I wanted to commit the work to Git. I would issue a git commit walk at this point. The
+git commit walk goes to Claude, and it also names the Emacs instance that I am in. As a result,
+after Claude writes the commit messages, it calls back into this Emacs through emacsclient and
+puts me inside of magit, right here, showing the unstaged changes.
+
+At this point I stage them, and then do the usual c c for committing them. But notice down here:
+it says that Claude's commit message is already available. So all I have to do is say yes, and I
+end up with ``EmacsConf26: narration reworded for recording, recording status''. It is an
+accurate reflection of what was done. So I accept that and commit it. After committing it, I
+push it. It has been pushed now.
+
+And that is it. This is how Claude, magit and bisos.aiActivity come together.
 
 }
 

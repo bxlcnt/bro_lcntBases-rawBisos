@@ -778,6 +778,14 @@ Not done: nobody has watched the captions (no sound here): a subed + mpv pass (f
 in =setup.py='s scripts (=pypiProc.sh=) and the bisos.lcnt release (the venv's =lcntAudio-seed.cs= is
 the Nov 30 copy: until reinstalled, run with =/bisos/git/bxRepos/bisos-pip/lcnt/py3/bin= first in PATH).
 
+2026-12-09 (Claude). bisos.lcnt 0.20 (=c856487=, with =whisper-sbom.pcs= in =setup.py=) is released and
+installed in =/bisos/venv/py3/bisos3= (the dev venv's scripts refreshed too): the caption verbs run from
+=audio/audioProc.spcs= without the PATH workaround. With Mohsen's agreement, the three screencasts'
+=\pnote= bodies (=emacsVscodeScreencast=, =vscodeClaudeScreencast=, =guidedTour=) are now the draft's
+text, as said (126, 254 and 461 words, parsed by =framesOf=), and the draft is deleted. Not rebuilt:
+=disposition.gened= is absent here (a =fullClean=), so =audioBuild= and =captionFrames= need
+=lcntProc.sh -i beamerDerivedFullBuild= first. Still open: the subed pass and =captionEmbed= again.
+
 
 ** -
 
