@@ -140,7 +140,6 @@ The general structure of the presentation will include:
 We dont need to get it al right in Stage 3, we will iterate.
 
 
-
 * Stage 3 TODOs  -- In Progress
 ** +
 ** DONE [#A] <<3.1>> Based on [[Stage 3]] create an initial set of slides :aiAndMe:
@@ -259,6 +258,7 @@ written straight to =<label>.mp3=; both changed):
   out to the target length.
 
 ** -
+
 
 * Stage 4: Move towards the real presentation 
 
@@ -786,9 +786,41 @@ text, as said (126, 254 and 461 words, parsed by =framesOf=), and the draft is d
 =disposition.gened= is absent here (a =fullClean=), so =audioBuild= and =captionFrames= need
 =lcntProc.sh -i beamerDerivedFullBuild= first. Still open: the subed pass and =captionEmbed= again.
 
+** TODO [#A] <<4.5>> Move the narration text for conductor and the baton to AI and Software Eng Profession :aiAndMe:
+SCHEDULED: <2026-12-11 Fri 00:06>
+New section and slide.
+Shorter AI disclosure.
+----- Results: ------
+2026-12-10 (Claude, from a bisos-pip/b session): the picture for the new slide, before its narration
+(which waits for Mohsen).
+- =figures/conductorBeforeAfter.png= (3200x1800, 16:9), =.svg= (its source; Inkscape edits it),
+  =.title=, =.caption=. Before: one figure (Mohsen) on a piano bench, violin under the chin and a hand
+  on the keys, "I played every instrument myself". Now: Mohsen on a podium conducting an orchestra of
+  orange robot musicians (violins, a cello, a horn, a drum, and the same piano as Before), the baton
+  labelled "AI-Activity workflow", the score "AI-WorkPlan.org", "Now I conduct; Agentic-AI plays".
+- Decided with Mohsen: one PNG, not GIF (XeLaTeX cannot include a GIF); the human figure is essential
+  (it represents Mohsen); every instrument of Before carries into Now.
+- Drawn as SVG by a script, rendered by headless Chrome. The script was in the session's scratchpad and
+  is not kept: the SVG is now the source.
+- Not yet on a slide; no narration written.
+
 
 ** -
 
+* Stage 5: Create needed machinary for multiple flavors
+
+<<Stage 5>>
+
+Goal: One base lcnt structure. Multiple falvors
+
+* Stage 5 TODOs  -- In Progress
+** +
+** TODO [#A] <<5.1>> Different flavors of same presentation :aiAndMe:
+SCHEDULED: <2026-12-11 Fri 00:09>
+Common audio+video and also specific 
+----- Results: ------
+
+** -
 
 # Local Variables:
 # eval: (setq-local toc-org-max-depth 4)

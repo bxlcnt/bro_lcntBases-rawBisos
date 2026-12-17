@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<g id="violin">
+  <path d="M0,-62 C25,-62 38,-52 38,-35 C38,-22 26,-14 26,-4 C26,6 44,14 44,36 C44,60 26,72 0,72
+           C-26,72 -44,60 -44,36 C-44,14 -26,6 -26,-4 C-26,-14 -38,-22 -38,-35 C-38,-52 -25,-62 0,-62 Z"
+        fill="#a0561e" stroke="#5a2e10" stroke-width="3"/>
+  <path d="M-16,-4 q-4,10 0,22 M16,-4 q4,10 0,22" fill="none" stroke="#5a2e10" stroke-width="3"/>
+  <rect x="-6" y="-130" width="12" height="128" rx="4" fill="#2a1a12"/>
+  <path d="M-7,40 L7,40 L5,64 L-5,64 Z" fill="#2a1a12"/>
+  <rect x="-11" y="26" width="22" height="5" fill="#e8d3a8"/>
+  <line x1="-2.5" y1="-128" x2="-2.5" y2="60" stroke="#f3e6c8" stroke-width="1"/>
+  <line x1="2.5" y1="-128" x2="2.5" y2="60" stroke="#f3e6c8" stroke-width="1"/>
+  <circle cx="0" cy="-138" r="9" fill="#2a1a12"/>
+</g>
+<g id="bow">
+  <line x1="0" y1="0" x2="0" y2="-190" stroke="#5a2e10" stroke-width="4" stroke-linecap="round"/>
+  <line x1="7" y1="-4" x2="7" y2="-186" stroke="#f1ead8" stroke-width="2"/>
+  <rect x="-3" y="-6" width="12" height="14" fill="#222222"/>
+</g>
+<g id="bot">
+  <line x1="0" y1="-118" x2="0" y2="-136" stroke="#a9502f" stroke-width="3"/>
+  <circle cx="0" cy="-139" r="5" fill="#a9502f"/>
+  <rect x="-24" y="-118" width="48" height="42" rx="11" fill="#d97757" stroke="#a9502f" stroke-width="3"/>
+  <circle cx="-9" cy="-98" r="5" fill="#fff"/><circle cx="9" cy="-98" r="5" fill="#fff"/>
+  <rect x="-26" y="-70" width="52" height="66" rx="16" fill="#d97757" stroke="#a9502f" stroke-width="3"/>
+  <rect x="-40" y="-2" width="80" height="10" rx="4" fill="#6b6f78"/>
+  <line x1="-30" y1="8" x2="-34" y2="44" stroke="#6b6f78" stroke-width="6"/>
+  <line x1="30" y1="8" x2="34" y2="44" stroke="#6b6f78" stroke-width="6"/>
+</g>
+</defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<rect x="30" y="30" width="740" height="840" rx="26" fill="#f4f6fb" stroke="#d5dbea" stroke-width="2"/>
+<rect x="830" y="30" width="740" height="840" rx="26" fill="#f4f6fb" stroke="#d5dbea" stroke-width="2"/>
+<text x="400" y="98" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" fill="#2c3e8c">Before</text>
+<text x="1200" y="98" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" fill="#2c3e8c">Now</text>
+<path d="M778,450 L822,450" stroke="#2c3e8c" stroke-width="10" stroke-linecap="round"/>
+<path d="M812,430 L834,450 L812,470" fill="none" stroke="#2c3e8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="60" y1="760" x2="740" y2="760" stroke="#c9cfdd" stroke-width="3"/>
+<g id="piano">
+<rect x="470" y="400" width="230" height="360" rx="8" fill="#2b2523"/>
+<rect x="464" y="386" width="242" height="20" rx="6" fill="#1d1918"/>
+<rect x="490" y="430" width="190" height="120" rx="6" fill="#3a3230"/>
+<path d="M462,550 L492,470 L500,474 L472,556 Z" fill="#1d1918"/>
+<path d="M472,542 L496,480 L536,492 L514,552 Z" fill="#ffffff" stroke="#c8c8c8"/>
+<line x1="482" y1="524" x2="518" y2="534" stroke="#999" stroke-width="1.5"/>
+<line x1="486" y1="512" x2="522" y2="522" stroke="#999" stroke-width="1.5"/>
+<line x1="490" y1="500" x2="526" y2="510" stroke="#999" stroke-width="1.5"/>
+<line x1="494" y1="488" x2="530" y2="498" stroke="#999" stroke-width="1.5"/>
+<rect x="400" y="590" width="300" height="34" rx="4" fill="#1d1918"/>
+<rect x="404" y="580" width="74" height="12" fill="#fafafa" stroke="#bbb"/>
+<rect x="420" y="573" width="40" height="8" fill="#111"/>
+<rect x="410" y="624" width="14" height="136" fill="#1d1918"/>
+</g>
+<rect x="200" y="625" width="140" height="20" rx="5" fill="#3a3230"/>
+<line x1="212" y1="645" x2="212" y2="760" stroke="#3a3230" stroke-width="10"/>
+<line x1="328" y1="645" x2="328" y2="760" stroke="#3a3230" stroke-width="10"/>
+<path d="M272,600 L385,612 L395,750" fill="none" stroke="#2c3e8c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M389,746 l40,0" stroke="#222222" stroke-width="14" stroke-linecap="round"/>
+<path d="M262,600 L272,470" fill="none" stroke="#2c3e8c" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282,490 L330,555 L420,576" fill="none" stroke="#2c3e8c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#violin" transform="translate(232,452) rotate(-62) scale(0.95)"/>
+<circle cx="282" cy="422" r="36" fill="#e9bd93"/>
+<path d="M246,424 A36,36 0 0 1 307.2,396.08 Q282,405.8 262.2,427.4 Z" fill="#3b2a20"/>
+<circle cx="298.2" cy="418" r="3.5" fill="#222222"/>
+<path d="M262,490 L200,520 L150,470" fill="none" stroke="#2c3e8c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#bow" transform="translate(150,470) rotate(28)"/>
+<g transform="translate(130,300) scale(1.0)" fill="#8a8f99" stroke="#8a8f99"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<g transform="translate(330,270) scale(1.15)" fill="#8a8f99" stroke="#8a8f99"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<g transform="translate(560,300) scale(0.9)" fill="#8a8f99" stroke="#8a8f99"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<g transform="translate(220,210) scale(0.8)" fill="#8a8f99" stroke="#8a8f99"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<text x="400" y="830" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="30" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222222">I played every instrument myself</text>
+<line x1="860" y1="760" x2="1540" y2="760" stroke="#c9cfdd" stroke-width="3"/>
+<rect x="880" y="724" width="150" height="36" rx="5" fill="#3a3230"/>
+<path d="M950,559 L938,718" fill="none" stroke="#2c3e8c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M964,559 L976,718" fill="none" stroke="#2c3e8c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M934,716 l-26,0 M972,716 l32,0" stroke="#222222" stroke-width="14" stroke-linecap="round"/>
+<path d="M950,559 L955,409" fill="none" stroke="#2c3e8c" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948,431 L922,489 L968,473" fill="none" stroke="#2c3e8c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M966,429 L1010,389 L1046,349" fill="none" stroke="#2c3e8c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="962" cy="361" r="36" fill="#e9bd93"/>
+<path d="M926,363 A36,36 0 0 1 987.2,335.08 Q962,344.8 942.2,366.4 Z" fill="#3b2a20"/>
+<circle cx="978.2" cy="357" r="3.5" fill="#222222"/>
+<line x1="1046" y1="349" x2="1132" y2="277" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+<line x1="1046" y1="349" x2="1132" y2="277" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1046" cy="349" r="7" fill="#222222"/>
+<text x="1146" y="263" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#444">the baton:</text>
+<text x="1146" y="289" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" fill="#2c3e8c">AI-Activity workflow</text>
+<line x1="1078" y1="564" x2="1078" y2="760" stroke="#555" stroke-width="6"/>
+<path d="M1050,760 L1078,738 L1106,760" fill="none" stroke="#555" stroke-width="5"/>
+<path d="M1044,572 L1068,498 L1108,510 L1086,582 Z" fill="#ffffff" stroke="#555" stroke-width="3"/>
+<line x1="1054.0" y1="558" x2="1088.0" y2="568" stroke="#999" stroke-width="1.5"/>
+<line x1="1058.2" y1="545" x2="1092.2" y2="555" stroke="#999" stroke-width="1.5"/>
+<line x1="1062.4" y1="532" x2="1096.4" y2="542" stroke="#999" stroke-width="1.5"/>
+<line x1="1066.6" y1="519" x2="1100.6" y2="529" stroke="#999" stroke-width="1.5"/>
+<line x1="1070.8" y1="506" x2="1104.8" y2="516" stroke="#999" stroke-width="1.5"/>
+<line x1="1100" y1="502" x2="1118" y2="432" stroke="#777" stroke-width="2"/>
+<text x="1108" y="396" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="22" font-weight="normal" font-style="italic" text-anchor="start" fill="#444">the score:</text>
+<text x="1108" y="422" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" fill="#2c3e8c">AI-WorkPlan.org</text>
+<rect x="1200" y="590" width="350" height="170" fill="#e6e9f2"/>
+<use href="#piano" transform="translate(1087,270.8) scale(0.42)"/>
+<g transform="translate(1225,546) scale(0.8)">
+<use href="#bot"/>
+<path d="M18,-56 L44,-40" stroke="#d97757" stroke-width="12" stroke-linecap="round"/>
+</g>
+<g transform="translate(1430,546) scale(0.8)">
+<use href="#bot"/>
+<circle cx="0" cy="-36" r="24" fill="none" stroke="#d4a017" stroke-width="7"/>
+<path d="M18,-50 Q40,-70 48,-92" stroke="#d4a017" stroke-width="7" fill="none"/>
+<path d="M40,-100 L60,-88 L52,-80 Z" fill="#d4a017"/>
+</g>
+<g transform="translate(1515,546) scale(0.8)">
+<use href="#bot"/>
+<ellipse cx="0" cy="-10" rx="40" ry="12" fill="#e9e2d0" stroke="#7a5230" stroke-width="3"/>
+<path d="M-40,-10 L-40,20 Q0,36 40,20 L40,-10" fill="#b03a2e" stroke="#7a5230" stroke-width="3"/>
+<line x1="-30" y1="-60" x2="-8" y2="-14" stroke="#5a2e10" stroke-width="4"/>
+<line x1="30" y1="-60" x2="8" y2="-14" stroke="#5a2e10" stroke-width="4"/>
+</g>
+<g transform="translate(1235,716) scale(1.0)">
+<use href="#bot"/>
+<use href="#violin" transform="translate(-58,-84) rotate(-78) scale(0.5)"/>
+<path d="M20,-50 L42,-66" stroke="#d97757" stroke-width="12" stroke-linecap="round"/>
+<use href="#bow" transform="translate(42,-66) rotate(-80) scale(0.55)"/>
+</g>
+<g transform="translate(1350,716) scale(1.0)">
+<use href="#bot"/>
+<use href="#violin" transform="translate(-58,-84) rotate(-78) scale(0.5)"/>
+<path d="M20,-50 L42,-66" stroke="#d97757" stroke-width="12" stroke-linecap="round"/>
+<use href="#bow" transform="translate(42,-66) rotate(-80) scale(0.55)"/>
+</g>
+<g transform="translate(1450,716) scale(1.0)">
+<use href="#bot"/>
+<use href="#violin" transform="translate(44,-30) rotate(12) scale(0.9)"/>
+<line x1="30" y1="34" x2="26" y2="56" stroke="#444" stroke-width="3"/>
+<use href="#bow" transform="translate(-4,-22) rotate(80) scale(0.55)"/>
+</g>
+<g transform="translate(1250,230) scale(0.9)" fill="#d97757" stroke="#d97757"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<g transform="translate(1400,200) scale(1.1)" fill="#d97757" stroke="#d97757"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<g transform="translate(1520,250) scale(0.8)" fill="#d97757" stroke="#d97757"><ellipse cx="0" cy="0" rx="11" ry="8" transform="rotate(-20)"/><line x1="10" y1="-3" x2="10" y2="-48" stroke-width="3"/><path d="M10,-48 Q28,-38 24,-20" fill="none" stroke-width="4"/></g>
+<text x="1200" y="830" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="30" font-weight="normal" font-style="normal" text-anchor="middle" fill="#222222">Now I conduct; Agentic-AI plays</text>
+</svg>
