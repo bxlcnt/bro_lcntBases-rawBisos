@@ -1,0 +1,19 @@
+* From Scratch Build
+** +
+** Assumes [[Cleaning Process]]
+** lcntProc.sh  -i beamerDerivedFullBuild # Creates disposition.gened
+** in audio/mmUniteAudio.sh -h -v -n showRun -i longAudioSegsPrep
+** lcntProc.sh -h -v -n showRun  -i fullCleanlcntProc.sh -h -v -n showRun  -i fullClean
+** lcntProc.sh -h -v -n showRun -p enabled="./LCNT-INFO/Builds/enabledList" -p extent="build+view+release" -i lcntBuild all
+** Use OBS to create a video
+** -
+* <<Cleaning Process>>
+** +
+** lcntProc.sh -i fullClean
+** lcntProc.sh mm
+** mmUnite.sh  -i screenCastingFullClean
+** rm -r -f disposition.gened
+** audio/mmUniteAudio.sh -h -v -n showRun -i fullClean
+** in audio/music run:: rm seg*
+** -
+*
