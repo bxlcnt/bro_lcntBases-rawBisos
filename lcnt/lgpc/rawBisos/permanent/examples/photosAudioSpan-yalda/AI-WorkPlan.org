@@ -11,6 +11,21 @@
 #   Command:   /bisos/venv/py3/bisos3/bin/aiActivity.cs -i initiateSub --activity=lcnt
 
 ####+BEGIN: b:ai:workflow/driver
+*  [[elisp:(revert-buffer)][revert-buffer]] | [[elisp:(toggle-read-only)][read/wr]] | [[elisp:(show-all)][Show-All]]  [[elisp:(org-shifttab)][Overview]]  [[elisp:(progn (org-shifttab) (org-content))][Content]] | [[elisp:(delete-other-windows)][(1)]] | [[elisp:(progn (save-buffer) (kill-buffer))][S&Q]] [[elisp:(save-buffer)][Save]] [[elisp:(kill-buffer)][Quit]] [[elisp:(bury-buffer)][Bury]] [[elisp:(magit)][Magit]]
+*  [[elisp:(org-cycle)][AI Workflow Driver]]  --  *$Emacs*  *^Bash*  /@VS Code/  #prompt-claude  _!submit-claude_
+  State     :: (Refresh, on the Info line, shows the session)
+  Info      :: *[[elisp:(b:ai:workflow/driver/refresh)][$Refresh]]* | *[[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bisos-pip/bisos.aiActivity/newStart/_nodeBase_")][$Panel]]* | *[[elisp:(b:vscode:claude/dispatch)][$Transient]]* | *[[elisp:(b:vscode/partnerShow)][$partner]]* | *[[file:/bisos/git/bxRepos/blee/vscode-claude/README.org][$vscode-claude-README]]* | *[[file:/bisos/git/bxRepos/bisos-pip/aiActivity/README.org][$aiActivity-README]]*
+  newStart  :: *[[bashRun:vscodeClaude-assemble.cs -i fullCheck][$setup-check]]* | *[[bashRun:vscodeClaude-assemble.cs -i fullUpdate][$setup]]* | *[[elisp:(b:vscode/init)][$partner-init]]* | [[aiActivity:session-start][#session-start]] | _[[aiActivity:S=session-start][!session-start]]_
+  VS Code   :: *[[bashRunHere:vscode.cs][^vscode.cs]]* | *[[bashRunHere:vscodeClaude.cs][^vscodeClaude.cs]]* | /[[elisp:(b:vscode/fileOpen)][@Visit]]/ | /[[elisp:(b:vscode/rootOpen)][@root-window]]/   <- Ctrl+K Ctrl+E
+  Session   :: *[[elisp:(b:vscode:claude/sessionSelect)][$select-session]]* | [[aiActivity:session-start][#session-start]] | [[aiActivity:session-report][#session-report]] | [[aiActivity:session-summary][#session-summary]] | _[[aiActivity:S=session-start][!session-start]]_
+  Activity  :: *[[bashRunHere:aiActivity.cs][^aiActivity.cs]]* | [[aiActivity:activity-reach][#activity-reach]] | [[aiActivity:activity-report][#activity-report]] | _[[aiActivity:S=activity-reach][!activity-reach]]_
+  Read      :: [[aiActivity:status-read][#status-read]] | [[aiActivity:archive-read][#archive-read]] | [[aiActivity:ai-outputs][#ai-outputs]] | _[[aiActivity:S=status-read][!status-read]]_ | _[[aiActivity:S=archive-read][!archive-read]]_ | _[[aiActivity:S=ai-outputs][!ai-outputs]]_
+  Work      :: [[aiActivity:todo-do][#todo-do]] | [[aiActivity:todo-done][#todo-done]] | _[[aiActivity:S=todo-do][!todo-do]]_ | _[[aiActivity:S=todo-done][!todo-done]]_ | *[[elisp:(b:ai:workflow/driver/aiOutputsVisit)][$Visit-AiOutputs]]*
+  Record    :: [[aiActivity:status-update][#status-update]] | [[aiActivity:archive-update][#archive-update]] | [[aiActivity:context-trim][#context-trim]] | _[[aiActivity:S=status-update][!status-update]]_ | _[[aiActivity:S=archive-update][!archive-update]]_
+  Git       :: [[aiActivity:git-uncommitted-list][#git-uncommitted-list]] | [[aiActivity:git-commit-msg][#git-commit-msg]] | _[[aiActivity:S=git-uncommitted-list][!git-uncommitted-list]]_ | _[[aiActivity:S=git-commit-msg][!git-commit-msg]]_
+  Close     :: [[aiActivity:session-verify][#session-verify]] | [[aiActivity:skills-improve][#skills-improve]] | _[[aiActivity:S=git-commit-walk][!git-commit-walk]]_ | _[[aiActivity:S=git-pull-list-add][!git-pull-list-add]]_
+  newResume :: *[[bashRun:git -C /bxRepos/blee-binders/evolution pull --rebase][$outputs-pull]]* | *[[elisp:(b:ai:workflow/driver/pullListVisit)][$pull-list]]* | *[[bashRun:pipPkgsStatus.cs -i pkgsStatus][$pipPkgsStatus]]* | [[aiActivity:newResume-confirm][#newResume-confirm]] | _[[aiActivity:S=newResume-confirm][!newResume-confirm]]_
+
 ####+END:
 
 ####+BEGIN: b:ai:file/particulars
@@ -69,26 +84,118 @@ Goal: A placeholder for misc ideas and TODOs
 ** -
 
 
-* Stage 2: Description of This Stage Comes Here
+* Stage 2: Very First Use of RevealAudioSpan and its LCNT layer as an Example
 
 <<Stage 2>>
 
-Goal: Describe what the goal of this stage is.
+Goal: Create a small document that tests and shows use of RevealAudioSpan for creating a
+narrated photo album with background music.
+
+The current reval document has a series of photos that we want to add music background for and use it as as example. This is the first use of RevealAudioSpan and as such is paired with
+/bxRepos/bisos-pip/lcnt/AI-WorkPlan.org.
+
+Here is the set of features that we want to include in this example.
+
+- The cover page will receive a tts narration and not part of any span.
+- The audioProc.spcs will have a silence generator.
+  It will be something like -- audioProc.spcs -i silence <seconds>
+    It will generate  sil-<seconds>.mp3
+- Slides 2 through 9 will play ./audio/span/yalda-0.mp3  on the span track
+- Slides 2 through 9 will play silence on the slide track - Duration of silence will be yalda-0.mp3 divided by 8
+- Slide 10 will have a short narration on the slide track  and ./audio/span/yalda-4.mp3 on the span track
+- Slides 11-12 will play ./audio/span/yalda-4.mp3  on the span track
+- Slides 11-12 will play silence on the slide track
+  - Duration of silence will be yalda-4.mp3 divided by 2 minus slide 10
 
 
 * Stage 2 TODOs  -- In Progress
 ** +
-** TODO [#A] <<2.1>> Example of a work-item for AI :ai:
-SCHEDULED: <2026-06-09 Tue>
+** TODO [#A] <<2.1>> Build the exisiting document and make sure that it is complete :aiAndMe:
+SCHEDULED: <2026-12-18 Fri>
 :PROPERTIES:
 :ORIGIN: Mohsen
 :IMPORTANCE: Medium
 :REPO: this
 :BASE: this
-:FOUND: <2026-10-01 Thu 10:32>
 :END:
-Description of a work-item
+Make sure that it is all there.
 ----- Results: ------
+- 2026-12-18. Built and complete: =lcntProc.sh -i beamerDerivedFullBuild= gives 12 PDF pages and 12
+  =disposition.gened/<label>/slide-1.png=; the Reveal deck (=revealJsBase/presentationEnFa.html=) has its 12
+  sections and every image it names.
+- Fixed in the source (=bodyPresArtEnFa.tex=):
+  - slide 2 (=Yalda-2012-TurmericSaffron=) had lost the =#+BEGIN= line of its image dblock (a stray =#+END=
+    remained): restored, so it is an image dblock like slides 4--6 and 8--9 (it gained its =\subsection=);
+  - the label ="poemKashani     "= (trailing spaces, in =label== too) is now =poemKashani=.
+- Found and fixed elsewhere, needed to regenerate the dblocks:
+  - the album dblock read its =.el= with =find-file=, whose =emacs-lisp-mode= hook switched Blee's global
+    dblock regexps to =;;;= in the middle of the LaTeX update ("Dynamic block not terminated"): blee/env3
+    =dblock-comeega-latex-image.el= =b:file:read/asSexp= now reads with =insert-file-contents=;
+  - =latexencode= (the photo dblock's label encoding) was not installed on this host: Debian
+    =python3-pylatexenc= installed, and added to bisos-pip/lcnt =lcntCore-sbom.pcs=.
+- =.gitignore= added (EmacsConf26's, plus the XeLaTeX/beamer intermediates the build leaves at the top).
+- From a shell outside Emacs the build's two =bx-dblock= steps (the source's dblocks, the assembly of
+  =revealJsBase/presentationEnFa.html=) find no Emacs: run here with =bx-dblock -p emacsSocket== on a
+  fresh Blee. From Blee (=bashRun=) they find it.
+- Seen, not fixed: =lcntProc.sh -i lcntBuild cur= without =-p extent== fails ("extent: unbound variable",
+  =seedLcntProc.sh=); HeVeA warns =\bxSectionOpenedP= / =\bxSubSectionOpenedP= not found; the album =.el=
+  generator writes =<div dir="rtl">= with unescaped quotes inside the =:comment= string.
+
+** TODO [#A] <<2.2>> Implement audioProc.spcs -i silence <seconds> at /bxRepos/bisos-pip/lcnt :aiAndMe:
+SCHEDULED: <2026-12-18 Fri>
+:PROPERTIES:
+:ORIGIN: Mohsen
+:IMPORTANCE: Medium
+:REPO: /bxRepos/bisos-pip/lcnt
+:BASE: /bxRepos/bisos-pip/lcnt/py3
+:END:
+Make it be general purpose.
+----- Results: ------
+- 2026-12-18, in bisos-pip/lcnt (=lcntAudio_seedInfo.py=, =lcntAudio_csu.py=; lcnt [[7.6]]):
+  - =audioProc.spcs -i silence <ms> ...= writes =sil-<ms>.mp3= (the recordings' format) and
+    =sil-<ms>.length= (the encoded duration: mp3 rounds up to 24 ms frames, e.g. 24735 -> 24768).
+  - =audioSelect sil-<ms> <label> ...= links frames to it (writing it if needed); =sil= is a third source
+    beside =rec= and =tts=, shared by frames. =audioBuild= keeps a frame on its silence and writes it again
+    when gone (=sil-*= is not in git; the =<label>.mp3= links are).
+  - =audioReport= and the =audioBuild= verdict count =sil=; =audioOrphans= skips =sil-*=; =audioClean= removes
+    them; the planted =.gitignore= ignores =sil-*=.
+  - Also: the template's placeholder =\pnote= ("Frame Notes") is not narration any more.
+
+** TODO [#A] <<2.3>> Build and test [[Stage 2]]   :aiAndMe:
+SCHEDULED: <2026-12-18 Fri>
+:PROPERTIES:
+:ORIGIN: Mohsen
+:IMPORTANCE: Medium
+:REPO: this
+:BASE: this
+:END:
+Consider it both as an example and as a tester for RevealAudioSpan.
+----- Results: ------
+- 2026-12-18. Built and played; not yet listened to (no sound device here).
+- The document:
+  - spans: =:audioSpan "yalda0" :audioSpanSrc "span/yalda0.mp3"= on slide 2, =:audioSpan "yalda0"= on 3--9;
+    =:audioSpan "yalda4" :audioSpanSrc "span/yalda4.mp3"= on slide 10, =:audioSpan "yalda4"= on the album
+    (slides 11--12);
+  - tracks renamed without =-=: =audio/span/yalda0.mp3= (201.384 s), =yalda4.mp3= (180.912 s) (plain =mv=);
+  - narration, DRAFT for Mohsen to rewrite: =titlePage= (a =\pnote= after its dblock in
+    =presentationEnFa.ttytex=) and =yalda-2025=; tts 10.8 s each;
+  - silences (Stage 2's formulas with the 500 ms advance, rounded down): slides 2--9
+    (201384 - 7*500)/8 = 24735 ms; slides 11--12 (180912 - 10841 - 2*500)/2 = 84535 ms;
+  - =audio/audioProc.spcs= planted (=mmUniteAudio.sh= left alone).
+- =audioBuild=: ok frames=12 tts=2 sil=10 spans=2. Timelines 201.644 s and 180.993 s against tracks of
+  201.384 s and 180.912 s.
+- HTML: the 11 span slides carry =data-audio-span=, =data-audio-span-src= (=audio/span/yalda0.mp3=,
+  =yalda4.mp3=) and their starts (0, 25.268, ... 176.876; 0, 11.341, 96.417).
+- Played in headless Chrome (the plugin linked: =/usr/local/lib/node_modules/reveal.js-audio-span-slides=):
+  - entering yalda0 starts it at 0, at 2.93 s after 3 s;
+  - a jump to slide 6 waits at 101.072 and plays from there (103.996 after 3 s);
+  - from slide 9 the deck advanced by itself after its 24.8 s silence; yalda4 entered at 0 with the narration;
+  - back to the title: no span; no page errors.
+- Release: =vis_releaseAudioResolve= on a scratch released directory copied the 12 frames' audio and
+  =audio/span/yalda0.mp3=, =yalda4.mp3= (no =sil-*=).
+- =audioClean= then =audioBuild= wrote the silences and the tts again from the links.
+
+
 ** -
 
 

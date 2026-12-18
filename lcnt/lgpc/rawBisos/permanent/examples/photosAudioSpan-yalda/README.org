@@ -1,19 +1,33 @@
 * From Scratch Build
+A narrated photo album with two music tracks over its slides (RevealAudioSpanSlides; bisos-pip/lcnt
+AI-WorkPlan Stage 7; its README, "A Sound Track Across Slides"). In git: the sources, the span tracks =audio/span/yalda0.mp3=
+and =audio/span/yalda4.mp3=, and the =audio/<label>.mp3= links (what each frame plays). Not in git, made
+again by the build: the tts, the silences (=sil-<ms>.*=), the =.length= files, =audioSpans.hva=,
+=disposition.gened/= and =revealJsBase/=.
 ** +
-** Assumes [[Cleaning Process]]
-** lcntProc.sh  -i beamerDerivedFullBuild # Creates disposition.gened
-** in audio/mmUniteAudio.sh -h -v -n showRun -i longAudioSegsPrep
-** lcntProc.sh -h -v -n showRun  -i fullCleanlcntProc.sh -h -v -n showRun  -i fullClean
-** lcntProc.sh -h -v -n showRun -p enabled="./LCNT-INFO/Builds/enabledList" -p extent="build+view+release" -i lcntBuild all
-** Use OBS to create a video
+** Once per box: the tools
+- bisos.lcnt from the pulled repo (=pypiProc.sh -i pkgReInstall=), =lcntCore-sbom.pcs= (=python3-pylatexenc=),
+  =revealJs-sbom.pcs= (reveal.js, reveal.js-plugins, and the link to =revealAudioSpanSlides=),
+  =piperTts-sbom.pcs= (the tts).
+- In Blee: =load-file= blee/env3 =dblocks/dblock-comeega-latex-pres.el= and =dblock-comeega-latex-image.el=
+  (a Blee started after the pull loads them itself).
+** lcntProc.sh -i beamerDerivedFullBuild    # run it from Blee (its bx-dblock steps need that Emacs)
+It runs: fullClean, the dblocks, the PDF, =disposition.gened= (12 frames), =audio/audioProc.spcs -i
+audioBuild= (the tts and the silences the links point to, =audioSpans.hva=), and =lcntBuild cur= (the
+Reveal deck, with the span attributes from =audioSpans.hva=).
+Check: =ls disposition.gened/*/slide-1.png | wc -l= is 12; audioBuild's last line is
+"audioBuild: ok frames=12 tts=2 sil=10 spans=2".
+** cd audio; ./audioProc.spcs -i audioReport    # what plays per frame, each span's timeline against its track
+** Listen: revealJsBase/presentationEnFa.html in a browser (start it, then let it play)
+** A changed narration (=\pnote=): ./audioProc.spcs -i audioBuild, then refit the span's silences by hand
+(=silence <ms>=, =audioSelect sil-<ms> <label>...=; the formula is in bisos-pip/lcnt README) until lcnt 7.7
+(=spanFit=) exists.
+** Release: lcntProc.sh -p extent="build+view+release" -i lcntBuild cur   # copies what plays and the span tracks (not yet run on this document)
 ** -
 * <<Cleaning Process>>
 ** +
 ** lcntProc.sh -i fullClean
-** lcntProc.sh mm
-** mmUnite.sh  -i screenCastingFullClean
 ** rm -r -f disposition.gened
-** audio/mmUniteAudio.sh -h -v -n showRun -i fullClean
-** in audio/music run:: rm seg*
+** cd audio; ./audioProc.spcs -i audioClean    # tts, silences, .length, audioSpans.hva; the links and span tracks stay
 ** -
 *

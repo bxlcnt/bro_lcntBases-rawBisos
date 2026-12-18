@@ -1,0 +1,16 @@
+#!/usr/bin/env python
+
+""" #+begin_org
+* audioProc.spcs --- the audio of this LCNT document (the parent directory).
+* The frames are the deck's (../disposition.gened), the narration their pnote.
+* rec-<label>.mp3 are your recordings, tts-<label>.* are written by ttsGenerate, and
+* <label>.mp3 / <label>.length (what Reveal plays) are links; audioBuild does it all.
+#+end_org """
+
+from bisos.lcnt import lcntAudio_seed  # noqa: F401  _atExit_
+
+from bisos.lcnt import lcntAudio_seedInfo
+lcntAudio_seedInfo.setup(
+    docSrc=None,      # None: the docSrc of ../curBuild
+    voice=None,       # None: the default voice of lcntTtsInfo
+)

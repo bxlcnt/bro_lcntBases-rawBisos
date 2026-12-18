@@ -22,23 +22,39 @@ architecture, what works, what is untested and the design decisions made so far.
 This file is maintained by Claude. Updates are typically triggered by the
 =/bx-status-update= slash command, after major interactions, or before a release.
 
-Note to a fresh Claude: this file is intentionally sparse at project start.
-Fill in the sections below when asked to update, following the structure provided.
-
 * Current State
-  [To be filled in by Claude after first substantive interaction]
+- 2026-12-18: Stage 2 worked (2.1--2.3 Results in AI-WorkPlan.org); TODOs left for Mohsen to mark.
+  The first use of RevealAudioSpanSlides with its LCNT layer (bisos-pip/lcnt AI-WorkPlan Stage 7: [[7.5]],
+  [[7.6]]): a Yalda photo album, 12 slides, two music tracks over 11 of them. Built, assembled and played
+  headless as designed; not listened to. Next: a full test and listening on another box (README.org,
+  "From Scratch Build"). Open in bisos-pip/lcnt: [[7.7]] (=spanFit=: refit the silences after a narration
+  changes, e.g. the rewritten yalda-2025 text), and two Stage 1 bugs found here,
+  [[lcntBuildExtentUnbound]] and [[albumElRtlQuotes]] (=2025-photos-album.el=).
 
 * Architecture
-  [Key components, file structure, entry points]
+- The deck: =titlePage= (tts narration, no span); slides 2--9 under span =yalda0= (track
+  =audio/span/yalda0.mp3=, each slide silent, =sil-24735=); slide 10 =yalda-2025= (tts narration) and the
+  album's slides 11--12 (=sil-84535=) under span =yalda4= (=audio/span/yalda4.mp3=).
+- Sources: =bodyPresArtEnFa.tex= (the =:audioSpan= / =:audioSpanSrc= marks; the album dblock reads
+  =2025-photos-album.el=, generated from =image/2025/selected.ordered=), =presentationEnFa.ttytex= (the title
+  frame and its =\pnote=). =curBuild= is =pres-reveal=.
+- Audio: =audio/audioProc.spcs= (planted 2026-12-18); =audio/span/= the tracks; the =<label>.mp3= links
+  (kept in git) name what plays; =tts-*=, =sil-*=, =*.length=, =audioSpans.hva= are made again by
+  =audioBuild=. The old =audio/mmUniteAudio.sh= is not used.
 
 * What Works
-  [Verified functionality]
+- =lcntProc.sh -i beamerDerivedFullBuild=, then =audio/audioProc.spcs -i audioBuild=, then
+  =lcntProc.sh -p extent=build -i lcntBuild cur=: the deck with both spans (verified headless 2026-12-18).
 
 * What Is Untested
-  [Known gaps]
+- Listening (no sound device where it was built); the two narrations are drafts.
+- A release (=resultsRelease=); its audio step alone was run on a scratch directory.
 
 * Key Design Decisions
-  [Non-obvious choices and their rationale]
+- Silence per slide = (track - (slides - 1) x 500 ms advance) / slides, rounded down (Stage 2, 3).
+- No =-= in audio file names (span ids =yalda0=, =yalda4=).
+- Run from a shell outside Emacs, the build's =bx-dblock= steps find no Emacs: build from Blee, or run them
+  with =bx-dblock -p emacsSocket=<socket>= (2.1 Results).
 
 # Local Variables:
 # eval: (setq-local toc-org-max-depth 4)

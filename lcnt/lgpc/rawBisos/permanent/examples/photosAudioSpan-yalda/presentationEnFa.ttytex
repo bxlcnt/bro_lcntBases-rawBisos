@@ -248,6 +248,11 @@
 
 %%%#+END:
 
+\pnote{
+  Shab-e Yalda, the longest night of the year.
+  A small album of photos, poems and music, from Yalda nights past, and from Yalda 2025.
+}
+
 %%%#+BEGINNOT: bx:dblock:lcnt:latex:toc  :class "pres+art" :langs "en+fa"
 \begin{comment}
 *  [[elisp:(org-cycle)][| ]] [[elisp:(org-show-subtree)][|=]] [[elisp:(show-children 10)][|V]] [[elisp:(bx:orgm:indirectBufOther)][|>]] [[elisp:(bx:orgm:indirectBufMain)][|I]] [[elisp:(blee:ppmm:org-mode-toggle)][|N]] [[elisp:(org-top-overview)][|O]] [[elisp:(progn (org-shifttab) (org-content))][|C]] [[elisp:(delete-other-windows)][|1]]  /DBLOCK: Table Of Contents/  ::  [[elisp:(org-cycle)][| ]]

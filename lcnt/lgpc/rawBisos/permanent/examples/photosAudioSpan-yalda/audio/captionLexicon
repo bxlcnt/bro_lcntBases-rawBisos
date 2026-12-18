@@ -1,0 +1,4 @@
+# captionLexicon --- how Whisper's words are written in the captions, one "heard = written" per line.
+# Matched as whole words, case-insensitively, in each caption line. A line with no "=" is a term only.
+# The written forms and terms are also given to Whisper as its prompt (the vocabulary it should
+# expect): rerun captionTranscribe after adding them. Lines starting with # are comments.
