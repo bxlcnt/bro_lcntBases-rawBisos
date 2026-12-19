@@ -1,0 +1,82 @@
+Subject: Team-Oriented AI-Activity in VS Code and Emacs
+From: Mohsen Banan <mohsen.banan.byname@gmail.com>
+Bcc: Mohsen Banan <mohsen.banan.byname@gmail.com>
+Return-Path: mohsen.banan.byname@gmail.com
+X-Envelope: mohsen.banan.byname@gmail.com
+X-MailingName: emacsConf-2026
+X-MailingDoc: nil
+X-MailingParams: :type compose :extSrcBase nil
+X-ComposeFwrk: orgMsg
+X-Message-SMTP-Method: qmail
+--text follows this line--
+#+OPTIONS: html-postamble:nil H:5 num:nil ^:{} toc:nil author:nil email:nil \n:t d:nil
+#+STARTUP: hidestars indent inlineimages
+:PROPERTIES:
+:reply-to: nil
+:attachment: nil
+:alternatives: (text html)
+:END:
+
+
+#+BEGIN_COMMENT
+  [[elisp:(call-interactively 'org-msg-preview)][Browser Preview]] | [[elisp:(message-mode)][message-mode]] | [[elisp:(mtdt:setup-and-compose/with-curBuffer)][Compose]] | [[elisp:(mtdt:setup-and-originate/with-curBuffer)][Originate]]  [[select-notyet]]     old-dblock:: bx:mtdt:content/actions
+#+END_COMMENT
+
+Dear Colleague,
+
+My video presentation at EmacsConf-2026 this year was about team-oriented AI
+workflows that we can shape based on our exisiting human collaborative models.
+
+Overly simplified, the basic idea is that of recognizing Claude Code as yet
+another developer who can participate and collobarate in our exisiting
+org-mode+git based human workflows.
+
+The full title of my presentation is:
+
+Team-oriented AI-activity: Beyond the chatbot -- Towards convivial AI workflow frameworks
+
+It is available on youtube as:
+
+https://www.youtube.com/watch?v=wgi1XOjBtk4&t=1002s
+
+In these early days, none of us can claim to have figured out the right way to
+collaborate with our AI-Assistants (Claude, etc.). The common workflows are
+rudimentary: a back-and-forth chat that produces some result, which you then try
+to preserve in a CLAUDE.md; or "make a Plan, then build it." Integration of AI
+into our digital ecosystems and our usage environments remains primitive,
+individualistic, and experimental.
+
+bisos.aiActivity is my attempt at addressing the underlying challenges of the
+emerging world of AI workflow frameworks. Instead of accepting the industrial
+models of spec-driven development with the likes of GitHub Spec Kit, AWS Kiro,
+and BMAD which go from specification to a plan and tasks with their own workflow
+frameworks, I am saying that we should keep our exisiting org-mode based
+workflow framework and bring Claude (or other AI-Agents) into it.
+
+bisos.aiActivity is layered. You can buy into it by just buying into org-mode as
+a task management system. And then enhance it with VS Code Claude and finally
+wrap in Emacs. Emacs is where it's richest, but VS Code users, even without
+Emacs can use it too.
+
+Here are some relevant additional video links:
+
+| Youtube Q&A  | https://www.youtube.com/watch?v=9Yajp5_Qgn4&t=136s |
+| At EmacsConf | https://emacsconf.org/2026/talks/team/             |
+
+In these early days, such a topic and such an experiment may be of common
+interest. Please feel welcome to forward this note, whereever you consider appropriate.
+
+And here are the relevant links if you want to dig deeper or if you actually
+want to try it:
+
+| The Base PyPi Pkg                 | https://github.com/bisos-pip/aiActivity           |
+| Workflow Templates                | https://github.com/bxObjects/aiTemplates-workFlow |
+| Digital Ecosystem Templates       | https://github.com/bxObjects/aiTemplates-DE       |
+| CLI to VS Code Claude             | https://github.com/bisos-pip/vscodeClaude         |
+| Emacs Interface to VS Code Claude | https://github.com/bx-blee/vscode-claude          |
+
+If you do try it, let me know how it breaks.
+
+Thanks, and regards,
+
+...Mohsen
