@@ -7,7 +7,7 @@ again by the build: the tts, the silences (=sil-<ms>.*=), the =.length= files, =
 ** +
 ** Once per box: the tools
 - bisos.lcnt from the pulled repo (=pypiProc.sh -i pkgReInstall=), =lcntCore-sbom.pcs= (=python3-pylatexenc=),
-  =revealJs-sbom.pcs= (reveal.js, reveal.js-plugins, and the link to =revealAudioSpanSlides=),
+  =revealJs-sbom.pcs= (reveal.js, reveal.js-plugins, and the link to the =bisos-web/revealAudioSpanSlides= repo, cloned beside the others),
   =piperTts-sbom.pcs= (the tts).
 - In Blee: =load-file= blee/env3 =dblocks/dblock-comeega-latex-pres.el= and =dblock-comeega-latex-image.el=
   (a Blee started after the pull loads them itself).

@@ -17,6 +17,7 @@
   \@namedef{transitionIn}{blank}%
   \@namedef{transitionOut}{blank}%
   \@namedef{frameAudio}{blank}%    
+  \@namedef{frameAudioSpan}{blank}%
 }{
   \@print{</section>}  
 }
@@ -47,11 +48,36 @@
   \@namedef{frameAudio}{#1}%
 }
 
+%
+% A span track over consecutive frames (RevealAudioSpanSlides): \frameaudiospan[<src>]{<id>}{<label>}.
+% audio/audioSpans.hva, written by audioProc.spcs (audioBuild), gives each frame's start in the track,
+% \@namedef{audioSpanStart@<label>}{<seconds>}, and the track, \@namedef{audioSpanSrc@<id>}{audio/<src>},
+% from the [<src>] of the span's first frame; without it the track is audio/span-<id>.mp3.
+% A frame whose start is missing gets no data-audio-span-start (the plugin then disables the span).
+%
+\newcommand{\frameaudiospan}[3][]{%
+  \@namedef{frameAudioSpan}{#2}%
+  \@namedef{frameAudioSpanLabel}{#3}%
+}
+
 \newcommand{\frametitle}[1]{%
   \@print{<section }%
   {\ifthenelse{\equal{\@nameuse{frameAudio}}{blank}}%
     {}%
     {\@print{ data-audio-src=}\@nameuse{frameAudio}%
+    }%
+  }%
+  {\ifthenelse{\equal{\@nameuse{frameAudioSpan}}{blank}}%
+    {}%
+    {\@print{ data-audio-span="}\@nameuse{frameAudioSpan}\@print{"}%
+     {\ifthenelse{\equal{\@nameuse{audioSpanSrc@\@nameuse{frameAudioSpan}}}{}}%
+       {\@print{ data-audio-span-src="audio/span-}\@nameuse{frameAudioSpan}\@print{.mp3"}}%
+       {\@print{ data-audio-span-src="}\@nameuse{audioSpanSrc@\@nameuse{frameAudioSpan}}\@print{"}}%
+     }%
+     {\ifthenelse{\equal{\@nameuse{audioSpanStart@\@nameuse{frameAudioSpanLabel}}}{}}%
+       {}%
+       {\@print{ data-audio-span-start="}\@nameuse{audioSpanStart@\@nameuse{frameAudioSpanLabel}}\@print{"}}%
+     }%
     }%
   }%
   {\ifthenelse{\equal{\@nameuse{transitionIn}}{blank}}%
@@ -249,3 +275,8 @@
   }%
   {}%
 }%
+
+%
+% The span start times and tracks (audioProc.spcs writes them; absent when the document has no span).
+%
+\AtBeginDocument{\@iffileexists{audio/audioSpans.hva}{\input{audio/audioSpans.hva}}{}}
