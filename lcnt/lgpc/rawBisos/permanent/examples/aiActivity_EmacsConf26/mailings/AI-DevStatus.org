@@ -1,0 +1,69 @@
+#+title: Development Status & Continuation Handoff
+#+TAGS: me ai aiAndMe
+
+# Provenance (installed once by aiActivity.cs --- not regenerated):
+#   Date:      2026-12-19T19:58:07+00:00
+#   User:      bystar
+#   Templates: /bisos/git/auth/bxRepos/bxObjects/aiActivityTemplates
+#   Command:   /bisos/venv/py3/devbin/aiActivity.cs -i initiateSub --activity=marmee
+
+####+BEGIN: b:ai:file/particulars
+* AI Working Context
+  Working Directory: /bisos/git/auth/bxRepos/bxlcnt/bro_lcntBases-rawBisos/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/mailings
+  File: /bisos/git/auth/bxRepos/bxlcnt/bro_lcntBases-rawBisos/lcnt/lgpc/rawBisos/permanent/examples/aiActivity_EmacsConf26/mailings/AI-DevStatus.org
+  Activity: marmee
+  Companion Docs: AI-Activity.org, AI-DevStatus.org
+####+END:
+
+This file is a working-state handoff so development can continue on another
+machine (which has this repo but NOT the developer's =~=). It captures the
+architecture, what works, what is untested and the design decisions made so far.
+
+This file is maintained by Claude. Updates are typically triggered by the
+=/bx-status-update= slash command, after major interactions, or before a release.
+
+* Current State
+  As of 2026-12-19. A sub-AI-Activity (type marmee) of the EmacsConf26 talk, for announcing it. Nothing
+  sent yet.
+  - =aiActivity-Emacs-VSCode.orgMsg=: the announcement mailing (=X-MailingName: emacsConf-2026=, a
+    distribution mailing with no To:). Proofread and reworded in Mohsen's voice; =\n:t= dropped from
+    =#+OPTIONS= so the HTML body flows as paragraphs. Its action line is the
+    =bx:mtdt:content/actions= dblock inside a =#+BEGIN_COMMENT=.
+  - =aiActivity-Emacs-VSCode.linkedin=: the same text as a LinkedIn post (plain text, a paragraph per
+    line, link tables as "▸ Label: URL" lines), with the subject as title, a second title line for
+    the "see more" fold, "share or repost", and hashtags. About 2,650 characters of LinkedIn's 3,000.
+  - Open (Mohsen's): the YouTube offsets (=&t=1002s= on the talk, =t=136s= on the Q&A) are unchecked;
+    no =X-MailingPurpose=; for LinkedIn, an image (e.g. =../figures/conductorBeforeAfter.png=) and any
+    mentions are added in the composer.
+
+* Architecture
+  - The mailing is an MTDT orgMsg file: RFC 822 headers, =--text follows this line--=, an org body.
+    Derive defines =b:mtdt:m/emacsConf-2026=; Compose (=b:mtdt:mfp/compose=) opens a frame with a mail
+    buffer where the To: is filled in. See =AI-Activity.org= (the shared marmee template, in
+    =bxObjects/aiTemplates-DE/marmee/=).
+  - The action-line dblock is =org-dblock-write:bx:mtdt:content/actions= in
+    =blee/env3/dblocks/dblock-org-mailings.el=.
+
+* What Works
+  - Derive twice in a row in Mohsen's Blee (after the =unintern= fix in =blee/mtdt-mailing=).
+  - The action-line dblock, updated in Mohsen's Blee in =org-msg-edit-mode=: it produces Browser
+    Preview, message-mode, Derive+Select, Compose, MTDT Menu.
+
+* What Is Untested
+  - Compose clicked by Mohsen after the =unintern= fix (Claude does not open mail frames).
+  - Browser Preview of the reworded mailing; the LinkedIn post as rendered by LinkedIn.
+
+* Key Design Decisions
+  - Recipients are abstract, supplied on demand (the To: of the composed buffer, or MTDT distribution):
+    no To: in the mailing file.
+  - Claude never sends, composes-and-sends or distributes; Mohsen sends.
+  - In a =.orgMsg= buffer (=org-msg-edit-mode=) the dblock marker is =#+BEGIN:= at column 0, not
+    =####+BEGIN:=; the =#+BEGIN_COMMENT= around it keeps the dblock out of the sent mail.
+  - Two LinkedIn versions were made; Mohsen kept the one closest to the email.
+
+  Pointers outside the import chain: the two Blee fixes are in AI-Outputs.org, "Defects --- Blee
+  Packages".
+
+# Local Variables:
+# eval: (setq-local toc-org-max-depth 4)
+# End:

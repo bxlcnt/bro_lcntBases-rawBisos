@@ -1,0 +1,45 @@
+Team-Oriented AI-Activity in VS Code and in Emacs (EmacsConf 2026)
+Claude Code as yet another developer in our org-mode+git workflows
+
+Dear Colleague,
+
+My EmacsConf 2026 video presentation was about team-oriented AI workflows that we can shape based on our existing human collaborative models.
+
+Put simply, the basic idea is to recognize the likes of Claude Code as yet another developer who can participate and collaborate in our existing org-mode+git based human workflows.
+
+The full title of my presentation is:
+
+Team-Oriented AI-Activity: Beyond the Chatbot -- Towards Convivial AI Workflow Frameworks
+
+It is available on YouTube at:
+
+https://www.youtube.com/watch?v=wgi1XOjBtk4&t=1002s
+
+In these early days, none of us can claim to have figured out the right way to collaborate with our AI-Agents (Claude, etc.). The common workflows are rudimentary: a back-and-forth chat that produces some result, which you then try to preserve in a CLAUDE.md; or "make a Plan, then build it." Integration of AI into our digital ecosystems and our usage environments remains primitive, individualistic, and experimental.
+
+bisos.aiActivity is my attempt at addressing the underlying challenges of the emerging world of AI workflow frameworks. Instead of accepting the industrial models of spec-driven development (GitHub Spec Kit, AWS Kiro, BMAD), which go from a specification to a plan to tasks, each within its own workflow framework, I am proposing that we keep our existing org-mode based workflow framework and bring Claude (or other AI-Agents) into it.
+
+bisos.aiActivity is layered. You can buy into it just by adopting org-mode as a task management system, then enhance it with VS Code Claude, and finally wrap it in Emacs. Emacs is where it's richest, but VS Code users, even without Emacs, can use it too.
+
+Here are some additional relevant links:
+
+▸ YouTube Q&A: https://www.youtube.com/watch?v=9Yajp5_Qgn4&t=136s
+▸ At EmacsConf: https://emacsconf.org/2026/talks/team/
+
+And here are the relevant links if you want to dig deeper or actually try it:
+
+▸ The Base Package (bisos.aiActivity): https://github.com/bisos-pip/aiActivity
+▸ Workflow Templates: https://github.com/bxObjects/aiTemplates-workFlow
+▸ Digital Ecosystem Templates: https://github.com/bxObjects/aiTemplates-DE
+▸ CLI to VS Code Claude: https://github.com/bisos-pip/vscodeClaude
+▸ Emacs Interface to VS Code Claude: https://github.com/bx-blee/vscode-claude
+
+Since this topic and this experiment may be of broad interest, please feel free to share or repost this.
+
+If you do try it, let me know how it breaks.
+
+Thanks, and regards,
+
+...Mohsen
+
+#Emacs #OrgMode #VSCode #ClaudeCode #AgenticAI #AIWorkflows #SoftwareEngineering #FOSS #EmacsConf
