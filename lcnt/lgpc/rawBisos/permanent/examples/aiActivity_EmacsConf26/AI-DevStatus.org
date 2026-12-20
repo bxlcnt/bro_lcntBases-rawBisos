@@ -41,6 +41,8 @@ Fill in the sections below when asked to update, following the structure provide
     =video/emacsconf-2026-team--...--main.vtt= is Mohsen's own.
   - 2026-12-10 (WorkPlan 4.5, still TODO): =figures/conductorBeforeAfter.{png,svg}=, the conductor
     before/after picture for the new slide; not on a slide yet, narration to come.
+  - 2026-12-19: =mailings/= is a new sub-AI-Activity (type marmee) for announcing the talk: the mailing
+    =aiActivity-Emacs-VSCode.orgMsg= and a LinkedIn version. Its state is in =mailings/AI-DevStatus.org=.
   The bullets below are as of 2026-12-02, except Videos.
   - Recordings: =rec-<label>.mp3= exist for 33 frames, from =aiDisclosure= through =observations=
     (=audioReport=: rec plays 18 frames, 15:59; tts 29, 13:33; 29:32 in all). Those made after the last
