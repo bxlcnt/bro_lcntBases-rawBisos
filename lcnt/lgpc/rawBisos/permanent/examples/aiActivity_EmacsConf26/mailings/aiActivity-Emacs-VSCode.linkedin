@@ -13,7 +13,7 @@ Team-Oriented AI-Activity: Beyond the Chatbot -- Towards Convivial AI Workflow F
 
 It is available on YouTube at:
 
-https://www.youtube.com/watch?v=wgi1XOjBtk4&t=1002s
+https://www.youtube.com/watch?v=wgi1XOjBtk4
 
 In these early days, none of us can claim to have figured out the right way to collaborate with our AI-Agents (Claude, etc.). The common workflows are rudimentary: a back-and-forth chat that produces some result, which you then try to preserve in a CLAUDE.md; or "make a Plan, then build it." Integration of AI into our digital ecosystems and our usage environments remains primitive, individualistic, and experimental.
 
@@ -23,7 +23,7 @@ bisos.aiActivity is layered. You can buy into it just by adopting org-mode as a 
 
 Here are some additional relevant links:
 
-▸ YouTube Q&A: https://www.youtube.com/watch?v=9Yajp5_Qgn4&t=136s
+▸ YouTube Q&A: https://www.youtube.com/watch?v=9Yajp5_Qgn4
 ▸ At EmacsConf: https://emacsconf.org/2026/talks/team/
 
 And here are the relevant links if you want to dig deeper or actually try it:
