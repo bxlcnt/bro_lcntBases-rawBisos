@@ -1,4 +1,4 @@
-Subject: Team-Oriented AI-Activity in VS Code and in Emacs (@emacsConf26)
+ Subject: Team-Oriented AI-Activity in VS Code and in Emacs (@emacsConf26)
 From: Mohsen Banan <mohsen.banan.byname@gmail.com>
 Bcc: Mohsen Banan <mohsen.banan.byname@gmail.com>
 Return-Path: mohsen.banan.byname@gmail.com
@@ -43,7 +43,7 @@ The full title of my presentation is:
 
 It is available on YouTube at:
 
-https://www.youtube.com/watch?v=wgi1XOjBtk4&t=1002s
+https://www.youtube.com/watch?v=wgi1XOjBtk4
 
 In these early days, none of us can claim to have figured out the right way to
 collaborate with our AI-Agents (Claude, etc.). The common workflows are
@@ -66,8 +66,8 @@ can use it too.
 
 Here are some additional relevant links:
 
-| YouTube Q&A  | https://www.youtube.com/watch?v=9Yajp5_Qgn4&t=136s |
-| At EmacsConf | https://emacsconf.org/2026/talks/team/             |
+| YouTube Q&A  | https://www.youtube.com/watch?v=9Yajp5_Qgn4 |
+| At EmacsConf | https://emacsconf.org/2026/talks/team/      |
 
 And here are the relevant links if you want to dig deeper or actually try it:
 
