@@ -16,3 +16,5 @@ LCNT-INFO/Builds/*/curBuild.saved
 *.pdfpc
 comment.cut
 presentationEnFa.pdf
+# Running avDispense.ncs (bisos.av) compiles it
+__pycache__/

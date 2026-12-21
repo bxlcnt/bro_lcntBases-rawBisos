@@ -1,0 +1,11 @@
+#!/usr/bin/env python
+""" #+begin_org
+* avDispense.ncs --- a niche of avDispense-seed.cs for this directory: running it shows the avDispense examples
+* menu for the PDF below, a page at a time for pageSeconds. Edit the two values.
+#+end_org """
+from bisos.av import avDispense_seed  # noqa: F401  _atExit_
+from bisos.av import avDispense_seedInfo
+avDispense_seedInfo.setup(
+    pdfFile="presentationEnFa.pdf",
+    pageSeconds=15,
+)

@@ -23,6 +23,7 @@ Check: =ls disposition.gened/*/slide-1.png | wc -l= is 12; audioBuild's last lin
 (=silence <ms>=, =audioSelect sil-<ms> <label>...=; the formula is in bisos-pip/lcnt README) until lcnt 7.7
 (=spanFit=) exists.
 ** Release: lcntProc.sh -p extent="build+view+release" -i lcntBuild cur   # copies what plays and the span tracks (not yet run on this document)
+** Show it: ./avDispense.ncs    # bisos.av examples menu for presentationEnFa.pdf (impressive at 15 s a page)
 ** -
 * <<Cleaning Process>>
 ** +
