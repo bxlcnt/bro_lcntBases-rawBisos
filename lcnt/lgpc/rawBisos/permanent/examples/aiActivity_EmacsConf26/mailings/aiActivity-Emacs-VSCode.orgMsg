@@ -1,4 +1,4 @@
- Subject: Team-Oriented AI-Activity in VS Code and in Emacs (@emacsConf26)
+Subject: Team-Oriented AI-Activity in VS Code and in Emacs (@emacsConf26)
 From: Mohsen Banan <mohsen.banan.byname@gmail.com>
 Bcc: Mohsen Banan <mohsen.banan.byname@gmail.com>
 Return-Path: mohsen.banan.byname@gmail.com
@@ -74,8 +74,12 @@ And here are the relevant links if you want to dig deeper or actually try it:
 | The Base Package (bisos.aiActivity) | https://github.com/bisos-pip/aiActivity           |
 | Workflow Templates                  | https://github.com/bxObjects/aiTemplates-workFlow |
 | Digital Ecosystem Templates         | https://github.com/bxObjects/aiTemplates-DE       |
-| CLI to VS Code Claude               | https://github.com/bisos-pip/vscodeClaude         |
-| Emacs Interface to VS Code Claude   | https://github.com/bx-blee/vscode-claude          |
+
+And if you want to wrap Emacs around VS Code Claude, for full integration with
+bisos.aiActivity, you will also need:
+
+| CLI to VS Code Claude             | https://github.com/bisos-pip/vscodeClaude |
+| Emacs Interface to VS Code Claude | https://github.com/bx-blee/vscode-claude  |
 
 Since this topic and this experiment may be of broad interest, please feel free
 to forward this note wherever you consider appropriate.

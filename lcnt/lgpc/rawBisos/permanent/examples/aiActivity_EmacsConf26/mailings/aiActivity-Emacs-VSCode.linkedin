@@ -31,6 +31,9 @@ And here are the relevant links if you want to dig deeper or actually try it:
 ▸ The Base Package (bisos.aiActivity): https://github.com/bisos-pip/aiActivity
 ▸ Workflow Templates: https://github.com/bxObjects/aiTemplates-workFlow
 ▸ Digital Ecosystem Templates: https://github.com/bxObjects/aiTemplates-DE
+
+And if you want to wrap Emacs around VS Code Claude, for full integration with bisos.aiActivity, you will also need:
+
 ▸ CLI to VS Code Claude: https://github.com/bisos-pip/vscodeClaude
 ▸ Emacs Interface to VS Code Claude: https://github.com/bx-blee/vscode-claude
 
